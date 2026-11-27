@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'EB Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-display: 'Cinzel', serif;
+  }
+  
+  body {
+    font-family: var(--font-sans);
+    background-color: #F7F3EB;
+    color: #302A25;
+  }
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Custom delicate notebook styling */
+.paper-texture {
+  background-color: #FFFCF7;
+  background-image: radial-gradient(#E8DDCE 0.75px, transparent 0.75px);
+  background-size: 16px 16px;
+}
+
+.notebook-border {
+  border: 1px solid #E8DDCE;
+}
+
+.scrollbar-custom::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.scrollbar-custom::-webkit-scrollbar-track {
+  background: #F7F3EB;
+}
+.scrollbar-custom::-webkit-scrollbar-thumb {
+  background: #D8CEBE;
+  border-radius: 9999px;
+}
+.scrollbar-custom::-webkit-scrollbar-thumb:hover {
+  background: #69705A;
+}

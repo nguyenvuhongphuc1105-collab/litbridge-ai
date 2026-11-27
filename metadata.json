@@ -1,0 +1,6 @@
+{
+  "name": "LITBRIDGE - Sổ tay đọc văn học Anh - Việt đa phương thức",
+  "description": "Sổ tay đọc văn học Anh - Việt đa phương thức dành cho học sinh THPT chuyên Văn với Hamlet và I Have a Dream, tra cứu từ vựng ngữ cảnh, audio, bảng thuật ngữ 7 nhóm và quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

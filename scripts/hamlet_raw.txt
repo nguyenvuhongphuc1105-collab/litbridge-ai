@@ -1,0 +1,2177 @@
+Hamlet Bảng từ vựng mở rộng
+234 mục gồm 224 từ và cụm từ trong Hồi III Cảnh 1 của HAMLET SONG NGỮ(1).docx và 10 thuật ngữ lí luận văn học bổ trợ. Bảng phục vụ đọc nguyên tác, phân tích văn học và đối chiếu bản dịch tiếng Việt.
+Nguồn và quy ước
+S1: HAMLET SONG NGỮ(1).docx, bảng song ngữ, cột tiếng Anh và cột tiếng Việt. S2: Hamlet-Tu-vung-chuan-hoa.docx, nguồn của 10 thuật ngữ Nhóm 1 và mẫu cấu trúc phân nhóm. Nhóm 1 dùng để hỗ trợ phân tích; các nhóm 2–7 gồm các mục có dạng tương ứng trong S1.
+Cột “Cách dịch trong SGK” chép cụm đối ứng từ bản Việt trong S1; chưa xác minh độc lập với bản SGK in. Một cụm Việt có thể đối ứng với cả câu hoặc nhiều từ Anh, không nhất thiết tương đương từng từ. Cột nghĩa và chú giải là phần diễn giải để học, không phải nguyên văn bản dịch.
+Bản Việt kết thúc ở lời Ophelia “chính Người đã làm cho thiếp tưởng như vậy”, còn bản Anh tiếp tục đến cuối cảnh. Những mục sau điểm này được ghi rõ chưa có đoạn Việt đối ứng. Dòng nguồn được đếm theo các dòng xuống hàng trong cột Anh, bắt đầu ACT III là dòng 1, không phải số dòng của một ấn bản Shakespeare khác.
+Giữ nguyên các dạng cổ, dạng rút gọn và sở hữu trong nguồn. Từ đơn và cụm chứa từ đó cùng được giữ nếu có giá trị chú giải khác nhau. Nhóm 1 gồm các thuật ngữ lí luận văn học bổ trợ, không xác định vị trí trong lời thoại và không gán bản dịch SGK cho những thuật ngữ này.
+Phân bố mục từ
+Nhóm 1 — Thuật ngữ lí luận văn học: 10 mục.
+Nhóm 2 — Thể loại và phương thức nghệ thuật: 7 mục.
+Nhóm 3 — Từ ngữ đặc thù của thế giới nghệ thuật: 51 mục.
+Nhóm 4 — Cảm xúc và trạng thái tinh thần: 44 mục.
+Nhóm 5 — Văn hóa và lịch sử: 33 mục.
+Nhóm 6 — Thành ngữ lời dẫn và cụm cần hiểu toàn bộ: 36 mục.
+Nhóm 7 — Từ đa nghĩa và khó dịch: 53 mục.
+Nhóm 1 Thuật ngữ lí luận văn học
+STT
+	Từ/cụm từ – vị trí xuất hiện
+	Từ loại
+	Nghĩa cơ bản
+	Nghĩa trong ngữ cảnh
+	Cách dịch trong SGK
+	Chú giải và nguồn
+	1
+	tragedy
+Thuật ngữ bổ trợ
+S2 · Nhóm 1 · mục 1
+	Danh từ
+	bi kịch
+	Thể loại xây dựng xung đột nghiêm trọng, đặt nhân vật vào tình thế dẫn tới đau khổ, mất mát, cái chết.
+	Không áp dụng: thuật ngữ bổ trợ, không phải lời thoại.
+	Văn học: SGK đặt văn bản trong bài Nhân vật và xung đột trong bi kịch. Nguồn thuật ngữ: S2, Nhóm 1, mục 1.
+	2
+	tragic hero
+Thuật ngữ bổ trợ
+S2 · Nhóm 1 · mục 2
+	Cụm danh từ
+	nhân vật trung tâm của bi kịch
+	Hăm-lét là nơi tập trung các xung đột của tác phẩm: cá nhân – xã hội và hành động – suy tưởng.
+	Không áp dụng: thuật ngữ bổ trợ, không phải lời thoại.
+	Văn học: Thuật ngữ bổ trợ, không phải lời thoại. Nguồn thuật ngữ: S2, Nhóm 1, mục 2.
+	3
+	character
+Thuật ngữ bổ trợ
+S2 · Nhóm 1 · mục 3
+	Danh từ
+	nhân vật
+	Chủ thể hành động và tư tưởng trong kịch. Hăm-lét được khắc họa chủ yếu qua lời nói và lựa chọn.
+	Không áp dụng: thuật ngữ bổ trợ, không phải lời thoại.
+	Giá trị phân tích: Liên quan trực tiếp cách phân tích nhân vật kịch. Nguồn thuật ngữ: S2, Nhóm 1, mục 3.
+	4
+	conflict
+Thuật ngữ bổ trợ
+S2 · Nhóm 1 · mục 4
+	Danh từ
+	xung đột
+	Mâu thuẫn giữa Hăm-lét và thế giới cung đình, đồng thời là xung đột nội tâm của chàng.
+	Không áp dụng: thuật ngữ bổ trợ, không phải lời thoại.
+	Văn học: SGK trực tiếp yêu cầu phân tích “xung đột với cả thời đại”. Nguồn thuật ngữ: S2, Nhóm 1, mục 4.
+	5
+	internal conflict
+Thuật ngữ bổ trợ
+S2 · Nhóm 1 · mục 5
+	Cụm danh từ
+	xung đột nội tâm
+	Sự giằng co giữa chịu đựng và hành động, sống và chết, quyết tâm và do dự.
+	Không áp dụng: thuật ngữ bổ trợ, không phải lời thoại.
+	Văn học: Thể hiện rõ nhất trong độc thoại “To be, or not to be”. Nguồn thuật ngữ: S2, Nhóm 1, mục 5.
+	6
+	dramatic characterisation
+Thuật ngữ bổ trợ
+S2 · Nhóm 1 · mục 6
+	Cụm danh từ
+	nghệ thuật khắc họa nhân vật kịch
+	Nhân vật được bộc lộ thông qua thoại, độc thoại, đối thoại và hành vi sân khấu.
+	Không áp dụng: thuật ngữ bổ trợ, không phải lời thoại.
+	Giá trị phân tích: Thuật ngữ bổ trợ cho phân tích Hăm-lét. Nguồn thuật ngữ: S2, Nhóm 1, mục 6.
+	7
+	motif
+Thuật ngữ bổ trợ
+S2 · Nhóm 1 · mục 7
+	Danh từ
+	mô-típ
+	Các mô-típ cái chết, giấc ngủ, thế giới bên kia lặp lại và kết nối tư tưởng đoạn trích.
+	Không áp dụng: thuật ngữ bổ trợ, không phải lời thoại.
+	Ngôn ngữ: Không đồng nhất với “biểu tượng”. Nguồn thuật ngữ: S2, Nhóm 1, mục 7.
+	8
+	symbol
+Thuật ngữ bổ trợ
+S2 · Nhóm 1 · mục 8
+	Danh từ
+	biểu tượng
+	Những hình ảnh như giấc ngủ, vùng đất chưa khám phá có ý nghĩa vượt khỏi nghĩa tả thực.
+	Không áp dụng: thuật ngữ bổ trợ, không phải lời thoại.
+	Giá trị phân tích: Dùng khi phân tích hệ thống hình tượng. Nguồn thuật ngữ: S2, Nhóm 1, mục 8.
+	9
+	dramatic irony
+Thuật ngữ bổ trợ
+S2 · Nhóm 1 · mục 9
+	Cụm danh từ
+	mỉa mai kịch tính
+	Khán giả biết vua và Polonius sắp đặt việc theo dõi Hamlet; chênh lệch thông tin giữa khán giả và nhân vật tạo căng thẳng kịch.
+	Không áp dụng: thuật ngữ bổ trợ, không phải lời thoại.
+	Văn học: Cần xét từng tình huống; không khẳng định Hamlet hoàn toàn không biết mình bị theo dõi. Nguồn thuật ngữ: S2, Nhóm 1, mục 9.
+	10
+	theme
+Thuật ngữ bổ trợ
+S2 · Nhóm 1 · mục 10
+	Danh từ
+	chủ đề
+	Đoạn trích tập trung vào tồn tại, cái chết, đau khổ, lựa chọn và hành động.
+	Không áp dụng: thuật ngữ bổ trợ, không phải lời thoại.
+	Ngôn ngữ: Không phải từ trong lời thoại. Nguồn thuật ngữ: S2, Nhóm 1, mục 10.
+	Nhóm 2 Thể loại và phương thức nghệ thuật
+STT
+	Từ/cụm từ – vị trí xuất hiện
+	Từ loại
+	Nghĩa cơ bản
+	Nghĩa trong ngữ cảnh
+	Cách dịch trong SGK
+	Chú giải và nguồn
+	11
+	Enter
+Chỉ dẫn sân khấu
+S1 · dòng 3
+	Chỉ dẫn sân khấu
+	nhân vật xuất hiện
+	Đánh dấu nhân vật bước vào không gian diễn
+	Không có cụm dịch tách riêng; xem ngữ cảnh.
+	Bản Việt dùng quy ước ra/vào; không đối dịch máy móc từng chữ. Nguồn: S1, dòng 3.
+	12
+	players
+ROSENCRANTZ
+S1 · dòng 30
+	Danh từ số nhiều
+	người diễn
+	Các diễn viên của đoàn kịch
+	một bọn đào kép
+	Nghĩa sân khấu, không phải người chơi trò chơi. Nguồn: S1, dòng 30.
+	13
+	Exeunt
+Chỉ dẫn sân khấu
+S1 · dòng 47
+	Chỉ dẫn sân khấu
+	các nhân vật rời sân khấu
+	Đánh dấu nhiều người cùng ra khỏi không gian diễn
+	Không có cụm dịch tách riêng; xem ngữ cảnh.
+	Chỉ dẫn cấu trúc cảnh, không phải lời thoại. Nguồn: S1, dòng 47.
+	14
+	Exit
+Chỉ dẫn sân khấu
+S1 · dòng 68
+	Chỉ dẫn sân khấu
+	một nhân vật rời sân khấu
+	Đánh dấu một người rời không gian diễn
+	Không có cụm dịch tách riêng; xem ngữ cảnh.
+	Phân biệt chức năng với Enter. Nguồn: S1, dòng 68.
+	15
+	Aside
+Chỉ dẫn sân khấu
+S1 · dòng 80
+	Chỉ dẫn sân khấu
+	lời nói riêng
+	Lời vua bộc lộ cảm giác tội lỗi mà không hướng tới người đối thoại
+	Không có cụm dịch tách riêng; xem ngữ cảnh.
+	Được ghi trong ngoặc vuông trước lời vua; hỗ trợ nhận diện lớp lời kịch. Nguồn: S1, dòng 80.
+	16
+	paradox
+HAMLET
+S1 · dòng 163
+	Danh từ
+	nghịch lí
+	Nhận định trái lẽ thường về nhan sắc và đức hạnh
+	điều nghịch lí
+	Đây là thuật ngữ thực sự có mặt trong lời thoại. Nguồn: S1, dòng 163.
+	17
+	Re-enter
+Chỉ dẫn sân khấu
+S1 · dòng 226
+	Chỉ dẫn sân khấu
+	xuất hiện trở lại
+	Vua và Polonius trở lại sau khi nghe lén
+	Không có đoạn Việt đối ứng trong file.
+	Nối đoạn riêng tư với sự kiểm soát của cung đình. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 226.
+	Nhóm 3 Từ ngữ đặc thù của thế giới nghệ thuật
+STT
+	Từ/cụm từ – vị trí xuất hiện
+	Từ loại
+	Nghĩa cơ bản
+	Nghĩa trong ngữ cảnh
+	Cách dịch trong SGK
+	Chú giải và nguồn
+	18
+	grating so harshly
+KING CLAUDIUS
+S1 · dòng 7
+	Cụm phân từ
+	cọ xát chói tai
+	Sự rối loạn làm tổn hại những ngày bình yên
+	bị tan nát
+	Hình ảnh âm thanh khó chịu diễn tả tác động tinh thần. Nguồn: S1, dòng 7.
+	19
+	lash
+KING CLAUDIUS
+S1 · dòng 81
+	Danh từ
+	roi; cú quất
+	Lời Polonius đánh thức cảm giác tội lỗi của vua
+	roi quất vào lương tâm ta
+	Lời nói được hình dung như một đòn trừng phạt. Nguồn: S1, dòng 81.
+	20
+	plastering art
+KING CLAUDIUS
+S1 · dòng 82
+	Cụm danh từ
+	nghệ thuật trát phủ
+	Việc trang điểm dùng để che vẻ xấu
+	son tô phấn điểm
+	Gắn lớp mỹ phẩm với việc che tội lỗi bằng ngôn từ. Nguồn: S1, dòng 82.
+	21
+	painted word
+KING CLAUDIUS
+S1 · dòng 84
+	Cụm danh từ
+	lời được tô vẽ
+	Ngôn từ đẹp đẽ che hành vi xấu của vua
+	những lời hoa gấm mĩ miều
+	Nối hình ảnh trang điểm với sự giả dối trong lời nói. Nguồn: S1, dòng 84.
+	22
+	slings and arrows
+HAMLET
+S1 · dòng 93
+	Cụm danh từ
+	ná bắn và tên
+	Các đòn tấn công liên tiếp của số phận.
+	những viên đá, những mũi tên
+	Văn học: Hình ảnh chiến trận. Nguồn: S1, dòng 93.
+	23
+	outrageous fortune
+HAMLET
+S1 · dòng 93
+	Cụm danh từ
+	số phận dữ dội, tàn nhẫn
+	Số phận được nhân hóa như lực lượng gây đau đớn.
+	số mệnh phũ phàng
+	Ngôn ngữ: Không hiểu fortune là “may mắn”. Nguồn: S1, dòng 93.
+	24
+	take arms
+HAMLET
+S1 · dòng 94
+	Cụm động từ
+	cầm vũ khí
+	Chủ động chống lại nghịch cảnh.
+	cầm vũ khí vùng lên
+	Văn học: Đối lập với suffer. Nguồn: S1, dòng 94.
+	25
+	sea of troubles
+HAMLET
+S1 · dòng 94
+	Cụm danh từ
+	biển rắc rối
+	Khổ đau được hình dung như biển lớn bao vây cá nhân.
+	sóng gió của biển khổ
+	Văn học: Ẩn dụ không gian. Nguồn: S1, dòng 94.
+	26
+	heart-ache
+HAMLET
+S1 · dòng 97
+	Danh từ
+	đau lòng
+	Những đau khổ sâu kín của đời sống tinh thần.
+	mọi đau khổ của cõi lòng
+	Ngôn ngữ: Không phải đau thể xác. Nguồn: S1, dòng 97.
+	27
+	natural shocks
+HAMLET
+S1 · dòng 97
+	Cụm danh từ
+	những cú sốc tự nhiên
+	Những tổn thương mà thân phận con người khó tránh khỏi.
+	muôn vàn vết tử thương
+	Văn học: Thuộc trường nghĩa khổ đau. Nguồn: S1, dòng 97.
+	28
+	flesh
+HAMLET
+S1 · dòng 98
+	Danh từ
+	xác thịt, thân thể
+	Con người trong tư cách một sinh vật hữu hạn phải chịu đau đớn.
+	hình hài
+	Lịch sử – văn hóa: Có sắc thái Kitô giáo và triết lí. Nguồn: S1, dòng 98.
+	29
+	sleep of death
+HAMLET
+S1 · dòng 101
+	Cụm danh từ
+	giấc ngủ của cái chết
+	Cái chết được hình dung như một trạng thái ngủ.
+	giấc ngủ của cõi chết
+	Văn học: Cầu nối giữa sleep và dream. Nguồn: S1, dòng 101.
+	30
+	mortal coil
+HAMLET
+S1 · dòng 102
+	Cụm danh từ
+	những rối ren của kiếp hữu hạn
+	Gánh ràng buộc của đời sống trần thế mà cái chết có thể giải thoát
+	cái thể xác trần tục này
+	Bản Việt nhấn thể xác; cụm Anh gợi cả sự rối ren của đời sống. Nguồn: S1, dòng 102.
+	31
+	whips and scorns of time
+HAMLET
+S1 · dòng 105
+	Cụm danh từ
+	roi vọt và khinh miệt của thời gian/thời thế
+	Những hành hạ xã hội mà con người phải chịu.
+	roi vọt và khinh khi của thời đại
+	Ngôn ngữ: time nghiêng về “thời thế”. Nguồn: S1, dòng 105.
+	32
+	oppressor’s wrong
+HAMLET
+S1 · dòng 106
+	Cụm danh từ
+	bất công của kẻ áp bức
+	Bạo lực từ người nắm quyền đối với kẻ yếu.
+	sự áp bức của kẻ bạo ngược
+	Văn học: Thành tố xã hội rất rõ. Nguồn: S1, dòng 106.
+	33
+	proud man’s contumely
+HAMLET
+S1 · dòng 106
+	Cụm danh từ
+	sự khinh miệt của kẻ kiêu ngạo
+	Nỗi nhục do tầng lớp tự cho mình cao hơn gây ra.
+	hống hách của kẻ kiêu căng
+	Ngôn ngữ: contumely là từ cổ. Nguồn: S1, dòng 106.
+	34
+	pangs of despised love
+HAMLET
+S1 · dòng 107
+	Cụm danh từ
+	nỗi đau của tình yêu bị coi rẻ
+	Tình yêu không được đáp lại hoặc bị khinh thường.
+	những nỗi giày vò của tình yêu tuyệt vọng
+	Ngôn ngữ: pangs gợi đau nhói. Nguồn: S1, dòng 107.
+	35
+	law’s delay
+HAMLET
+S1 · dòng 107
+	Cụm danh từ
+	sự chậm trễ của pháp luật
+	Công lí bị trì hoãn.
+	sự trì chậm của công lí
+	Giá trị phân tích: SGK chuyển trọng tâm từ law sang công lí. Nguồn: S1, dòng 107.
+	36
+	insolence of office
+HAMLET
+S1 · dòng 108
+	Cụm danh từ
+	sự xấc xược của chức quyền
+	Thái độ hách dịch của người có địa vị.
+	hỗn xược của cường quyền
+	Văn học: Mang sắc thái xã hội – chính trị. Nguồn: S1, dòng 108.
+	37
+	spurns
+HAMLET
+S1 · dòng 108
+	Danh từ số nhiều
+	những cú đá; sự hắt hủi
+	Sự khinh rẻ mà người có đức tài phải nhận
+	sự miệt thị
+	Nghĩa chuyển giữ sắc thái bị chà đạp. Nguồn: S1, dòng 108.
+	38
+	patient merit
+HAMLET
+S1 · dòng 109
+	Cụm danh từ
+	người có phẩm chất nhưng biết nhẫn nhịn
+	Người xứng đáng mà vẫn phải chịu khinh rẻ.
+	đức tài nhẫn nhục
+	Ngôn ngữ: merit ở đây gần với “người có công, có phẩm chất”. Nguồn: S1, dòng 109.
+	39
+	unworthy
+HAMLET
+S1 · dòng 109
+	Danh từ hóa / tính từ
+	kẻ không xứng đáng
+	Những người kém phẩm chất nhưng lại có quyền khinh rẻ người tốt.
+	kẻ bất tài
+	Văn học: Nằm trong cặp đối lập merit/unworthy. Nguồn: S1, dòng 109.
+	40
+	bare bodkin
+HAMLET
+S1 · dòng 111
+	Cụm danh từ
+	một lưỡi nhọn trần
+	Công cụ nhỏ có thể dùng để tự kết liễu.
+	một mũi dùi
+	Ngôn ngữ: Một trong các từ cổ khó chuyển tương đương. Nguồn: S1, dòng 111.
+	41
+	fardels
+HAMLET
+S1 · dòng 111
+	Danh từ số nhiều
+	những gánh nặng
+	Gánh nặng của đời sống con người.
+	gánh nặng
+	Ngôn ngữ: Từ cổ, hiện hầu như không dùng. Nguồn: S1, dòng 111.
+	42
+	weary life
+HAMLET
+S1 · dòng 112
+	Cụm danh từ
+	cuộc đời mệt mỏi
+	Cuộc sống kéo dài trong đau khổ và kiệt quệ.
+	cuộc đời mệt mỏi
+	Ngôn ngữ: weary nhấn cảm giác bị bào mòn. Nguồn: S1, dòng 112.
+	43
+	undiscover'd country
+HAMLET
+S1 · dòng 114
+	Cụm danh từ
+	vùng đất chưa khám phá
+	Thế giới sau cái chết.
+	cả một thế giới huyền bí
+	Văn học: Một trong các ẩn dụ quan trọng nhất. Nguồn: S1, dòng 114.
+	44
+	bourn
+HAMLET
+S1 · dòng 114
+	Danh từ cổ
+	ranh giới, miền biên
+	Ranh giới của cõi chết, nơi không ai trở về.
+	biên cương
+	Ngôn ngữ: Từ cổ. Nguồn: S1, dòng 114.
+	45
+	traveller
+HAMLET
+S1 · dòng 115
+	Danh từ
+	người lữ hành
+	Người chết được hình dung như kẻ đi sang một thế giới khác.
+	du khách
+	Văn học: Nằm trong ẩn dụ hành trình. Nguồn: S1, dòng 115.
+	46
+	native hue of resolution
+HAMLET
+S1 · dòng 119
+	Cụm danh từ
+	sắc màu tự nhiên của quyết tâm
+	Sức sống ban đầu của ý chí hành động
+	ngọn lửa của quyết tâm
+	Bản Việt chuyển hình ảnh màu sắc sang ngọn lửa. Nguồn: S1, dòng 119.
+	47
+	sicklied o'er
+HAMLET
+S1 · dòng 120
+	Cụm phân từ
+	bị phủ vẻ ốm yếu
+	Quyết tâm bị suy nghĩ làm cho mất sinh lực
+	nhợt nhạt ốm yếu đi
+	Tạo phép nhân hóa cho trạng thái tinh thần. Nguồn: S1, dòng 120.
+	48
+	pale cast of thought
+HAMLET
+S1 · dòng 120
+	Cụm danh từ
+	sắc nhợt của suy nghĩ
+	Suy tưởng làm ý chí hành động phai yếu
+	ánh leo lắt của ý nghĩ đó
+	Màu sắc và ánh sáng thể hiện đối lập hành động – suy tưởng. Nguồn: S1, dòng 120.
+	49
+	currents
+HAMLET
+S1 · dòng 122
+	Danh từ số nhiều
+	các dòng chảy
+	Hướng vận động của những dự định
+	xoay chiều đổi hướng
+	Tiếp nối cách hình dung hành động như chuyển động. Nguồn: S1, dòng 122.
+	50
+	remembrances
+OPHELIA
+S1 · dòng 132
+	Danh từ số nhiều
+	vật gợi nhớ
+	Những kỉ vật tình yêu Ophelia muốn trả
+	những kỉ vật
+	Không phải các hồi ức thuần túy trong câu này. Nguồn: S1, dòng 132.
+	51
+	words of so sweet breath composed
+OPHELIA
+S1 · dòng 140
+	Cụm danh từ
+	lời được tạo bằng hơi thở ngọt ngào
+	Lời yêu khiến kỉ vật trở nên quý giá
+	những lời xiết bao tình tứ
+	Cảm giác ngọt ngào được dùng để diễn tả lời nói tình yêu. Nguồn: S1, dòng 140.
+	52
+	their perfume lost
+OPHELIA
+S1 · dòng 141
+	Cụm tuyệt đối
+	hương thơm của chúng đã mất
+	Tình cảm gắn với kỉ vật không còn
+	hương đã tàn phai
+	Ẩn dụ hương thơm nối lời yêu với giá trị kỉ vật. Nguồn: S1, dòng 141.
+	53
+	inoculate our old stock
+HAMLET
+S1 · dòng 169
+	Cụm động từ
+	ghép vào gốc cũ
+	Đức hạnh không hoàn toàn cải tạo được bản tính vốn có
+	Không có đoạn Việt đối ứng trong file.
+	Ẩn dụ ghép cây diễn tả việc cải hóa con người. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 169.
+	54
+	crawling between earth and heaven
+HAMLET
+S1 · dòng 181
+	Cụm phân từ
+	bò giữa đất và trời
+	Tự hạ thấp kiếp sống của những kẻ như Hamlet
+	Không có đoạn Việt đối ứng trong file.
+	Crawling làm giảm vẻ cao quý của con người. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 181.
+	55
+	eye, tongue, sword
+OPHELIA
+S1 · dòng 215
+	Chuỗi danh từ
+	mắt, lưỡi, gươm
+	Các nét tài năng và vai trò Ophelia từng ngưỡng mộ
+	Không có đoạn Việt đối ứng trong file.
+	Chuỗi hình ảnh hoán dụ, không chỉ các vật thể riêng lẻ. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 215.
+	56
+	expectancy and rose of the fair state
+OPHELIA
+S1 · dòng 216
+	Cụm danh từ
+	niềm hi vọng và đóa hồng của đất nước
+	Hamlet như niềm hi vọng và tinh hoa của quốc gia
+	Không có đoạn Việt đối ứng trong file.
+	Hoa hồng là hình ảnh tôn vinh rồi đối lập với sự suy sụp. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 216.
+	57
+	glass of fashion
+OPHELIA
+S1 · dòng 217
+	Cụm danh từ
+	tấm gương phong thái
+	Hamlet từng là mẫu mực về phong cách ứng xử
+	Không có đoạn Việt đối ứng trong file.
+	Glass là gương; fashion không chỉ thời trang quần áo. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 217.
+	58
+	mould of form
+OPHELIA
+S1 · dòng 217
+	Cụm danh từ
+	khuôn mẫu hình thức
+	Hình mẫu đẹp đẽ để người khác noi theo
+	Không có đoạn Việt đối ứng trong file.
+	Song hành với glass of fashion. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 217.
+	59
+	honey of his music vows
+OPHELIA
+S1 · dòng 220
+	Cụm danh từ
+	mật ngọt của lời thề du dương
+	Những lời yêu từng khiến Ophelia say mê
+	Không có đoạn Việt đối ứng trong file.
+	Kết hợp vị giác và âm thanh để diễn tả sức quyến rũ của lời thề. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 220.
+	60
+	sovereign reason
+OPHELIA
+S1 · dòng 221
+	Cụm danh từ
+	lí trí tối cao
+	Năng lực trí tuệ vượt trội mà Ophelia từng thấy ở Hamlet
+	Không có đoạn Việt đối ứng trong file.
+	Sovereign nhấn phẩm chất cao quý và khả năng làm chủ. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 221.
+	61
+	sweet bells jangled
+OPHELIA
+S1 · dòng 222
+	Cụm danh từ và phân từ
+	chuông trong trẻo bị rung loạn
+	Lí trí Hamlet được ví như tiếng chuông mất hòa điệu
+	Không có đoạn Việt đối ứng trong file.
+	So sánh âm thanh thể hiện sự đổ vỡ trong cảm nhận của Ophelia. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 222.
+	62
+	unmatch'd form and feature
+OPHELIA
+S1 · dòng 223
+	Cụm danh từ
+	dáng vẻ không gì sánh
+	Vẻ đẹp và phong thái Hamlet từng có
+	Không có đoạn Việt đối ứng trong file.
+	Chuẩn mực lí tưởng được gợi lại để tăng độ tương phản. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 223.
+	63
+	blown youth
+OPHELIA
+S1 · dòng 223
+	Cụm danh từ
+	tuổi trẻ đang nở rộ
+	Sức sống thanh xuân ở độ viên mãn
+	Không có đoạn Việt đối ứng trong file.
+	Blown ở đây gợi hoa nở, không phải bị thổi bay. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 223.
+	64
+	Blasted with ecstasy
+OPHELIA
+S1 · dòng 224
+	Cụm phân từ
+	bị hủy hoại vì cuồng loạn
+	Tuổi trẻ của Hamlet như bị phá hủy bởi rối loạn tâm trí
+	Không có đoạn Việt đối ứng trong file.
+	Ecstasy ở đây không phải niềm vui cực độ. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 224.
+	65
+	sits on brood
+KING CLAUDIUS
+S1 · dòng 231
+	Cụm động từ
+	ngồi ấp
+	Nỗi u sầu như đang ấp ủ một điều nguy hiểm
+	Không có đoạn Việt đối ứng trong file.
+	Ẩn dụ ấp trứng phát triển tiếp qua hatch và disclose. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 231.
+	66
+	hatch
+KING CLAUDIUS
+S1 · dòng 232
+	Danh từ
+	sự nở
+	Kết quả có thể sinh ra từ điều Hamlet ấp ủ
+	Không có đoạn Việt đối ứng trong file.
+	Từ hình ảnh ấp trứng chuyển sang hậu quả chính trị. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 232.
+	67
+	something-settled matter
+KING CLAUDIUS
+S1 · dòng 239
+	Cụm danh từ
+	điều đã phần nào lắng đọng
+	Mối bận tâm đã bám vào tâm hồn Hamlet
+	Không có đoạn Việt đối ứng trong file.
+	Something ở cấu trúc này có sắc thái mức độ; giữ cả cụm để đọc. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 239.
+	68
+	brains still beating
+KING CLAUDIUS
+S1 · dòng 240
+	Cụm danh từ và phân từ
+	trí óc liên tục đập vào
+	Hamlet không ngừng suy nghĩ về điều ám ảnh
+	Không có đoạn Việt đối ứng trong file.
+	Still ở đây là liên tục, không phải đứng yên. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 240.
+	Nhóm 4 Cảm xúc và trạng thái tinh thần
+STT
+	Từ/cụm từ – vị trí xuất hiện
+	Từ loại
+	Nghĩa cơ bản
+	Nghĩa trong ngữ cảnh
+	Cách dịch trong SGK
+	Chú giải và nguồn
+	69
+	confusion
+KING CLAUDIUS
+S1 · dòng 6
+	Danh từ
+	sự rối loạn
+	Trạng thái rối trí mà nhà vua cho rằng Hamlet biểu lộ
+	rối loạn tâm thần
+	Đặt cạnh puts on để thấy sắc thái nghi ngờ sự thể hiện bên ngoài. Nguồn: S1, dòng 6.
+	70
+	turbulent
+KING CLAUDIUS
+S1 · dòng 8
+	Tính từ
+	náo động; dữ dội
+	Đặc điểm của những cơn điên không yên ổn
+	dữ dội
+	Bổ nghĩa cho lunacy cùng dangerous. Nguồn: S1, dòng 8.
+	71
+	dangerous lunacy
+KING CLAUDIUS
+S1 · dòng 8
+	Cụm danh từ
+	cơn điên nguy hiểm
+	Tình trạng Hamlet bị cung đình xem là mối đe dọa
+	những cơn điên dữ dội, hiểm nghèo
+	Ghi nhận cách nhân vật khác mô tả Hamlet, không chẩn đoán bệnh. Nguồn: S1, dòng 8.
+	72
+	distracted
+ROSENCRANTZ
+S1 · dòng 10
+	Phân từ / tính từ
+	phân tán; rối trí
+	Mất khả năng làm chủ tinh thần theo lời Rosencrantz
+	bị mất trí
+	Nghĩa trong lời kịch mạnh hơn xao nhãng thông thường. Nguồn: S1, dòng 10.
+	73
+	crafty madness
+GUILDENSTERN
+S1 · dòng 14
+	Cụm danh từ
+	sự điên rồ tinh quái
+	Cách biểu lộ điên khéo léo để tránh bị dò xét
+	những cơn điên khôn khéo
+	Kết hợp hai nét tưởng như trái ngược: mất trí và tính toán. Nguồn: S1, dòng 14.
+	74
+	true state
+GUILDENSTERN
+S1 · dòng 16
+	Cụm danh từ
+	trạng thái thực
+	Tình trạng bên trong khác biểu hiện mà người ngoài thấy
+	thực trạng tâm hồn mình
+	Gắn với đối lập vẻ ngoài và bản chất. Nguồn: S1, dòng 16.
+	75
+	forcing of his disposition
+GUILDENSTERN
+S1 · dòng 22
+	Cụm danh từ
+	sự gò ép tính khí
+	Hamlet phải gượng mình trong giao tiếp
+	có vẻ gì gượng gạo
+	Disposition là tâm tính hoặc khuynh hướng tinh thần. Nguồn: S1, dòng 22.
+	76
+	content
+KING CLAUDIUS
+S1 · dòng 41
+	Động từ
+	làm hài lòng
+	Tin Hamlet thích đoàn kịch khiến vua hài lòng
+	Trẫm hài lòng
+	Trong doth much content me, content là động từ. Nguồn: S1, dòng 41.
+	77
+	delights
+KING CLAUDIUS
+S1 · dòng 44
+	Danh từ số nhiều
+	niềm vui
+	Những thú vui mà vua muốn Hamlet hướng tới
+	những trò giải trí ấy
+	Đối lập với tình trạng u uất mà cung đình đang quan sát. Nguồn: S1, dòng 44.
+	78
+	affliction
+KING CLAUDIUS
+S1 · dòng 57
+	Danh từ
+	nỗi đau; sự khổ sở
+	Đau khổ do tình yêu được vua đặt thành giả thuyết
+	bệnh tương tư
+	Không coi giả thuyết của vua là kết luận của tác phẩm. Nguồn: S1, dòng 57.
+	79
+	wildness
+QUEEN GERTRUDE
+S1 · dòng 63
+	Danh từ
+	sự mất kiểm soát
+	Trạng thái bất thường của Hamlet trong lời hoàng hậu
+	bệnh hoạn
+	Thể hiện góc nhìn của người nói. Nguồn: S1, dòng 63.
+	80
+	heavy burthen
+KING CLAUDIUS
+S1 · dòng 85
+	Cụm danh từ
+	gánh nặng nặng nề
+	Sức đè của tội lỗi lên vua
+	gánh nặng của tội ác
+	Burthen là dạng viết trong bản nguồn. Nguồn: S1, dòng 85.
+	81
+	suffer
+HAMLET
+S1 · dòng 92
+	Động từ
+	chịu đựng
+	Cam chịu những đòn đánh của số phận mà chưa chống lại.
+	Chịu đựng
+	Văn học: Đối lập với “take arms”. Nguồn: S1, dòng 92.
+	82
+	pause
+HAMLET
+S1 · dòng 103
+	Danh từ / động từ
+	dừng lại
+	Do dự, đình lại trước khả năng có “giấc mơ” sau cái chết.
+	ngừng lại mà suy nghĩ
+	Ngôn ngữ: Không chỉ dừng về thời gian, mà là dừng trong quyết định. Nguồn: S1, dòng 103.
+	83
+	calamity
+HAMLET
+S1 · dòng 104
+	Danh từ
+	tai họa
+	Tổng thể đau khổ làm cuộc đời kéo dài trở thành gánh nặng.
+	tai hoạ
+	Ngôn ngữ: Không chỉ một biến cố cụ thể. Nguồn: S1, dòng 104.
+	84
+	despised
+HAMLET
+S1 · dòng 107
+	Phân từ/tính từ
+	bị khinh rẻ
+	Trạng thái tổn thương vì tình yêu không được trân trọng.
+	tình yêu tuyệt vọng
+	Ngôn ngữ: Thuộc cụm “despised love”. Nguồn: S1, dòng 107.
+	85
+	patient
+HAMLET
+S1 · dòng 109
+	Tính từ
+	nhẫn nhịn, chịu đựng
+	Nhấn sự cam chịu kéo dài của người xứng đáng.
+	nhẫn nhục
+	Ngôn ngữ: Không phải “bệnh nhân”. Nguồn: S1, dòng 109.
+	86
+	grunt and sweat
+HAMLET
+S1 · dòng 112
+	Cụm động từ
+	rên và đổ mồ hôi
+	Sự nhọc nhằn khi phải tiếp tục sống
+	than vãn rên rỉ, đổ mồ hôi
+	Ghép âm thanh và cảm giác thân thể để cụ thể hóa đau khổ. Nguồn: S1, dòng 112.
+	87
+	weary
+HAMLET
+S1 · dòng 112
+	Tính từ
+	mệt mỏi, kiệt sức
+	Trạng thái tinh thần bị cuộc sống bào mòn lâu dài.
+	mệt mỏi
+	Ngôn ngữ: Sắc thái sâu hơn tired. Nguồn: S1, dòng 112.
+	88
+	dread
+HAMLET
+S1 · dòng 113
+	Danh từ
+	nỗi khiếp sợ
+	Nỗi sợ sâu sắc trước điều không biết sau cái chết.
+	sợ một cái gì mênh mang sau khi chết
+	Ngôn ngữ: Mạnh hơn fear. Nguồn: S1, dòng 113.
+	89
+	puzzles the will
+HAMLET
+S1 · dòng 115
+	Cụm động từ
+	làm ý chí bối rối
+	Điều chưa biết sau cái chết khiến ý chí không thể quyết định.
+	làm cho tâm trí rối bời
+	Ngôn ngữ: will gần “ý chí” hơn “tâm trí”. Nguồn: S1, dòng 115.
+	90
+	conscience
+HAMLET
+S1 · dòng 118
+	Danh từ
+	lương tâm; ý thức
+	Khả năng tự suy xét khiến con người chùn bước.
+	nỗi vướng mắc của tâm tư
+	Ngôn ngữ: Từ đa nghĩa, nhưng ở đây xếp theo trạng thái tinh thần. Nguồn: S1, dòng 118.
+	91
+	cowards
+HAMLET
+S1 · dòng 118
+	Danh từ
+	những kẻ hèn nhát
+	Sự suy nghĩ quá mức khiến con người mất dũng khí hành động.
+	hèn mạt
+	Giá trị phân tích: Cần lưu ý sắc thái bản dịch. Nguồn: S1, dòng 118.
+	92
+	resolution
+HAMLET
+S1 · dòng 119
+	Danh từ
+	quyết tâm
+	Ý chí hành động mạnh mẽ ban đầu.
+	quyết tâm
+	Văn học: Đối lập với thought. Nguồn: S1, dòng 119.
+	93
+	thought
+HAMLET
+S1 · dòng 120
+	Danh từ
+	suy nghĩ
+	Suy xét quá nhiều làm quyết tâm mất sức mạnh.
+	ý nghĩ
+	Văn học: Trung tâm tâm lí của Hăm-lét. Nguồn: S1, dòng 120.
+	94
+	humbly
+HAMLET
+S1 · dòng 130
+	Trạng từ
+	khiêm nhường
+	Sắc thái lễ phép trong lời cảm ơn
+	Xin đa tạ cô em
+	Lễ nghi bề mặt đi trước cuộc đối thoại căng thẳng. Nguồn: S1, dòng 130.
+	95
+	longed
+OPHELIA
+S1 · dòng 133
+	Động từ quá khứ
+	mong mỏi
+	Ophelia muốn trả lại kỉ vật từ lâu
+	vẫn mong được gửi lại
+	Longed long tạo nhấn mạnh qua lặp âm và ý. Nguồn: S1, dòng 133.
+	96
+	unkind
+OPHELIA
+S1 · dòng 143
+	Tính từ
+	không tử tế; thiếu tình
+	Sự lạnh nhạt của người từng trao quà
+	thờ ơ lạnh nhạt
+	Sắc thái tình cảm quyết định giá trị món quà. Nguồn: S1, dòng 143.
+	97
+	deceived
+OPHELIA
+S1 · dòng 172
+	Phân từ / tính từ
+	bị lừa dối
+	Ophelia nhận ra mình đã tin vào một tình yêu bị phủ nhận
+	Không có đoạn Việt đối ứng trong file.
+	Thể hiện tổn thương sau lời Hamlet phủ nhận tình yêu. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 172.
+	98
+	accuse
+HAMLET
+S1 · dòng 176
+	Động từ
+	buộc tội
+	Hamlet tự kể những lỗi xấu có thể quy cho mình
+	Không có đoạn Việt đối ứng trong file.
+	Lời tự kết tội nằm trong chuỗi phê phán con người. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 176.
+	99
+	revengeful
+HAMLET
+S1 · dòng 178
+	Tính từ
+	muốn trả thù
+	Hamlet tự nhận có khuynh hướng báo thù
+	Không có đoạn Việt đối ứng trong file.
+	Một nét tự mô tả, không nên tách khỏi tình huống đối thoại. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 178.
+	100
+	ambitious
+HAMLET
+S1 · dòng 178
+	Tính từ
+	tham vọng
+	Hamlet tự nhận có ham muốn lớn về địa vị hoặc quyền lực
+	Không có đoạn Việt đối ứng trong file.
+	Cùng proud và revengeful tạo chuỗi phẩm chất tiêu cực trong lời tự thú. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 178.
+	101
+	plague
+HAMLET
+S1 · dòng 193
+	Danh từ
+	tai họa; điều giày vò
+	Lời dự báo đau khổ Hamlet trao thay của hồi môn
+	Không có đoạn Việt đối ứng trong file.
+	Không cần hiểu là một bệnh dịch cụ thể. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 193.
+	102
+	restore him
+OPHELIA
+S1 · dòng 201
+	Cụm động từ
+	khôi phục chàng
+	Mong Hamlet trở lại trạng thái trước đây
+	Không có đoạn Việt đối ứng trong file.
+	Phản ánh cách Ophelia nhìn nhận sự biến đổi của Hamlet. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 201.
+	103
+	wantonness
+HAMLET
+S1 · dòng 206
+	Danh từ
+	sự phóng túng
+	Lối ứng xử Hamlet quy là thiếu đoan chính
+	Không có đoạn Việt đối ứng trong file.
+	Phản ánh sự công kích phụ nữ trong lời thoại. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 206.
+	104
+	o'erthrown
+OPHELIA
+S1 · dòng 214
+	Phân từ
+	bị lật đổ; bị đánh gục
+	Tâm hồn cao quý của Hamlet bị Ophelia xem là đã suy sụp
+	Không có đoạn Việt đối ứng trong file.
+	Ẩn dụ sụp đổ cho sự thay đổi tinh thần. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 214.
+	105
+	deject
+OPHELIA
+S1 · dòng 219
+	Tính từ
+	buồn bã; suy sụp
+	Ophelia tự xem mình là người đau khổ nhất
+	Không có đoạn Việt đối ứng trong file.
+	Dạng tính từ giữ nguyên trong bản nguồn. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 219.
+	106
+	wretched
+OPHELIA
+S1 · dòng 219
+	Tính từ
+	khốn khổ
+	Nỗi bất hạnh Ophelia cảm thấy sau cuộc gặp
+	Không có đoạn Việt đối ứng trong file.
+	Đứng cạnh deject để tăng mức độ bi thương. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 219.
+	107
+	woe is me
+OPHELIA
+S1 · dòng 224
+	Lời cảm thán
+	khổ thay cho tôi
+	Tiếng than của Ophelia về điều mình chứng kiến
+	Không có đoạn Việt đối ứng trong file.
+	Kết thúc lời than bằng nỗi đau cá nhân. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 224.
+	108
+	affections
+KING CLAUDIUS
+S1 · dòng 228
+	Danh từ số nhiều
+	tình cảm; khuynh hướng
+	Những xúc cảm của Hamlet mà vua đang đánh giá
+	Không có đoạn Việt đối ứng trong file.
+	Vua không cho rằng tình yêu giải thích đủ sự bất thường. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 228.
+	109
+	melancholy
+KING CLAUDIUS
+S1 · dòng 231
+	Danh từ
+	u sầu
+	Trạng thái nặng nề mà vua cho đang bao phủ tâm hồn Hamlet
+	Không có đoạn Việt đối ứng trong file.
+	Từ mô tả của nhân vật, không phải chẩn đoán y khoa hiện đại. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 231.
+	110
+	determination
+KING CLAUDIUS
+S1 · dòng 234
+	Danh từ
+	quyết định; sự quyết tâm
+	Quyết định nhanh của vua về việc đưa Hamlet đi
+	Không có đoạn Việt đối ứng trong file.
+	Đối chiếu với sự do dự trong độc thoại Hamlet. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 234.
+	111
+	grief
+LORD POLONIUS
+S1 · dòng 244
+	Danh từ
+	nỗi đau buồn
+	Đau khổ của Hamlet mà Polonius muốn dò hỏi
+	Không có đoạn Việt đối ứng trong file.
+	Lặp trong đoạn cuối, làm trọng tâm của cuộc điều tra. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 244.
+	112
+	neglected love
+LORD POLONIUS
+S1 · dòng 245
+	Cụm danh từ
+	tình yêu bị bỏ mặc
+	Tình yêu không được đáp lại theo giả thuyết Polonius
+	Không có đoạn Việt đối ứng trong file.
+	Phân biệt lời suy đoán của Polonius với kết luận của vua. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 245.
+	Nhóm 5 Văn hóa và lịch sử
+STT
+	Từ/cụm từ – vị trí xuất hiện
+	Từ loại
+	Nghĩa cơ bản
+	Nghĩa trong ngữ cảnh
+	Cách dịch trong SGK
+	Chú giải và nguồn
+	113
+	gentleman
+ROSENCRANTZ
+S1 · dòng 20
+	Danh từ
+	người lịch thiệp; người có địa vị
+	Cách tiếp đãi đúng phép của Hamlet
+	một người lịch thiệp
+	Nhấn phong thái ứng xử trong cung đình. Nguồn: S1, dòng 20.
+	114
+	pastime
+QUEEN GERTRUDE
+S1 · dòng 28
+	Danh từ
+	trò tiêu khiển
+	Hoạt động giúp Hamlet giải khuây
+	tiêu khiển
+	Gắn với việc mời đoàn diễn kịch. Nguồn: S1, dòng 28.
+	115
+	court
+ROSENCRANTZ
+S1 · dòng 33
+	Danh từ
+	triều đình
+	Không gian quyền lực, dò xét và thao túng bao quanh Hăm-lét.
+	cung
+	Văn học: SGK nhấn mạnh bầu không khí bị theo dõi. Nguồn: S1, dòng 33.
+	116
+	majesties
+LORD POLONIUS
+S1 · dòng 38
+	Danh từ số nhiều
+	các bậc quân vương
+	Cách kính xưng vua và hoàng hậu
+	bệ hạ và lệnh bà
+	Xưng hô thể hiện trật tự quyền lực. Nguồn: S1, dòng 38.
+	117
+	lawful espials
+KING CLAUDIUS
+S1 · dòng 53
+	Cụm danh từ
+	những người do thám hợp pháp
+	Vua tự gọi mình và Polonius là người theo dõi chính đáng
+	hai thám tử hợp pháp
+	Cách tự biện minh cho hành vi giám sát. Nguồn: S1, dòng 53.
+	118
+	virtues
+QUEEN GERTRUDE
+S1 · dòng 63
+	Danh từ số nhiều
+	các phẩm chất tốt
+	Đức hạnh Ophelia được hi vọng có thể giúp Hamlet
+	đức hạnh
+	Gắn tình yêu với trật tự đạo đức cung đình. Nguồn: S1, dòng 63.
+	119
+	honours
+QUEEN GERTRUDE
+S1 · dòng 65
+	Danh từ số nhiều
+	danh dự
+	Danh dự của Hamlet và Ophelia
+	danh dự của cả hai con
+	Danh dự cá nhân gắn với chuẩn mực xã hội. Nguồn: S1, dòng 65.
+	120
+	Gracious
+LORD POLONIUS
+S1 · dòng 70
+	Từ kính xưng
+	cao quý; nhân từ
+	Lối thưa gửi kính trọng với vua
+	Xin Bệ hạ
+	Được dùng như lời xưng hô trong câu của Polonius. Nguồn: S1, dòng 70.
+	121
+	devotion's visage
+LORD POLONIUS
+S1 · dòng 76
+	Cụm danh từ
+	khuôn mặt sùng đạo
+	Vẻ thành kính có thể được dùng để che sự giả dối
+	cái vẻ trầm mặc thành kính
+	Visage là diện mạo; nhấn lớp vỏ của hành vi. Nguồn: S1, dòng 76.
+	122
+	pious action
+LORD POLONIUS
+S1 · dòng 77
+	Cụm danh từ
+	hành vi mộ đạo
+	Cử chỉ ngoan đạo dùng để tạo ấn tượng tốt
+	bộ điệu chân tu
+	Đặt trong lời phê phán đạo đức giả. Nguồn: S1, dòng 77.
+	123
+	devil
+LORD POLONIUS
+S1 · dòng 78
+	Danh từ
+	ma quỷ
+	Cái ác có thể được che bằng vẻ thành kính
+	ma quỷ
+	Hình tượng tôn giáo được dùng trong lập luận đạo đức. Nguồn: S1, dòng 78.
+	124
+	harlot
+KING CLAUDIUS
+S1 · dòng 82
+	Danh từ
+	gái mại dâm
+	Nhân vật được vua dùng trong so sánh về sự tô vẽ
+	gái hồng lâu
+	Từ mang sắc thái phán xét trong lời nhân vật. Nguồn: S1, dòng 82.
+	125
+	fortune
+HAMLET
+S1 · dòng 93
+	Danh từ
+	vận mệnh
+	Quan niệm Phục hưng về đời người chịu tác động của Fortune.
+	số mệnh
+	Ngôn ngữ: Không phải “tài sản” hay “may mắn”. Nguồn: S1, dòng 93.
+	126
+	Devoutly
+HAMLET
+S1 · dòng 99
+	Trạng từ
+	thành kính; tha thiết
+	Mong mỏi sâu sắc một sự kết thúc đau khổ
+	chẳng đáng mong muốn sao
+	Trong câu này nhấn cường độ mong muốn. Nguồn: S1, dòng 99.
+	127
+	nymph
+HAMLET
+S1 · dòng 124
+	Danh từ riêng loại hình
+	nữ thần tự nhiên
+	Cách Hăm-lét gọi Ô-phê-li-a bằng một hình ảnh lí tưởng hóa cổ điển.
+	Nữ thần
+	Lịch sử – văn hóa: Gốc Hy Lạp – La Mã. Nguồn: S1, dòng 124.
+	128
+	thy
+HAMLET
+S1 · dòng 124
+	Từ hạn định sở hữu
+	của ngươi / của nàng
+	Cách Hamlet nói về lời cầu nguyện của Ophelia
+	nàng
+	Dạng đại từ trong bản kịch; dịch tùy quan hệ nhân vật. Nguồn: S1, dòng 124.
+	129
+	orisons
+HAMLET
+S1 · dòng 124
+	Danh từ số nhiều, cổ
+	những lời cầu nguyện
+	Hăm-lét nhờ Ô-phê-li-a nhớ tới tội lỗi của mình trong lời cầu nguyện.
+	khi nàng cầu nguyện
+	Lịch sử – văn hóa: Từ cổ, gắn với Kitô giáo. Nguồn: S1, dòng 124.
+	130
+	sins
+HAMLET
+S1 · dòng 125
+	Danh từ số nhiều
+	tội lỗi
+	Tội lỗi xét trong quan niệm đạo đức và tôn giáo Kitô giáo.
+	những tội lỗi
+	Lịch sử – văn hóa: Đi cùng orisons. Nguồn: S1, dòng 125.
+	131
+	your honour
+OPHELIA
+S1 · dòng 128
+	Cụm kính xưng
+	ngài; bậc đáng kính
+	Cách Ophelia hỏi thăm Hamlet
+	Điện hạ
+	Không dịch từng chữ là danh dự của bạn. Nguồn: S1, dòng 128.
+	132
+	noble mind
+OPHELIA
+S1 · dòng 142
+	Cụm danh từ
+	tâm hồn cao quý
+	Người coi trọng tình cảm hơn giá trị vật chất
+	một tâm hồn cao quý
+	Cuối cảnh Ophelia còn dùng cụm này để nói về Hamlet. Nguồn: S1, dòng 142.
+	133
+	honesty
+HAMLET
+S1 · dòng 154
+	Danh từ
+	đức hạnh, sự trong sạch
+	Trong ngữ cảnh phụ nữ thời Elizabeth, có thể liên quan phẩm hạnh và trinh tiết.
+	đức hạnh
+	Ngôn ngữ: Nghĩa lịch sử khác với “honesty = trung thực” hiện nay. Nguồn: S1, dòng 154.
+	134
+	beauty
+HAMLET
+S1 · dòng 155
+	Danh từ
+	vẻ đẹp
+	Nhan sắc được đặt trong quan hệ căng thẳng với đức hạnh.
+	nhan sắc
+	Văn học: SGK trực tiếp đặt vấn đề mối quan hệ nhan sắc – đức hạnh. Nguồn: S1, dòng 155.
+	135
+	nunnery
+HAMLET
+S1 · dòng 174
+	Danh từ
+	tu viện nữ
+	Vừa có nghĩa trực tiếp là tu viện, vừa có lịch sử tranh luận về sắc thái hàm ý.
+	Không có đoạn Việt đối ứng trong file.
+	Ngôn ngữ: Nghĩa trực tiếp là tu viện nữ; không tự gán nghĩa hàm ẩn ngoài ngữ liệu. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 174.
+	136
+	breeder of sinners
+HAMLET
+S1 · dòng 175
+	Cụm danh từ
+	người sinh ra những kẻ có tội
+	Hamlet xem sinh nở là tiếp tục nhân rộng tội lỗi
+	Không có đoạn Việt đối ứng trong file.
+	Cách nói cay nghiệt thuộc lời nhân vật, không phải quan điểm trung tính. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 175.
+	137
+	offences
+HAMLET
+S1 · dòng 178
+	Danh từ số nhiều
+	lỗi lầm; sự vi phạm
+	Những điều xấu Hamlet tự nhận có thể thực hiện
+	Không có đoạn Việt đối ứng trong file.
+	Không thu hẹp vào hành vi phạm pháp theo nghĩa hiện đại. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 178.
+	138
+	arrant knaves
+HAMLET
+S1 · dòng 182
+	Cụm danh từ
+	những kẻ đểu cáng hoàn toàn
+	Lời Hamlet kết tội cả bản thân lẫn người đời
+	Không có đoạn Việt đối ứng trong file.
+	Arrant tăng mạnh sắc thái phán xét của knaves. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 182.
+	139
+	dowry
+HAMLET
+S1 · dòng 194
+	Danh từ
+	của hồi môn
+	Hamlet dùng lời nguyền làm món quà cưới cho Ophelia
+	Không có đoạn Việt đối ứng trong file.
+	Từ văn hóa hôn nhân đặt trong lối nói mỉa mai. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 194.
+	140
+	calumny
+HAMLET
+S1 · dòng 195
+	Danh từ
+	sự vu khống
+	Lời đồn độc ác mà phụ nữ vẫn phải chịu
+	Không có đoạn Việt đối ứng trong file.
+	Phân biệt vu khống với lời phê bình có căn cứ. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 195.
+	141
+	heavenly powers
+OPHELIA
+S1 · dòng 201
+	Cụm danh từ
+	các quyền năng trên trời
+	Ophelia cầu xin thần linh giúp Hamlet bình phục
+	Không có đoạn Việt đối ứng trong file.
+	Lời cầu cứu thể hiện bất lực và lo âu. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 201.
+	142
+	courtier's
+OPHELIA
+S1 · dòng 215
+	Danh từ
+	người trong triều
+	Một phương diện của hình mẫu Hamlet trong mắt Ophelia
+	Không có đoạn Việt đối ứng trong file.
+	Trong nguồn xuất hiện dạng sở hữu courtier's. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 215.
+	143
+	soldier's
+OPHELIA
+S1 · dòng 215
+	Danh từ
+	người lính
+	Phương diện võ nghiệp của Hamlet được Ophelia gợi lại
+	Không có đoạn Việt đối ứng trong file.
+	Trong nguồn xuất hiện dạng sở hữu soldier's. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 215.
+	144
+	scholar's
+OPHELIA
+S1 · dòng 215
+	Danh từ
+	học giả; người học thức
+	Phương diện trí tuệ của Hamlet
+	Không có đoạn Việt đối ứng trong file.
+	Trong nguồn xuất hiện dạng sở hữu scholar's. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 215.
+	145
+	neglected tribute
+KING CLAUDIUS
+S1 · dòng 236
+	Cụm danh từ
+	cống nạp bị bỏ bê
+	Khoản cống mà vua dùng làm lí do đưa Hamlet sang Anh
+	Không có đoạn Việt đối ứng trong file.
+	Chi tiết quan hệ quyền lực giữa các quốc gia trong thế giới vở kịch. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 236.
+	Nhóm 6 Thành ngữ lời dẫn và cụm cần hiểu toàn bộ
+STT
+	Từ/cụm từ – vị trí xuất hiện
+	Từ loại
+	Nghĩa cơ bản
+	Nghĩa trong ngữ cảnh
+	Cách dịch trong SGK
+	Chú giải và nguồn
+	146
+	by no means
+ROSENCRANTZ
+S1 · dòng 11
+	Cụm trạng từ
+	không bằng bất cứ cách nào
+	Nhất định không nói nguyên nhân
+	nhất định người không nói
+	Cụm nhấn mạnh sự phủ định. Nguồn: S1, dòng 11.
+	147
+	keeps aloof
+GUILDENSTERN
+S1 · dòng 14
+	Cụm động từ
+	giữ khoảng cách
+	Lảng tránh khi người khác muốn hỏi sâu
+	đánh trống lảng
+	Không chỉ khoảng cách không gian. Nguồn: S1, dòng 14.
+	148
+	it so fell out
+ROSENCRANTZ
+S1 · dòng 30
+	Mệnh đề cố định
+	chuyện xảy ra như thế
+	Cuộc gặp đoàn diễn được kể là tình cờ
+	tình cờ
+	Fall out ở đây là xảy ra, không phải cãi nhau. Nguồn: S1, dòng 30.
+	149
+	With all my heart
+KING CLAUDIUS
+S1 · dòng 41
+	Cụm cố định
+	bằng cả tấm lòng
+	Vua bày tỏ sự vui lòng tán thành
+	Trẫm rất vui lòng
+	Công thức đồng ý nhiệt tình. Nguồn: S1, dòng 41.
+	150
+	give him a further edge
+KING CLAUDIUS
+S1 · dòng 43
+	Cụm động từ
+	làm sắc thêm
+	Khơi thêm hứng thú của Hamlet đối với diễn kịch
+	khuyến khích thêm thái tử nữa
+	Edge được chuyển từ độ sắc sang sự hăng hái. Nguồn: S1, dòng 43.
+	151
+	seeing, unseen
+KING CLAUDIUS
+S1 · dòng 54
+	Cụm phân từ
+	nhìn thấy mà không bị thấy
+	Ẩn mình quan sát cuộc gặp Hamlet và Ophelia
+	nhìn thấy hết mà không ai nhìn thấy mình
+	Cấu trúc đối ứng làm rõ tình thế theo dõi bí mật. Nguồn: S1, dòng 54.
+	152
+	wonted way
+QUEEN GERTRUDE
+S1 · dòng 64
+	Cụm danh từ
+	nếp thường lệ
+	Trạng thái bình thường trước đây của Hamlet
+	trở lại bình thường
+	Wonted nghĩa là quen thuộc, thường có. Nguồn: S1, dòng 64.
+	153
+	sugar o'er
+LORD POLONIUS
+S1 · dòng 77
+	Cụm động từ
+	phủ đường lên
+	Làm điều xấu có vẻ tốt đẹp, dễ chấp nhận
+	Không có cụm dịch tách riêng; xem ngữ cảnh.
+	Hình ảnh vị ngọt biểu hiện sự che đậy. Nguồn: S1, dòng 77.
+	154
+	flesh is heir to
+HAMLET
+S1 · dòng 98
+	Mệnh đề
+	xác thịt được thừa hưởng
+	Thân phận con người tất yếu phải nhận những tổn thương
+	hình hài phải chịu đựng
+	Heir chuyển nghĩa thừa kế sang sự tiếp nhận đau khổ. Nguồn: S1, dòng 98.
+	155
+	to die, to sleep
+HAMLET
+S1 · dòng 99
+	Cụm song hành
+	chết, ngủ
+	Cái chết được hình dung như một giấc ngủ giải thoát con người khỏi đau khổ.
+	Chết, ngủ
+	Ngôn ngữ: Không nên tách rời hai động từ. Nguồn: S1, dòng 99.
+	156
+	To sleep: perchance to dream
+HAMLET
+S1 · dòng 100
+	Cụm động từ
+	ngủ, có lẽ mơ
+	Chính khả năng “mơ” làm ý niệm cái chết trở nên bất định.
+	Ngủ, có thể chỉ là mơ
+	Văn học: Bước ngoặt của lập luận. Nguồn: S1, dòng 100.
+	157
+	there’s the rub
+HAMLET
+S1 · dòng 100
+	Cụm thành ngữ
+	đó là điểm vướng
+	Điều cản trở lựa chọn cái chết là sự không biết điều gì xảy ra sau đó.
+	Đây mới là điều khó khăn
+	Ngôn ngữ: Không dịch từng chữ rub. Nguồn: S1, dòng 100.
+	158
+	shuffled off this mortal coil
+HAMLET
+S1 · dòng 102
+	Cụm thành ngữ/hình ảnh
+	thoát khỏi ràng buộc trần thế
+	Chết và rời bỏ thân phận hữu hạn của con người.
+	thoát khỏi cái thể xác trần tục này
+	Ngôn ngữ: coil rất khó dịch trực tiếp. Nguồn: S1, dòng 102.
+	159
+	No traveller returns
+HAMLET
+S1 · dòng 115
+	Mệnh đề
+	không người lữ khách nào trở về
+	Không người chết nào trở lại để xác nhận thế giới bên kia ra sao.
+	không một du khách nào còn quay trở lại
+	Văn học: Thuộc ẩn dụ hành trình. Nguồn: S1, dòng 115.
+	160
+	bear those ills we have
+HAMLET
+S1 · dòng 116
+	Cụm động từ
+	chịu những đau khổ hiện có
+	Con người chấp nhận khổ đau quen thuộc vì sợ điều chưa biết.
+	cam chịu mọi khổ nhục trên cõi thế này
+	Văn học: Đặt trong cặp với “fly to others”. Nguồn: S1, dòng 116.
+	161
+	fly to others that we know not of
+HAMLET
+S1 · dòng 117
+	Cụm động từ
+	chạy đến những điều khác chưa biết
+	Chọn cái chết đồng nghĩa bước vào một loại khổ đau không thể đoán trước.
+	bay tới những nỗi khổ nhục khác mà ta chưa hề biết tới
+	Ngôn ngữ: Không nên hiểu fly là bay vật lí. Nguồn: S1, dòng 117.
+	162
+	make cowards of us all
+HAMLET
+S1 · dòng 118
+	Cụm động từ
+	biến tất cả thành kẻ hèn nhát
+	Sự tự ý thức làm con người ngần ngại hành động.
+	làm cho chúng ta trở thành hèn mạt tất cả
+	Ngôn ngữ: Ý nghĩa nằm ở toàn cụm. Nguồn: S1, dòng 118.
+	163
+	turn awry
+HAMLET
+S1 · dòng 122
+	Cụm động từ
+	chệch hướng
+	Kế hoạch đổi hướng dưới tác động của suy nghĩ
+	xoay chiều đổi hướng
+	Awry gợi sự lệch khỏi đường đi dự định. Nguồn: S1, dòng 122.
+	164
+	lose the name of action
+HAMLET
+S1 · dòng 123
+	Cụm động từ
+	mất tên gọi hành động
+	Dự định không được thực hiện
+	chẳng thể biến thành hành động
+	Kết thúc mạch lập luận về suy tưởng và trì hoãn. Nguồn: S1, dòng 123.
+	165
+	Soft you now
+HAMLET
+S1 · dòng 123
+	Lời cảm thán
+	khoan; khẽ thôi
+	Hamlet ngắt suy tưởng khi nhận ra Ophelia
+	Thôi khẽ chứ
+	Đánh dấu chuyển từ độc thoại sang đối thoại. Nguồn: S1, dòng 123.
+	166
+	well, well, well
+HAMLET
+S1 · dòng 130
+	Cụm lặp
+	khỏe; tốt
+	Lời trả lời lặp lại ba lần của Hamlet
+	như thường, như thường, như thường
+	Phép lặp có thể gợi sự máy móc hoặc xa cách; phụ thuộc diễn xuất. Nguồn: S1, dòng 130.
+	167
+	Rich gifts wax poor when givers prove unkind
+OPHELIA
+S1 · dòng 143
+	Mệnh đề
+	quà quý hóa nghèo khi người tặng thiếu tình
+	Kỉ vật mất ý nghĩa khi tình yêu thay đổi
+	quà tặng quý giá đến đâu chăng nữa, nào còn có ý nghĩa gì một khi người trao đã thờ ơ lạnh nhạt
+	Lời mang tính khái quát; không mặc nhiên gọi là tục ngữ. Nguồn: S1, dòng 143.
+	168
+	admit no discourse
+HAMLET
+S1 · dòng 155
+	Cụm động từ
+	không cho phép trò chuyện
+	Đức hạnh không nên giao tiếp với nhan sắc
+	đức hạnh làm sao có thể nói chuyện được với nhan sắc của cô
+	Nhân hóa hai phẩm chất như những chủ thể có thể trò chuyện. Nguồn: S1, dòng 155.
+	169
+	time gives it proof
+HAMLET
+S1 · dòng 164
+	Mệnh đề
+	thời đại chứng minh điều ấy
+	Hiện thực được Hamlet viện làm bằng chứng cho nghịch lí
+	ngày nay thì đã được chứng thực rồi
+	Lời phán xét cá nhân mở sang sự phê phán thời đại. Nguồn: S1, dòng 164.
+	170
+	at my beck
+HAMLET
+S1 · dòng 178
+	Cụm giới từ
+	theo hiệu lệnh của ta
+	Những lỗi xấu như đang chờ Hamlet sai khiến
+	Không có đoạn Việt đối ứng trong file.
+	Nhân hóa tội lỗi như kẻ phục tùng. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 178.
+	171
+	play the fool
+HAMLET
+S1 · dòng 188
+	Cụm động từ
+	đóng vai kẻ ngốc
+	Hamlet chế giễu cách hành xử của cha Ophelia
+	Không có đoạn Việt đối ứng trong file.
+	Có nghĩa cư xử ngốc nghếch, đồng thời phù hợp ngôn ngữ sân khấu. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 188.
+	172
+	as chaste as ice
+HAMLET
+S1 · dòng 194
+	Cụm so sánh
+	trinh khiết như băng
+	Giả định Ophelia có đức hạnh trong sạch tuyệt đối
+	Không có đoạn Việt đối ứng trong file.
+	Hình ảnh băng cụ thể hóa sự trong sạch và lạnh lẽo. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 194.
+	173
+	as pure as snow
+HAMLET
+S1 · dòng 194
+	Cụm so sánh
+	tinh khiết như tuyết
+	Nhấn mạnh sự vô tội vẫn không thoát lời vu khống
+	Không có đoạn Việt đối ứng trong file.
+	Song hành với as chaste as ice. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 194.
+	174
+	one face, and you make yourselves another
+HAMLET
+S1 · dòng 204
+	Cụm tương phản
+	một khuôn mặt rồi tự tạo mặt khác
+	Hamlet quy sự trang điểm thành hành vi làm sai lệch vẻ tự nhiên
+	Không có đoạn Việt đối ứng trong file.
+	Liên hệ mô-típ vẻ ngoài và bản chất; đây là lời phán xét của nhân vật. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 204.
+	175
+	all but one
+HAMLET
+S1 · dòng 209
+	Cụm giới hạn
+	tất cả trừ một
+	Ngoại lệ đầy đe dọa trong lời nói về người đã kết hôn
+	Không có đoạn Việt đối ứng trong file.
+	Cảnh không trực tiếp gọi tên người ngoại lệ trong cụm này. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 209.
+	176
+	observed of all observers
+OPHELIA
+S1 · dòng 218
+	Cụm phân từ
+	được mọi người quan sát chú ý
+	Hamlet từng là trung tâm ngưỡng vọng
+	Không có đoạn Việt đối ứng trong file.
+	Lặp observed và observers nhấn vị thế nổi bật. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 218.
+	177
+	out of tune
+OPHELIA
+S1 · dòng 222
+	Cụm giới từ
+	lệch điệu
+	Tâm trí mất sự hài hòa trước đây
+	Không có đoạn Việt đối ứng trong file.
+	Nghĩa chuyển dựa trên âm nhạc. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 222.
+	178
+	From fashion of himself
+KING CLAUDIUS
+S1 · dòng 241
+	Cụm giới từ
+	ra khỏi phong thái của chính mình
+	Hamlet khác với con người vốn có
+	Không có đoạn Việt đối ứng trong file.
+	Fashion chỉ trạng thái hoặc cách thể hiện, không phải thời trang. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 241.
+	179
+	be round with him
+LORD POLONIUS
+S1 · dòng 250
+	Cụm động từ
+	nói thẳng với chàng
+	Yêu cầu hoàng hậu hỏi Hamlet thẳng thắn, nghiêm khắc
+	Không có đoạn Việt đối ứng trong file.
+	Round không mang nghĩa hình tròn. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 250.
+	180
+	in the ear of all their conference
+LORD POLONIUS
+S1 · dòng 251
+	Cụm giới từ
+	trong tầm nghe toàn cuộc trò chuyện
+	Polonius muốn nghe lén cuộc đối thoại mẹ con
+	Không có đoạn Việt đối ứng trong file.
+	Cụm diễn tả vị trí theo dõi, không phải ở trong tai theo nghĩa đen. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 251.
+	181
+	Madness in great ones must not unwatch'd go
+KING CLAUDIUS
+S1 · dòng 257
+	Mệnh đề
+	sự điên ở người quyền thế không được bỏ mặc
+	Vua kết luận Hamlet phải bị theo dõi
+	Không có đoạn Việt đối ứng trong file.
+	Lời khái quát cuối cảnh gắn bất ổn cá nhân với nỗi lo quyền lực. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 257.
+	Nhóm 7 Từ đa nghĩa và khó dịch
+STT
+	Từ/cụm từ – vị trí xuất hiện
+	Từ loại
+	Nghĩa cơ bản
+	Nghĩa trong ngữ cảnh
+	Cách dịch trong SGK
+	Chú giải và nguồn
+	182
+	drift of circumstance
+KING CLAUDIUS
+S1 · dòng 5
+	Cụm danh từ
+	lối dẫn dắt gián tiếp
+	Cách khéo léo dẫn chuyện để dò nguyên nhân
+	lựa được cơ hội nào để tìm hiểu
+	Không hiểu drift theo nghĩa trôi dạt. Nguồn: S1, dòng 5.
+	183
+	puts on
+KING CLAUDIUS
+S1 · dòng 6
+	Cụm động từ
+	khoác lên; thể hiện
+	Bộc lộ hoặc làm ra vẻ có một trạng thái
+	rối loạn tâm thần
+	Lời nhà vua gợi khả năng diễn vai; chưa phải kết luận khách quan. Nguồn: S1, dòng 6.
+	184
+	forward to be sounded
+GUILDENSTERN
+S1 · dòng 13
+	Cụm tính từ và nguyên mẫu
+	sẵn lòng được dò xét
+	Sẵn lòng để người khác thăm dò tâm trạng
+	không để cho tìm hiểu sâu hơn
+	Cụm nằm sau phủ định Nor; sounded là thăm dò, không phải phát âm. Nguồn: S1, dòng 13.
+	185
+	confession
+GUILDENSTERN
+S1 · dòng 15
+	Danh từ
+	sự thú nhận
+	Lời bộc bạch về tình trạng thực của Hamlet
+	tỏ bày thực trạng tâm hồn mình
+	Ở đây không nhất thiết là thú tội tôn giáo. Nguồn: S1, dòng 15.
+	186
+	Niggard of question
+ROSENCRANTZ
+S1 · dòng 24
+	Cụm tính ngữ
+	dè sẻn câu hỏi
+	Hamlet ít hỏi người khác
+	Người hỏi rất ít
+	Niggard diễn tả sự ít ỏi, dè sẻn trong ngữ cảnh này. Nguồn: S1, dòng 24.
+	187
+	demands
+ROSENCRANTZ
+S1 · dòng 24
+	Danh từ số nhiều
+	yêu cầu; câu hỏi
+	Những câu hỏi người khác đặt cho Hamlet
+	những câu hỏi của chúng thần
+	Không dịch máy móc thành đòi hỏi. Nguồn: S1, dòng 24.
+	188
+	assay
+QUEEN GERTRUDE
+S1 · dòng 27
+	Động từ
+	thử; thử thăm dò
+	Thử dẫn Hamlet đến hoạt động giải trí
+	kiếm cách gì cho thái tử tiêu khiển
+	Giá trị nghĩa xác định qua câu hỏi tiếp theo về pastime. Nguồn: S1, dòng 27.
+	189
+	o'er-raught
+ROSENCRANTZ
+S1 · dòng 31
+	Động từ quá khứ
+	đuổi kịp; bắt kịp
+	Gặp hoặc bắt kịp đoàn diễn trên đường
+	gặp một bọn đào kép
+	Giữ nguyên dạng viết trong bản tiếng Anh. Nguồn: S1, dòng 31.
+	190
+	beseech'd
+LORD POLONIUS
+S1 · dòng 38
+	Động từ quá khứ
+	khẩn cầu
+	Hamlet tha thiết nhờ Polonius mời vua và hoàng hậu
+	khẩn khoản nhờ thần mời
+	Dạng rút gọn trong văn bản. Nguồn: S1, dòng 38.
+	191
+	entreat
+LORD POLONIUS
+S1 · dòng 38
+	Động từ
+	khẩn nài; thỉnh cầu
+	Trân trọng mời hoặc yêu cầu một người làm việc gì
+	mời
+	Ở đoạn cuối còn dùng khi hoàng hậu được đề nghị hỏi Hamlet. Nguồn: S1, dòng 38.
+	192
+	closely
+KING CLAUDIUS
+S1 · dòng 50
+	Trạng từ
+	kín đáo; bí mật
+	Vua đã âm thầm cho gọi Hamlet
+	ra mật lệnh
+	Không hiểu là ở gần trong câu này. Nguồn: S1, dòng 50.
+	193
+	hither
+KING CLAUDIUS
+S1 · dòng 50
+	Trạng từ
+	đến đây
+	Chỉ hướng tới nơi vua đang bố trí cuộc gặp
+	tới đây
+	Từ chỉ hướng trong lời kịch. Nguồn: S1, dòng 50.
+	194
+	Affront
+KING CLAUDIUS
+S1 · dòng 52
+	Động từ
+	đối diện; gặp mặt
+	Gặp Ophelia trong cuộc gặp được dàn dựng
+	bắt gặp Ô-phê-li-a
+	Không dùng nghĩa xúc phạm quen thuộc của tiếng Anh hiện đại. Nguồn: S1, dòng 52.
+	195
+	bestow ourselves
+KING CLAUDIUS
+S1 · dòng 54
+	Cụm động từ
+	đặt mình vào vị trí
+	Tìm chỗ ẩn để quan sát
+	ngồi vào một nơi kín
+	Bestow ở đây không phải ban tặng. Nguồn: S1, dòng 54.
+	196
+	encounter
+KING CLAUDIUS
+S1 · dòng 55
+	Danh từ
+	cuộc gặp
+	Cuộc tiếp xúc được dàn xếp giữa hai nhân vật
+	cuộc gặp gỡ
+	Sự tình cờ chỉ là bề ngoài của kế hoạch. Nguồn: S1, dòng 55.
+	197
+	colour
+LORD POLONIUS
+S1 · dòng 74
+	Động từ
+	tô màu; tạo vẻ ngoài
+	Lấy việc đọc sách làm cớ cho Ophelia đứng một mình
+	thêm vẻ tự nhiên
+	Hình thức bên ngoài che mục đích thực của cuộc gặp. Nguồn: S1, dòng 74.
+	198
+	to be, or not to be
+HAMLET
+S1 · dòng 91
+	Cụm động từ nguyên mẫu
+	tồn tại hay không tồn tại
+	Vừa liên quan sống/chết, vừa mở rộng thành câu hỏi nên tiếp tục tồn tại như thế nào.
+	Sống, hay không sống
+	Ngôn ngữ: Không nên giản lược thành “sống hay chết”. Nguồn: S1, dòng 91.
+	199
+	question
+HAMLET
+S1 · dòng 91
+	Danh từ
+	câu hỏi
+	Nan đề nền tảng mà Hăm-lét phải cân nhắc.
+	vấn đề
+	Ngôn ngữ: “Vấn đề” tự nhiên hơn “câu hỏi” trong ngữ cảnh triết lí. Nguồn: S1, dòng 91.
+	200
+	nobler
+HAMLET
+S1 · dòng 92
+	Tính từ so sánh
+	cao quý hơn
+	Hăm-lét hỏi lựa chọn nào xứng đáng hơn về tinh thần và đạo đức.
+	cao quý hơn
+	Ngôn ngữ: Không phải “tốt hơn” đơn thuần. Nguồn: S1, dòng 92.
+	201
+	opposing
+HAMLET
+S1 · dòng 95
+	Phân từ
+	chống lại
+	Chủ động đương đầu với đau khổ
+	chống lại để mà diệt chúng đi
+	Đối lập với thái độ chịu đựng ở đầu độc thoại. Nguồn: S1, dòng 95.
+	202
+	consummation
+HAMLET
+S1 · dòng 98
+	Danh từ
+	sự hoàn tất
+	Cái chết như sự kết thúc trọn vẹn mọi đau khổ.
+	kết liễu cuộc đời như thế
+	Ngôn ngữ: Từ này có sắc thái “hoàn tất”, không chỉ “kết thúc”. Nguồn: S1, dòng 98.
+	203
+	perchance
+HAMLET
+S1 · dòng 100
+	Trạng từ
+	có lẽ; có thể
+	Khả năng còn mơ sau khi chết làm lập luận đổi hướng
+	có thể
+	Một khả năng giả định, không phải khẳng định về đời sau. Nguồn: S1, dòng 100.
+	204
+	respect
+HAMLET
+S1 · dòng 103
+	Danh từ
+	sự xem xét; điều cân nhắc
+	Điều khiến người ta phải suy nghĩ trước lựa chọn cái chết
+	Chính điều đó
+	Không phải sự kính trọng trong ngữ cảnh này. Nguồn: S1, dòng 103.
+	205
+	bear
+HAMLET
+S1 · dòng 105
+	Động từ
+	mang; chịu
+	Gánh chịu khổ đau, xúc phạm hoặc gánh nặng cuộc đời
+	chịu đựng
+	Xuất hiện trong nhiều cụm; nghĩa thay đổi theo bổ ngữ. Nguồn: S1, dòng 105.
+	206
+	quietus
+HAMLET
+S1 · dòng 110
+	Danh từ cổ
+	sự kết thúc, giải thoát cuối cùng
+	Cách nói tránh, chỉ việc tự kết thúc đời mình.
+	đưa mình đến chỗ yên nghỉ
+	Ngôn ngữ: Từ cổ, có nguồn gốc Latin qua tiếng Anh pháp lí/tài chính. Nguồn: S1, dòng 110.
+	207
+	ills
+HAMLET
+S1 · dòng 116
+	Danh từ số nhiều
+	tai ương; điều xấu
+	Những khổ nhục con người đang phải chịu
+	mọi khổ nhục trên cõi thế này
+	Không chỉ bệnh tật. Nguồn: S1, dòng 116.
+	208
+	enterprises
+HAMLET
+S1 · dòng 121
+	Danh từ số nhiều
+	công việc; dự định lớn
+	Những kế hoạch có tầm vóc chưa thành hành động
+	bao dự kiến lớn lao, cao quý
+	Không mang nghĩa doanh nghiệp ở đây. Nguồn: S1, dòng 121.
+	209
+	pith
+HAMLET
+S1 · dòng 121
+	Danh từ
+	cốt lõi; sức nặng
+	Tầm vóc và sức mạnh của dự định
+	lớn lao, cao quý
+	Bản nguồn ghi pith, không phải pitch. Nguồn: S1, dòng 121.
+	210
+	moment
+HAMLET
+S1 · dòng 121
+	Danh từ
+	tầm quan trọng; cũng có nghĩa khoảnh khắc
+	Ở đây là tầm vóc, sức nặng của những dự định lớn.
+	lớn lao, cao quý
+	Ngôn ngữ: Moment ở đây là tầm quan trọng. Cụm trong nguồn là enterprises of great pith and moment. Nguồn: S1, dòng 121.
+	211
+	fair
+HAMLET
+S1 · dòng 124
+	Tính từ
+	đẹp; công bằng
+	Vẻ đẹp ngoại hình của Ophelia
+	nhan sắc
+	Ở câu Are you fair, không mang nghĩa công bằng. Nguồn: S1, dòng 124.
+	212
+	re-deliver
+OPHELIA
+S1 · dòng 133
+	Động từ
+	trao lại
+	Trả kỉ vật cho Hamlet
+	gửi lại
+	Tiền tố re- biểu thị hành động trả lại. Nguồn: S1, dòng 133.
+	213
+	aught
+HAMLET
+S1 · dòng 137
+	Đại từ
+	bất cứ thứ gì
+	Đối tượng bị phủ nhận trong lời Hamlet
+	cái gì
+	Nằm trong câu phủ định I never gave you aught. Nguồn: S1, dòng 137.
+	214
+	wax
+OPHELIA
+S1 · dòng 143
+	Động từ
+	trở nên
+	Quà tặng trở nên mất giá trị
+	nào còn có ý nghĩa gì
+	Không mang nghĩa sáp trong câu này. Nguồn: S1, dòng 143.
+	215
+	honest
+HAMLET
+S1 · dòng 146
+	Tính từ
+	ngay thẳng; có đức hạnh
+	Hamlet chất vấn phẩm hạnh Ophelia
+	đức hạnh
+	Không giới hạn ở nghĩa nói thật; liên hệ honesty. Nguồn: S1, dòng 146.
+	216
+	commerce
+OPHELIA
+S1 · dòng 157
+	Danh từ
+	giao lưu; quan hệ
+	Sự hòa hợp giữa nhan sắc và đức hạnh
+	hoà hợp
+	Không phải thương mại trong câu hỏi của Ophelia. Nguồn: S1, dòng 157.
+	217
+	bawd
+HAMLET
+S1 · dòng 161
+	Danh từ
+	kẻ môi giới mại dâm
+	Hình ảnh sa đọa mà sắc đẹp có thể biến đức hạnh thành
+	phóng đãng
+	Bản Việt chuyển danh từ chỉ người sang tính chất đạo đức. Nguồn: S1, dòng 161.
+	218
+	translate
+HAMLET
+S1 · dòng 162
+	Động từ
+	chuyển đổi
+	Biến nhan sắc thành giống đức hạnh
+	khép nhan sắc vào khuôn khổ nết na
+	Không phải dịch ngôn ngữ trong câu này. Nguồn: S1, dòng 162.
+	219
+	relish of it
+HAMLET
+S1 · dòng 169
+	Cụm động từ
+	còn vị của nó
+	Con người vẫn giữ dấu vết bản tính cũ
+	Không có đoạn Việt đối ứng trong file.
+	Relish không mang nghĩa thích thú ở đây. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 169.
+	220
+	indifferent honest
+HAMLET
+S1 · dòng 175
+	Cụm tính từ
+	khá ngay thẳng
+	Hamlet tự đánh giá mình chỉ tương đối có đức hạnh
+	Không có đoạn Việt đối ứng trong file.
+	Indifferent ở đây chỉ mức độ vừa phải, không phải thờ ơ. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 175.
+	221
+	monsters
+HAMLET
+S1 · dòng 198
+	Danh từ số nhiều
+	quái vật
+	Lời bóng gió miệt thị những người chồng bị biến đổi bởi hôn nhân
+	Không có đoạn Việt đối ứng trong file.
+	Không phải quái vật có thật; cách ám chỉ cần đọc trong lời công kích hôn nhân. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 198.
+	222
+	paintings
+HAMLET
+S1 · dòng 203
+	Danh từ số nhiều
+	việc tô vẽ
+	Sự trang điểm mà Hamlet chỉ trích
+	Không có đoạn Việt đối ứng trong file.
+	Không phải các bức tranh trong ngữ cảnh này. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 203.
+	223
+	jig
+HAMLET
+S1 · dòng 205
+	Động từ
+	nhún nhảy
+	Cử chỉ bị Hamlet chê là làm điệu
+	Không có đoạn Việt đối ứng trong file.
+	Sắc thái chỉ trích nằm trong chuỗi động từ liệt kê. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 205.
+	224
+	amble
+HAMLET
+S1 · dòng 205
+	Động từ
+	đi thong thả
+	Dáng đi bị Hamlet xem là kiểu cách
+	Không có đoạn Việt đối ứng trong file.
+	Nghĩa ngữ cảnh do giọng điệu công kích chi phối. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 205.
+	225
+	lisp
+HAMLET
+S1 · dòng 205
+	Động từ
+	nói ngọng
+	Kiểu nói bị Hamlet cho là cố tình làm duyên
+	Không có đoạn Việt đối ứng trong file.
+	Không dùng lời nhân vật để phán xét người có khác biệt phát âm. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 205.
+	226
+	nick-name
+HAMLET
+S1 · dòng 206
+	Động từ
+	đặt biệt danh
+	Gọi các tạo vật bằng tên khác
+	Không có đoạn Việt đối ứng trong file.
+	Giữ dấu nối theo bản nguồn. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 206.
+	227
+	ignorance
+HAMLET
+S1 · dòng 207
+	Danh từ
+	sự không biết
+	Cái cớ ngây thơ Hamlet cho rằng người khác dùng để che sự phóng túng
+	Không có đoạn Việt đối ứng trong file.
+	Đối lập cái cố ý với cái bị trình bày như vô tình. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 207.
+	228
+	disclose
+KING CLAUDIUS
+S1 · dòng 232
+	Danh từ
+	sự lộ ra; sự nở
+	Sự xuất hiện của nguy cơ đang bị che giấu
+	Không có đoạn Việt đối ứng trong file.
+	Ở đây là danh từ trong the hatch and the disclose. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 232.
+	229
+	Haply
+KING CLAUDIUS
+S1 · dòng 237
+	Trạng từ
+	có lẽ
+	Vua suy đoán cảnh vật khác có thể làm Hamlet thay đổi
+	Không có đoạn Việt đối ứng trong file.
+	Không đồng nhất với happily là một cách vui vẻ. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 237.
+	230
+	variable objects
+KING CLAUDIUS
+S1 · dòng 238
+	Cụm danh từ
+	những đối tượng thay đổi
+	Cảnh vật và sự việc khác biệt ở nước ngoài
+	Không có đoạn Việt đối ứng trong file.
+	Objects ở đây là những điều Hamlet nhìn thấy hoặc tiếp xúc. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 238.
+	231
+	expel
+KING CLAUDIUS
+S1 · dòng 238
+	Động từ
+	đuổi ra
+	Loại bỏ điều đang bám chặt trong lòng Hamlet
+	Không có đoạn Việt đối ứng trong file.
+	Miêu tả tâm trạng như một thứ có thể bị trục xuất. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 238.
+	232
+	commencement
+LORD POLONIUS
+S1 · dòng 244
+	Danh từ
+	sự bắt đầu
+	Nguồn khởi phát nỗi buồn Hamlet theo Polonius
+	Không có đoạn Việt đối ứng trong file.
+	Đi cùng origin để nhấn nguyên nhân. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 244.
+	233
+	conference
+LORD POLONIUS
+S1 · dòng 252
+	Danh từ
+	cuộc bàn bạc
+	Cuộc trò chuyện riêng của Hamlet với mẹ
+	Không có đoạn Việt đối ứng trong file.
+	Không nhất thiết là hội nghị có tổ chức. Nghĩa Việt ở cột 4–5 là diễn giải biên soạn, không phải trích SGK. Nguồn: S1, dòng 252.
+	234
+	confine
+LORD POLONIUS
+S1 · dòng 253
+	Động từ
+	giam giữ; hạn chế
+	Đề nghị đưa Hamlet vào nơi vua thấy thích hợp
+	Không có đoạn Việt đối ứng trong file.
+	Thể hiện quyền lực kiểm soát của cung đình đối với Hamlet. Nguồn: S1, dòng 253.
