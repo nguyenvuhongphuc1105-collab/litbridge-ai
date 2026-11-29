@@ -1,99 +1,214 @@
-import { WorkId, WordItem, TextParagraph, WorkOverview, QuizQuestion, ReflectionPrompt, WordGroup } from '../types/index';
+import {
+  WorkId, WordItem, TextParagraph, WorkOverview, WorkBrief, QuizQuestion, ReflectionPrompt, WordGroup,
+} from '../types/index';
 import { HAMLET_GROUPS, HAMLET_OVERVIEW, HAMLET_PARAGRAPHS, HAMLET_WORDS, HAMLET_QUIZ, HAMLET_REFLECTIONS } from './hamletData';
 import { DREAM_GROUPS, DREAM_OVERVIEW, DREAM_PARAGRAPHS, DREAM_WORDS, DREAM_QUIZ, DREAM_REFLECTIONS } from './dreamData';
 import { PI_GROUPS, PI_OVERVIEW, PI_PARAGRAPHS, PI_WORDS, PI_QUIZ, PI_REFLECTIONS } from './piData';
+import { MUOI_GROUPS, MUOI_PARAGRAPHS, MUOI_SOURCES, MUOI_WORDS } from './muoiData';
+import { TROVE_GROUPS, TROVE_PARAGRAPHS, TROVE_SOURCES, TROVE_WORDS } from './troveData';
+import { AI_GROUPS, AI_PARAGRAPHS, AI_SOURCES, AI_WORDS } from './aiData';
 
-export const getWorkTitle = (workId: WorkId): string => {
-  if (workId === 'hamlet') return 'Hamlet';
-  if (workId === 'dream') return 'I Have a Dream';
-  return 'Trên xuồng cứu nạn (Cuộc đời của Pi)';
-};
+/** Everything the app needs to know about one work. Add a work by adding an entry to WORKS. */
+export interface WorkEntry {
+  id: WorkId;
+  title: string; // full title used in headings, notes and AI prompts
+  navLabel: string; // short label in the sidebar and footer
+  navHint: string; // second line in the sidebar
+  // Literal Tailwind classes (kept as full strings so Tailwind generates them)
+  activeClass: string; // sidebar item when selected
+  badgeClass: string; // genre pill on the work page
+  textClass: string; // accent text colour
+  // Full overview (original works) or short introduction (works imported from a .docx)
+  overview?: WorkOverview;
+  brief?: WorkBrief;
+  groups: WordGroup[];
+  paragraphs: TextParagraph[];
+  words: WordItem[];
+  quiz: QuizQuestion[];
+  reflections: ReflectionPrompt[];
+}
 
-export const getWorkOverview = (workId: WorkId): WorkOverview => {
-  if (workId === 'hamlet') return HAMLET_OVERVIEW;
-  if (workId === 'dream') return DREAM_OVERVIEW;
-  return PI_OVERVIEW;
-};
+const VOCAB_DOC_NOTES = [
+  'Các động từ và danh từ thường được đưa về dạng từ điển.',
+  'Cột đối chiếu diễn đạt lại ý của bản SGK.',
+  'Dấu — dành cho thuật ngữ bổ trợ dùng để đọc hiểu.',
+];
 
-export const getWorkGroups = (workId: WorkId): WordGroup[] => {
-  if (workId === 'hamlet') return HAMLET_GROUPS;
-  if (workId === 'dream') return DREAM_GROUPS;
-  return PI_GROUPS;
-};
+export const WORKS: WorkEntry[] = [
+  {
+    id: 'hamlet',
+    title: 'Hamlet',
+    navLabel: 'Hamlet',
+    navHint: 'Shakespeare · Hồi 3, Cảnh 1',
+    activeClass: 'bg-[#69705A] text-[#FFFCF7] font-semibold',
+    badgeClass: 'bg-[#69705A]/15 text-[#69705A]',
+    textClass: 'text-[#69705A]',
+    overview: HAMLET_OVERVIEW,
+    groups: HAMLET_GROUPS,
+    paragraphs: HAMLET_PARAGRAPHS,
+    words: HAMLET_WORDS,
+    quiz: HAMLET_QUIZ,
+    reflections: HAMLET_REFLECTIONS,
+  },
+  {
+    id: 'dream',
+    title: 'I Have a Dream',
+    navLabel: 'I Have a Dream',
+    navHint: 'Martin Luther King Jr. · 1963',
+    activeClass: 'bg-[#A66E53] text-[#FFFCF7] font-semibold',
+    badgeClass: 'bg-[#A66E53]/15 text-[#A66E53]',
+    textClass: 'text-[#A66E53]',
+    overview: DREAM_OVERVIEW,
+    groups: DREAM_GROUPS,
+    paragraphs: DREAM_PARAGRAPHS,
+    words: DREAM_WORDS,
+    quiz: DREAM_QUIZ,
+    reflections: DREAM_REFLECTIONS,
+  },
+  {
+    id: 'pi',
+    title: 'Trên xuồng cứu nạn (Cuộc đời của Pi)',
+    navLabel: 'Trên xuồng cứu nạn',
+    navHint: 'Yann Martel · Cuộc đời của Pi',
+    activeClass: 'bg-[#3D5A80] text-[#FFFCF7] font-semibold',
+    badgeClass: 'bg-[#3D5A80]/15 text-[#3D5A80]',
+    textClass: 'text-[#3D5A80]',
+    overview: PI_OVERVIEW,
+    groups: PI_GROUPS,
+    paragraphs: PI_PARAGRAPHS,
+    words: PI_WORDS,
+    quiz: PI_QUIZ,
+    reflections: PI_REFLECTIONS,
+  },
+  {
+    id: 'muoi',
+    title: 'Đời muối',
+    navLabel: 'Đời muối',
+    navHint: 'Mark Kurlansky · Salt: A World History',
+    activeClass: 'bg-[#8C7A5B] text-[#FFFCF7] font-semibold',
+    badgeClass: 'bg-[#8C7A5B]/15 text-[#8C7A5B]',
+    textClass: 'text-[#8C7A5B]',
+    brief: {
+      title: 'Đời muối',
+      author: 'Mark Kurlansky',
+      textbook: 'Ngữ văn 12 · Tập hai · Kết nối tri thức với cuộc sống',
+      originalWork: 'Salt: A World History',
+      notes: VOCAB_DOC_NOTES,
+      sources: MUOI_SOURCES,
+    },
+    groups: MUOI_GROUPS,
+    paragraphs: MUOI_PARAGRAPHS,
+    words: MUOI_WORDS,
+    quiz: [],
+    reflections: [],
+  },
+  {
+    id: 'trove',
+    title: 'Trở về',
+    navLabel: 'Trở về',
+    navHint: 'Ernest Hemingway · The Old Man and the Sea',
+    activeClass: 'bg-[#2F6F73] text-[#FFFCF7] font-semibold',
+    badgeClass: 'bg-[#2F6F73]/15 text-[#2F6F73]',
+    textClass: 'text-[#2F6F73]',
+    brief: {
+      title: 'Trở về',
+      author: 'Ernest Hemingway',
+      textbook: 'Ngữ văn 12 · Tập hai · Kết nối tri thức với cuộc sống',
+      originalWork: 'The Old Man and the Sea',
+      notes: VOCAB_DOC_NOTES,
+      sources: TROVE_SOURCES,
+    },
+    groups: TROVE_GROUPS,
+    paragraphs: TROVE_PARAGRAPHS,
+    words: TROVE_WORDS,
+    quiz: [],
+    reflections: [],
+  },
+  {
+    id: 'ai',
+    title: 'Trí thông minh nhân tạo',
+    navLabel: 'Trí thông minh nhân tạo',
+    navHint: 'Văn bản đối chiếu Anh – Việt',
+    activeClass: 'bg-[#5B5F97] text-[#FFFCF7] font-semibold',
+    badgeClass: 'bg-[#5B5F97]/15 text-[#5B5F97]',
+    textClass: 'text-[#5B5F97]',
+    brief: {
+      title: 'Trí thông minh nhân tạo',
+      notes: [
+        'Nghĩa và chú giải là diễn giải biên tập; cách dịch đối chiếu dựa trên bản tiếng Việt được cung cấp.',
+        '17 thuật ngữ bổ trợ (dùng để phân tích văn bản, không trích trực tiếp) được ghi riêng.',
+        'Dấu — biểu thị không có tương đương trực tiếp hoặc không áp dụng.',
+      ],
+      sources: AI_SOURCES,
+    },
+    groups: AI_GROUPS,
+    paragraphs: AI_PARAGRAPHS,
+    words: AI_WORDS,
+    quiz: [],
+    reflections: [],
+  },
+];
 
-export const getWorkParagraphs = (workId: WorkId): TextParagraph[] => {
-  if (workId === 'hamlet') return HAMLET_PARAGRAPHS;
-  if (workId === 'dream') return DREAM_PARAGRAPHS;
-  return PI_PARAGRAPHS;
-};
+const WORKS_BY_ID = new Map(WORKS.map((work) => [work.id, work]));
 
-export const getWorkWords = (workId: WorkId): WordItem[] => {
-  if (workId === 'hamlet') return HAMLET_WORDS;
-  if (workId === 'dream') return DREAM_WORDS;
-  return PI_WORDS;
-};
+export const getWork = (workId: WorkId): WorkEntry => WORKS_BY_ID.get(workId) ?? WORKS[0];
 
-export const getWorkQuiz = (workId: WorkId): QuizQuestion[] => {
-  if (workId === 'hamlet') return HAMLET_QUIZ;
-  if (workId === 'dream') return DREAM_QUIZ;
-  return PI_QUIZ;
-};
-
-export const getWorkReflections = (workId: WorkId): ReflectionPrompt[] => {
-  if (workId === 'hamlet') return HAMLET_REFLECTIONS;
-  if (workId === 'dream') return DREAM_REFLECTIONS;
-  return PI_REFLECTIONS;
-};
+export const getWorkTitle = (workId: WorkId): string => getWork(workId).title;
+export const getWorkOverview = (workId: WorkId): WorkOverview | undefined => getWork(workId).overview;
+export const getWorkGroups = (workId: WorkId): WordGroup[] => getWork(workId).groups;
+export const getWorkParagraphs = (workId: WorkId): TextParagraph[] => getWork(workId).paragraphs;
+export const getWorkWords = (workId: WorkId): WordItem[] => getWork(workId).words;
+export const getWorkQuiz = (workId: WorkId): QuizQuestion[] => getWork(workId).quiz;
+export const getWorkReflections = (workId: WorkId): ReflectionPrompt[] => getWork(workId).reflections;
 
 export const findWordById = (wordId: string): { word: WordItem; workId: WorkId } | null => {
-  // Normalize ID (e.g. HAM-1, HAM-01, H-01, H-1, PI-1, D-01)
+  // Exact ids first (covers every work), then the loose forms older notes may contain (HAM-1, H-01, PI-1, D-01)
   const normId = wordId.trim().toUpperCase();
-  const hamletWord = HAMLET_WORDS.find(w => {
-    if (w.id === normId) return true;
-    const num = w.id.replace(/\D/g, '');
-    const searchNum = normId.replace(/\D/g, '');
-    if ((normId.startsWith('HAM') || normId.startsWith('H-')) && num === searchNum) return true;
-    return false;
-  });
-  if (hamletWord) return { word: hamletWord, workId: 'hamlet' };
+  for (const work of WORKS) {
+    const exact = work.words.find((w) => w.id.toUpperCase() === normId);
+    if (exact) return { word: exact, workId: work.id };
+  }
 
-  const piWord = PI_WORDS.find(w => {
-    if (w.id === normId) return true;
-    const num = w.id.replace(/\D/g, '');
-    const searchNum = normId.replace(/\D/g, '');
-    if ((normId.startsWith('PI') || normId.startsWith('P-')) && num === searchNum) return true;
-    return false;
-  });
-  if (piWord) return { word: piWord, workId: 'pi' };
+  const searchNum = normId.replace(/\D/g, '');
+  const sameNumber = (w: WordItem) => w.id.replace(/\D/g, '') === searchNum;
 
-  const dreamWord = DREAM_WORDS.find(w => {
-    if (w.id === normId) return true;
-    const num = w.id.replace(/\D/g, '');
-    const searchNum = normId.replace(/\D/g, '');
-    if ((normId.startsWith('D') || normId.startsWith('DR')) && num === searchNum) return true;
-    return false;
-  });
-  if (dreamWord) return { word: dreamWord, workId: 'dream' };
-
+  if (normId.startsWith('HAM') || normId.startsWith('H-')) {
+    const word = HAMLET_WORDS.find(sameNumber);
+    if (word) return { word, workId: 'hamlet' };
+  }
+  if (normId.startsWith('PI') || normId.startsWith('P-')) {
+    const word = PI_WORDS.find(sameNumber);
+    if (word) return { word, workId: 'pi' };
+  }
+  if (normId.startsWith('D')) {
+    const word = DREAM_WORDS.find(sameNumber);
+    if (word) return { word, workId: 'dream' };
+  }
   return null;
 };
 
 export const findParagraphById = (paragraphId: string): { paragraph: TextParagraph; workId: WorkId } | null => {
   const norm = paragraphId.trim().toUpperCase().replace('_', '-');
-  const numQ = norm.replace(/\D/g, '');
+  for (const work of WORKS) {
+    const exact = work.paragraphs.find((p) => p.id.toUpperCase() === norm);
+    if (exact) return { paragraph: exact, workId: work.id };
+  }
 
-  let hPara = HAMLET_PARAGRAPHS.find(p => p.id === norm || (norm.startsWith('H') && p.id.replace(/\D/g, '') === numQ));
+  // Loose forms from older notes and AI citations
+  const numQ = norm.replace(/\D/g, '');
+  let hPara = norm.startsWith('H') ? HAMLET_PARAGRAPHS.find((p) => p.id.replace(/\D/g, '') === numQ) : undefined;
   if (!hPara && (norm.includes('P24') || norm.includes('24'))) {
-    hPara = HAMLET_PARAGRAPHS.find(p => p.id === 'H-P05');
+    hPara = HAMLET_PARAGRAPHS.find((p) => p.id === 'H-P05');
   }
   if (hPara) return { paragraph: hPara, workId: 'hamlet' };
 
-  const piPara = PI_PARAGRAPHS.find(p => p.id === norm || (norm.startsWith('PI') && p.id.replace(/\D/g, '') === numQ));
+  const piPara = norm.startsWith('PI') ? PI_PARAGRAPHS.find((p) => p.id.replace(/\D/g, '') === numQ) : undefined;
   if (piPara) return { paragraph: piPara, workId: 'pi' };
 
-  const dPara = DREAM_PARAGRAPHS.find(p => p.id === norm || ((norm.startsWith('D') || norm.startsWith('IHD')) && p.id.replace(/\D/g, '') === numQ));
+  const dPara = norm.startsWith('D') || norm.startsWith('IHD')
+    ? DREAM_PARAGRAPHS.find((p) => p.id.replace(/\D/g, '') === numQ)
+    : undefined;
   if (dPara) return { paragraph: dPara, workId: 'dream' };
 
   return null;
 };
-

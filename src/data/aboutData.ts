@@ -49,6 +49,6 @@ export const ABOUT_CONTENT = {
 
   transparencyNotice: {
     title: 'Ghi chú Minh bạch về Nguồn Ngữ liệu',
-    content: 'Ứng dụng LITBRIDGE được xây dựng tuân thủ quy chuẩn học thuật chương trình Ngữ văn THPT Chuyên, tích hợp đầy đủ kho ngữ liệu đối chiếu chuẩn mực của 3 tác phẩm: Hồi 3 Cảnh 1 kịch Hamlet (300 mục từ), Diễn văn I Have a Dream (108 mục từ) và đoạn trích Trên xuồng cứu nạn — Cuộc đời của Pi (267 mục từ), phân loại đủ 7 nhóm. Chúng tôi phân định minh bạch giữa văn bản nguyên tác trích dẫn và các chú giải lý luận bổ trợ, đồng thời cung cấp công cụ "Quản lý Ngữ liệu" để người dùng kiểm tra chi tiết từng trường dữ liệu.'
+    content: 'Ứng dụng LITBRIDGE được xây dựng tuân thủ quy chuẩn học thuật chương trình Ngữ văn THPT Chuyên, tích hợp đầy đủ kho ngữ liệu đối chiếu chuẩn mực của 6 tác phẩm: Hồi 3 Cảnh 1 kịch Hamlet (300 mục từ), Diễn văn I Have a Dream (108 mục từ), đoạn trích Trên xuồng cứu nạn — Cuộc đời của Pi (267 mục từ), Đời muối (82 mục từ), Trở về (83 mục từ) và Trí thông minh nhân tạo (207 mục từ), phân loại đủ 7 nhóm. Chúng tôi phân định minh bạch giữa văn bản nguyên tác trích dẫn và các chú giải lý luận bổ trợ, đồng thời cung cấp công cụ "Quản lý Ngữ liệu" để người dùng kiểm tra chi tiết từng trường dữ liệu.'
   }
 };

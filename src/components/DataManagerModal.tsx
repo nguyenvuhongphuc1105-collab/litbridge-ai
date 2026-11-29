@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { WORKS } from '../data';
 import { X, Database, AlertCircle, CheckCircle2, Download, Upload, FileText, ShieldCheck } from 'lucide-react';
 import { useNotebook } from '../context/NotebookContext';
 
@@ -61,7 +62,7 @@ export const DataManagerModal: React.FC<DataManagerModalProps> = ({ isOpen, onCl
                 : 'border-transparent text-[#302A25]/70 hover:text-[#302A25]'
             }`}
           >
-            Trạng thái Ngữ liệu 3 Tác phẩm
+            Trạng thái Ngữ liệu {WORKS.length} Tác phẩm
           </button>
           <button
             onClick={() => setActiveTab('schema')}
@@ -130,6 +131,22 @@ export const DataManagerModal: React.FC<DataManagerModalProps> = ({ isOpen, onCl
                     </div>
                     <span className="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold shrink-0">7 đoạn • 267 mục</span>
                   </div>
+
+                  {WORKS.filter((work) => work.brief).map((work) => (
+                    <div key={work.id} className="p-3 rounded-lg border border-[#E8DDCE] bg-[#F7F3EB]/40 flex items-center justify-between">
+                      <div>
+                        <p className="font-semibold text-[#302A25]">
+                          {WORKS.indexOf(work) + 1}. {work.title}{work.brief?.author ? ` (${work.brief.author})` : ''}
+                        </p>
+                        <p className="text-xs text-[#302A25]/70">
+                          {work.paragraphs.length > 0 ? 'Văn bản đối chiếu Anh – Việt và bảng' : 'Bảng'} {work.words.length} mục từ chia {work.groups.length} nhóm, nhập từ tài liệu .docx. Phần giới thiệu, quiz và suy ngẫm đang được bổ sung.
+                        </p>
+                      </div>
+                      <span className="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold shrink-0">
+                        {work.paragraphs.length > 0 ? `${work.paragraphs.length} đoạn • ` : ''}{work.words.length} mục
+                      </span>
+                    </div>
+                  ))}
                 </div>
               </div>
             </div>

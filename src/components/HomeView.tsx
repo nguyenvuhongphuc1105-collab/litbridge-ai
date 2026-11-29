@@ -4,6 +4,7 @@ import {
   Feather, Bookmark, Quote, CheckCircle2, ChevronRight, Layers, FileText
 } from 'lucide-react';
 import { WorkId } from '../types';
+import { WORKS } from '../data';
 
 interface HomeViewProps {
   onStartReading: (workId?: WorkId) => void;
@@ -67,11 +68,11 @@ export const HomeView: React.FC<HomeViewProps> = ({ onStartReading, onSelectTab 
               Ngữ liệu Trọng tâm
             </span>
             <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#302A25]">
-              Ba Tác Phẩm Văn Học Đối Chiếu
+              {WORKS.length} Tác Phẩm Văn Học Đối Chiếu
             </h2>
           </div>
           <span className="text-xs text-[#302A25]/70 italic font-serif">
-            Kịch Hamlet, Diễn văn I Have a Dream &amp; Trên xuồng cứu nạn (Cuộc đời của Pi)
+            Hamlet, I Have a Dream, Trên xuồng cứu nạn &amp; ngữ liệu mới bổ sung
           </span>
         </div>
 
@@ -254,6 +255,34 @@ export const HomeView: React.FC<HomeViewProps> = ({ onStartReading, onSelectTab 
             </div>
           </div>
 
+        </div>
+
+        {/* Works imported from vocabulary files */}
+        <div className="space-y-3 pt-2">
+          <h3 className="text-xs font-bold uppercase tracking-wider text-[#69705A]">Ngữ liệu mới bổ sung</h3>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {WORKS.filter((work) => work.brief).map((work) => (
+              <button
+                key={work.id}
+                onClick={() => onSelectTab('work', work.id)}
+                className="group text-left rounded-2xl bg-[#FFFCF7] border border-[#E8DDCE] p-5 shadow-xs hover:shadow-md hover:border-[#69705A] transition-all space-y-2 cursor-pointer"
+              >
+                <span className={`inline-block px-2.5 py-0.5 rounded-full text-[11px] font-bold ${work.badgeClass}`}>
+                  {work.brief?.textbook ?? 'Văn bản đối chiếu Anh – Việt'}
+                </span>
+                <h4 className="font-serif text-xl font-bold text-[#302A25] group-hover:text-[#69705A] transition-colors">
+                  {work.title}
+                </h4>
+                <p className="text-xs text-[#302A25]/70 font-medium">{work.navHint}</p>
+                <p className="text-[11px] text-[#302A25]/60 italic font-serif flex items-center justify-between pt-1">
+                  <span>
+                    {work.paragraphs.length > 0 ? `${work.paragraphs.length} đoạn đối chiếu • ` : ''}{work.words.length} mục từ vựng
+                  </span>
+                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                </p>
+              </button>
+            ))}
+          </div>
         </div>
       </section>
 

@@ -7,6 +7,16 @@ import { registerTeachingAssistantRoutes } from './teachingAssistant.js';
 
 const app = express();
 
+// Work names the chat assistant uses for context (keys match WorkId in src/types)
+const WORK_LABELS: Record<string, string> = {
+  hamlet: 'Hamlet (William Shakespeare - Hồi III Cảnh 1)',
+  dream: 'I Have a Dream (Martin Luther King Jr. - 1963)',
+  pi: 'Trên xuồng cứu nạn (Trích Cuộc đời của Pi - Yann Martel, bản dịch Trịnh Lữ)',
+  muoi: 'Đời muối (Mark Kurlansky - Salt: A World History)',
+  trove: 'Trở về (Ernest Hemingway - The Old Man and the Sea)',
+  ai: 'Trí thông minh nhân tạo (văn bản đối chiếu Anh - Việt)',
+};
+
 // CORS middleware to support iframe and cross-origin preflight in AI Studio
 app.use((req, res, next) => {
   res.header('Access-Control-Allow-Origin', '*');
@@ -44,12 +54,7 @@ app.post('/api/ai/chat', async (req, res) => {
     if (context) {
       const parts: string[] = [];
       if (context.workId) {
-        const workLabel =
-          context.workId === 'hamlet'
-            ? 'Hamlet (William Shakespeare - Hồi III Cảnh 1)'
-            : context.workId === 'pi'
-            ? 'Trên xuồng cứu nạn (Trích Cuộc đời của Pi - Yann Martel, bản dịch Trịnh Lữ)'
-            : 'I Have a Dream (Martin Luther King Jr. - 1963)';
+        const workLabel = WORK_LABELS[context.workId as string] ?? String(context.workId);
         parts.push(`Tác phẩm: ${workLabel}`);
       }
       if (context.term) {
@@ -86,7 +91,7 @@ app.post('/api/ai/chat', async (req, res) => {
     }
 
     const systemInstruction = `Bạn là Trợ lý AI học thuật của LITBRIDGE - Sổ tay đọc văn học Anh - Việt đa phương thức dành cho học sinh THPT Chuyên Văn.
-Nhiệm vụ trọng tâm: Hỗ trợ học sinh đọc hiểu, đối chiếu bản dịch và phân tích giá trị văn học của ba tác phẩm: Hamlet (William Shakespeare - Hồi III, Cảnh 1), Diễn văn I Have a Dream (Martin Luther King Jr. - 1963) và Trên xuồng cứu nạn (Trích Cuộc đời của Pi - Yann Martel, bản dịch Trịnh Lữ).
+Nhiệm vụ trọng tâm: Hỗ trợ học sinh đọc hiểu, đối chiếu bản dịch và phân tích giá trị văn học của các tác phẩm trong phòng đọc: ${Object.values(WORK_LABELS).join('; ')}.
 
 QUY TẮC KHI CÓ NGỮ CẢNH ĐOẠN VĂN ĐƯỢC CHỌN:
 - AI chỉ nhận đoạn văn đang được chọn làm ngữ cảnh, không nhận toàn bộ tác phẩm hay tài liệu khác, giúp trả lời nhanh, gọn và tập trung sâu.

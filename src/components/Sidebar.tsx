@@ -3,6 +3,7 @@ import { Home, Info, BookOpen, GraduationCap, Bookmark, X } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { WorkId } from '../types';
 import { useNotebook } from '../context/NotebookContext';
+import { WORKS } from '../data';
 
 export const SIDEBAR_ID = 'litbridge-sidebar';
 
@@ -40,32 +41,14 @@ const NAV_GROUPS: NavGroup[] = [
   },
   {
     title: 'Tác phẩm',
-    items: [
-      {
-        label: 'Hamlet',
-        hint: 'Shakespeare · Hồi 3, Cảnh 1',
-        icon: BookOpen,
-        tab: 'work',
-        workId: 'hamlet',
-        activeClass: 'bg-[#69705A] text-[#FFFCF7] font-semibold',
-      },
-      {
-        label: 'I Have a Dream',
-        hint: 'Martin Luther King Jr. · 1963',
-        icon: BookOpen,
-        tab: 'work',
-        workId: 'dream',
-        activeClass: 'bg-[#A66E53] text-[#FFFCF7] font-semibold',
-      },
-      {
-        label: 'Trên xuồng cứu nạn',
-        hint: 'Yann Martel · Cuộc đời của Pi',
-        icon: BookOpen,
-        tab: 'work',
-        workId: 'pi',
-        activeClass: 'bg-[#3D5A80] text-[#FFFCF7] font-semibold',
-      },
-    ],
+    items: WORKS.map((work) => ({
+      label: work.navLabel,
+      hint: work.navHint,
+      icon: BookOpen,
+      tab: 'work',
+      workId: work.id,
+      activeClass: work.activeClass,
+    })),
   },
   {
     title: 'Học tập',
