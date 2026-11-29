@@ -9,7 +9,7 @@ import {
   type TaResponse,
   type TaSection,
   type TaTurn,
-} from '../src/types/teachingAssistant';
+} from '../src/types/teachingAssistant.js';
 
 // Same free-tier fallback chain as /api/ai/chat. GEMINI_MODEL (see .env.example), when set, is tried first.
 const FALLBACK_MODELS = [
