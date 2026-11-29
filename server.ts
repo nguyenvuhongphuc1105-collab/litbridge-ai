@@ -3,6 +3,7 @@ import dotenv from 'dotenv';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { GoogleGenAI } from '@google/genai';
+import { registerTeachingAssistantRoutes } from './server/teachingAssistant';
 
 dotenv.config();
 
@@ -190,6 +191,9 @@ CÁC NGUYÊN TẮC BẮT BUỘC:
     });
   }
 });
+
+// Teaching Assistant: helps teachers turn a passage into discussion questions, worksheets or rubrics
+registerTeachingAssistantRoutes(app, ai);
 
 // Setup Vite middleware or static serving
 const isProduction = process.env.NODE_ENV === 'production';
