@@ -54,7 +54,7 @@ const NAV_GROUPS: NavGroup[] = [
     title: 'Học tập',
     items: [
       {
-        label: 'Teaching Assistant',
+        label: 'Trợ lý thực hành',
         icon: GraduationCap,
         tab: 'teaching-assistant',
         activeClass: 'bg-[#69705A] text-[#FFFCF7] font-semibold',

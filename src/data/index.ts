@@ -14,6 +14,7 @@ export interface WorkEntry {
   title: string; // full title used in headings, notes and AI prompts
   navLabel: string; // short label in the sidebar and footer
   navHint: string; // second line in the sidebar
+  genreLabel: string; // genre pill on the home cards and the work page
   // Literal Tailwind classes (kept as full strings so Tailwind generates them)
   activeClass: string; // sidebar item when selected
   badgeClass: string; // genre pill on the work page
@@ -39,6 +40,7 @@ export const WORKS: WorkEntry[] = [
     id: 'hamlet',
     title: 'Hamlet',
     navLabel: 'Hamlet',
+    genreLabel: 'Bi kịch',
     navHint: 'Shakespeare · Hồi 3, Cảnh 1',
     activeClass: 'bg-[#69705A] text-[#FFFCF7] font-semibold',
     badgeClass: 'bg-[#69705A]/15 text-[#69705A]',
@@ -54,6 +56,7 @@ export const WORKS: WorkEntry[] = [
     id: 'dream',
     title: 'I Have a Dream',
     navLabel: 'I Have a Dream',
+    genreLabel: 'Văn bản nghị luận – Diễn văn',
     navHint: 'Martin Luther King Jr. · 1963',
     activeClass: 'bg-[#A66E53] text-[#FFFCF7] font-semibold',
     badgeClass: 'bg-[#A66E53]/15 text-[#A66E53]',
@@ -69,6 +72,7 @@ export const WORKS: WorkEntry[] = [
     id: 'pi',
     title: 'Trên xuồng cứu nạn (Cuộc đời của Pi)',
     navLabel: 'Trên xuồng cứu nạn',
+    genreLabel: 'Tiểu thuyết',
     navHint: 'Yann Martel · Cuộc đời của Pi',
     activeClass: 'bg-[#3D5A80] text-[#FFFCF7] font-semibold',
     badgeClass: 'bg-[#3D5A80]/15 text-[#3D5A80]',
@@ -84,6 +88,7 @@ export const WORKS: WorkEntry[] = [
     id: 'muoi',
     title: 'Đời muối',
     navLabel: 'Đời muối',
+    genreLabel: 'Văn bản thông tin',
     navHint: 'Mark Kurlansky · Salt: A World History',
     activeClass: 'bg-[#8C7A5B] text-[#FFFCF7] font-semibold',
     badgeClass: 'bg-[#8C7A5B]/15 text-[#8C7A5B]',
@@ -106,6 +111,7 @@ export const WORKS: WorkEntry[] = [
     id: 'trove',
     title: 'Trở về',
     navLabel: 'Trở về',
+    genreLabel: 'Tiểu thuyết ngắn',
     navHint: 'Ernest Hemingway · The Old Man and the Sea',
     activeClass: 'bg-[#2F6F73] text-[#FFFCF7] font-semibold',
     badgeClass: 'bg-[#2F6F73]/15 text-[#2F6F73]',
@@ -128,6 +134,7 @@ export const WORKS: WorkEntry[] = [
     id: 'ai',
     title: 'Trí thông minh nhân tạo',
     navLabel: 'Trí thông minh nhân tạo',
+    genreLabel: 'Văn bản thông tin',
     navHint: 'Văn bản đối chiếu Anh – Việt',
     activeClass: 'bg-[#5B5F97] text-[#FFFCF7] font-semibold',
     badgeClass: 'bg-[#5B5F97]/15 text-[#5B5F97]',

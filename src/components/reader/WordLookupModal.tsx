@@ -76,34 +76,34 @@ export const WordLookupModal: React.FC<WordLookupModalProps> = ({
       >
         {/* Header Bar */}
         <div className="px-5 py-4 border-b border-[#E8DDCE] bg-[#F7F3EB]/70 flex items-center justify-between shrink-0">
-          <div className="flex items-center space-x-2">
-            <span className="text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#69705A]/15 text-[#69705A]">
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 min-w-0">
+            <span className="whitespace-nowrap text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#69705A]/15 text-[#69705A]">
               {word.isSupplementaryTerm ? 'Thuật ngữ phân tích' : 'Mục từ nguyên tác'}
             </span>
-            <span className="text-xs text-[#302A25]/60 font-mono font-semibold">
+            <span className="whitespace-nowrap text-sm text-[#302A25]/60 font-mono font-semibold">
               {word.id}
             </span>
-            <span className="text-[11px] text-[#A66E53] font-medium px-2 py-0.5 rounded bg-[#E8DDCE]/40 border border-[#E8DDCE]">
+            <span className="whitespace-nowrap text-xs text-[#A66E53] font-medium px-2 py-0.5 rounded bg-[#E8DDCE]/40 border border-[#E8DDCE]">
               Nhóm {word.groupId}
             </span>
           </div>
 
           <div className="flex items-center space-x-2">
             {/* Auto speak toggle */}
-            <label className="hidden sm:flex items-center space-x-1.5 text-xs text-[#302A25]/70 cursor-pointer select-none">
+            <label className="hidden sm:flex items-center space-x-1.5 text-sm text-[#302A25]/70 cursor-pointer select-none">
               <input
                 type="checkbox"
                 checked={autoPronounce}
                 onChange={(e) => setAutoPronounce(e.target.checked)}
                 className="rounded-sm text-[#69705A] focus:ring-0 border-[#E8DDCE]"
               />
-              <span className="text-[11px]">Tự nghe</span>
+              <span className="text-xs">Tự nghe</span>
             </label>
 
             {/* Save to Notebook Button */}
             <button
               onClick={() => toggleSaveWord(word.id, workId)}
-              className={`p-1.5 rounded-lg border transition-colors flex items-center space-x-1 text-xs font-medium ${
+              className={`p-1.5 rounded-lg border transition-colors flex items-center space-x-1 text-sm font-medium ${
                 saved
                   ? 'bg-[#A66E53] text-[#FFFCF7] border-[#A66E53]'
                   : 'bg-[#FFFCF7] text-[#302A25]/80 border-[#E8DDCE] hover:bg-[#E8DDCE]/50'
@@ -126,24 +126,24 @@ export const WordLookupModal: React.FC<WordLookupModalProps> = ({
         </div>
 
         {/* Scrollable Content Body */}
-        <div className="p-5 overflow-y-auto scrollbar-custom space-y-4 text-sm leading-relaxed">
+        <div className="p-5 overflow-y-auto scrollbar-custom space-y-4 text-base leading-relaxed">
           
           {/* Main Term & Audio Box with Dual Pronunciation */}
           <div className="p-3.5 rounded-xl bg-[#F7F3EB]/80 border border-[#E8DDCE] space-y-3">
             <div className="flex items-start justify-between gap-3">
               <div>
-                <h3 className="font-serif text-2xl font-bold text-[#302A25] tracking-tight">
+                <h3 className="font-serif text-3xl font-bold text-[#302A25] tracking-tight">
                   {word.term}
                 </h3>
                 {word.ipa && (
                   <div className="inline-flex items-center space-x-1.5 mt-1">
-                    <span className="font-mono text-sm font-semibold text-[#69705A] bg-[#FFFCF7] px-2 py-0.5 rounded border border-[#E8DDCE]">
+                    <span className="font-mono text-base font-semibold text-[#69705A] bg-[#FFFCF7] px-2 py-0.5 rounded border border-[#E8DDCE]">
                       {word.ipa}
                     </span>
-                    <span className="text-[10px] text-[#302A25]/60 uppercase tracking-wide">IPA</span>
+                    <span className="text-xs text-[#302A25]/60 uppercase tracking-wide">IPA</span>
                   </div>
                 )}
-                <p className="text-xs text-[#302A25]/60 mt-1 italic">
+                <p className="text-sm text-[#302A25]/60 mt-1 italic">
                   {word.wordType} • Vị trí: <span className="font-medium text-[#302A25]/80">{word.location}</span>
                 </p>
               </div>
@@ -153,7 +153,7 @@ export const WordLookupModal: React.FC<WordLookupModalProps> = ({
             <div className="flex flex-wrap items-center gap-2 pt-1 border-t border-[#E8DDCE]/60">
               <button
                 onClick={handleAudioStandard}
-                className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-all flex items-center space-x-1.5 shadow-2xs ${
+                className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-all flex items-center space-x-1.5 shadow-2xs ${
                   isStdPlaying
                     ? 'bg-[#69705A] text-[#FFFCF7] ring-2 ring-[#69705A]/30'
                     : 'bg-[#FFFCF7] text-[#302A25] hover:bg-[#69705A] hover:text-[#FFFCF7] border border-[#E8DDCE]'
@@ -166,7 +166,7 @@ export const WordLookupModal: React.FC<WordLookupModalProps> = ({
 
               <button
                 onClick={handleAudioSlowIpa}
-                className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-all flex items-center space-x-1.5 shadow-2xs ${
+                className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-all flex items-center space-x-1.5 shadow-2xs ${
                   isSlowPlaying
                     ? 'bg-[#A66E53] text-[#FFFCF7] ring-2 ring-[#A66E53]/30'
                     : 'bg-[#FFFCF7] text-[#A66E53] hover:bg-[#A66E53] hover:text-[#FFFCF7] border border-[#E8DDCE]'
@@ -180,7 +180,7 @@ export const WordLookupModal: React.FC<WordLookupModalProps> = ({
           </div>
 
           {audioError && (
-            <div className="p-2 rounded bg-amber-50 border border-amber-200 text-amber-800 text-xs">
+            <div className="p-2 rounded bg-amber-50 border border-amber-200 text-amber-800 text-sm">
               {audioError}
             </div>
           )}
@@ -188,19 +188,19 @@ export const WordLookupModal: React.FC<WordLookupModalProps> = ({
           {/* Nghĩa từ điển cơ bản & Cách dịch trong SGK */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div className="p-3 rounded-lg bg-[#FFFCF7] border border-[#E8DDCE]">
-              <span className="text-[10px] uppercase font-bold tracking-wider text-[#302A25]/70 block mb-0.5">
+              <span className="text-xs uppercase font-bold tracking-wider text-[#302A25]/70 block mb-0.5">
                 Nghĩa từ điển cơ bản:
               </span>
-              <p className="text-[#302A25] text-xs">
+              <p className="text-[#302A25] text-sm">
                 {word.basicMeaning}
               </p>
             </div>
 
             <div className="p-3 rounded-lg bg-[#E8DDCE]/30 border border-[#E8DDCE]">
-              <span className="text-[10px] uppercase font-bold tracking-wider text-[#69705A] block mb-0.5">
+              <span className="text-xs uppercase font-bold tracking-wider text-[#69705A] block mb-0.5">
                 Cách dịch trong SGK:
               </span>
-              <p className="font-serif italic text-[#302A25] text-sm">
+              <p className="font-serif italic text-[#302A25] text-base">
                 "{word.sgkTranslation}"
               </p>
             </div>
@@ -208,10 +208,10 @@ export const WordLookupModal: React.FC<WordLookupModalProps> = ({
 
           {/* Nghĩa trong ngữ cảnh (Context Meaning) */}
           <div className="bg-[#F7F3EB] p-3.5 rounded-lg border border-[#E8DDCE]">
-            <span className="text-[11px] uppercase font-bold tracking-wider text-[#A66E53] block mb-1">
+            <span className="text-xs uppercase font-bold tracking-wider text-[#A66E53] block mb-1">
               Nghĩa trong ngữ cảnh tác phẩm
             </span>
-            <p className="font-medium text-[#302A25] text-base leading-snug">
+            <p className="font-medium text-[#302A25] text-lg leading-snug">
               {word.contextMeaning}
             </p>
           </div>
@@ -223,7 +223,7 @@ export const WordLookupModal: React.FC<WordLookupModalProps> = ({
               <span>Chú giải và nguồn (Đa tầng phân tích)</span>
             </div>
 
-            <div className="space-y-2 text-xs">
+            <div className="space-y-2 text-sm">
               {(() => {
                 const raw = word.notesAndSources || word.literaryAnalysis || '';
                 const layers = parseAnnotationLayers(raw);
@@ -272,10 +272,10 @@ export const WordLookupModal: React.FC<WordLookupModalProps> = ({
 
                   return (
                     <div key={idx} className={`p-3 rounded-lg border ${styleMap.bg} space-y-1`}>
-                      <span className={`inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md ${styleMap.badge}`}>
+                      <span className={`inline-block text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded-md ${styleMap.badge}`}>
                         {layer.label}
                       </span>
-                      <p className={`text-xs leading-relaxed ${styleMap.text}`}>
+                      <p className={`text-sm leading-relaxed ${styleMap.text}`}>
                         {layer.content}
                       </p>
                     </div>
@@ -306,7 +306,7 @@ export const WordLookupModal: React.FC<WordLookupModalProps> = ({
                   } : undefined
                 }, `Giải thích từ "${word.term}" trong ngữ cảnh tác phẩm ${getWorkTitle(workId)}`);
               }}
-              className="w-full py-2.5 px-3 rounded-lg bg-[#69705A] hover:bg-[#585e4b] text-[#FFFCF7] text-xs font-semibold flex items-center justify-center space-x-1.5 transition-colors shadow-xs cursor-pointer"
+              className="w-full py-2.5 px-3 rounded-lg bg-[#69705A] hover:bg-[#585e4b] text-[#FFFCF7] text-sm font-semibold flex items-center justify-center space-x-1.5 transition-colors shadow-xs cursor-pointer"
             >
               <Sparkles className="w-3.5 h-3.5 text-[#E8DDCE]" />
               <span>Hỏi AI về từ này</span>
@@ -318,7 +318,7 @@ export const WordLookupModal: React.FC<WordLookupModalProps> = ({
                   onJumpToParagraph(word.paragraphId!);
                   onClose();
                 }}
-                className="w-full py-2 px-3 rounded-lg border border-[#E8DDCE] bg-[#F7F3EB] hover:bg-[#E8DDCE]/60 text-xs font-medium text-[#302A25] flex items-center justify-center space-x-1.5 transition-colors cursor-pointer"
+                className="w-full py-2 px-3 rounded-lg border border-[#E8DDCE] bg-[#F7F3EB] hover:bg-[#E8DDCE]/60 text-sm font-medium text-[#302A25] flex items-center justify-center space-x-1.5 transition-colors cursor-pointer"
               >
                 <BookOpen className="w-3.5 h-3.5 text-[#69705A]" />
                 <span>Xem trực tiếp trong văn bản đọc ({word.paragraphId})</span>

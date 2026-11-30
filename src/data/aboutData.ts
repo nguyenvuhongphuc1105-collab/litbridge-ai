@@ -1,7 +1,37 @@
 export const ABOUT_CONTENT = {
   appName: 'LITBRIDGE',
   tagline: 'Sổ tay Đọc Văn học Anh – Việt Đa phương thức',
-  subTagline: 'Đọc nguyên tác, đối chiếu bản dịch, khám phá những lớp nghĩa của văn chương.',
+  subTagline: 'Đọc nguyên tác, đối chiếu bản dịch, khám phá những tầng nghĩa của văn chương.',
+
+  // Lí do hình thành và lợi ích cho người dùng (góp ý chỉnh sửa website, phần B)
+  story: {
+    title: 'LitBridge – Cầu nối ngôn ngữ, mở lối văn chương',
+    whyTitle: 'Vì sao có LitBridge?',
+    why: [
+      'Văn học không có biên giới, nhưng ngôn ngữ đôi khi lại trở thành khoảng cách giữa người đọc và tác phẩm. Với mong muốn thu hẹp khoảng cách ấy, LitBridge được xây dựng như một nhịp cầu kết nối nguyên tác với bản dịch, tiếng Anh với tiếng Việt, người đọc với thế giới nghệ thuật của nhà văn.',
+      'Không chỉ hỗ trợ tiếp cận nguyên tác, LitBridge còn hướng đến kết nối giáo viên và học sinh trong một không gian học tập, giảng dạy và khám phá văn học đa phương thức.',
+    ],
+    benefitsTitle: 'LitBridge giúp gì cho bạn?',
+    benefits: [
+      {
+        audience: 'Với học sinh chuyên Văn',
+        text: 'Đối chiếu nguyên tác và bản dịch, khám phá sắc thái ngôn ngữ, nhận diện dụng ý nghệ thuật và đào sâu các tầng nghĩa của tác phẩm.',
+      },
+      {
+        audience: 'Với học sinh chuyên Anh',
+        text: 'Mở rộng vốn từ, nâng cao năng lực đọc hiểu, khám phá đặc trưng ngôn ngữ văn học và trau dồi khả năng đối chiếu dịch thuật.',
+      },
+      {
+        audience: 'Với học sinh THPT Chuyên khác',
+        text: 'Vượt qua rào cản ngôn ngữ, tiếp cận nguyên tác một cách thuận tiện, mở rộng hiểu biết về văn học, ngôn ngữ và văn hóa.',
+      },
+      {
+        audience: 'Với giáo viên',
+        text: 'Mở rộng nguồn học liệu giảng dạy, khai thác nguyên tác từ nhiều góc độ, làm phong phú nội dung bài giảng và linh hoạt thiết kế các hoạt động học tập phù hợp với học sinh.',
+      },
+    ],
+    closing: 'Thông qua hệ thống học liệu đa phương thức, chú giải tương tác, trợ lý học tập và sổ tay cá nhân, LitBridge hướng đến xây dựng một không gian học tập chủ động, chuyên sâu và cá nhân hóa, trở thành cầu nối giữa nguyên tác và bản dịch, giữa ngôn ngữ và văn hóa, giữa người dạy và người học.',
+  },
   targetAudience: 'Học sinh THPT chuyên Văn, giáo viên Ngữ văn & Tiếng Anh, sinh viên chuyên ngành văn học & ngôn ngữ muốn đào sâu vào cấu trúc thi pháp và nghệ thuật chuyển dịch nguyên tác.',
   
   corePurposes: [

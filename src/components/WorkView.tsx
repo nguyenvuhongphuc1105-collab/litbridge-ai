@@ -42,14 +42,12 @@ export const WorkView: React.FC<WorkViewProps> = ({
   const hasReflections = reflections.length > 0;
   const header = overview
     ? {
-        genre: overview.genre,
         location: overview.excerptLocation,
         title: overview.title,
         subTitle: overview.subTitle,
         author: overview.author,
       }
     : {
-        genre: brief?.textbook ?? 'Ngữ liệu đối chiếu',
         location: `${words.length} mục từ vựng`,
         title: work.title,
         subTitle: brief?.originalWork,
@@ -145,7 +143,7 @@ export const WorkView: React.FC<WorkViewProps> = ({
           <div className="space-y-1.5">
             <div className="flex items-center space-x-2">
               <span className={`text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full ${work.badgeClass}`}>
-                {header.genre}
+                {work.genreLabel}
               </span>
               <span className="text-xs text-[#302A25]/60 font-serif italic">
                 {header.location}

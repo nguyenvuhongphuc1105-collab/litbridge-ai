@@ -32,7 +32,7 @@ const candidateModels = (): string[] => {
   return preferred ? [preferred, ...FALLBACK_MODELS.filter((m) => m !== preferred)] : FALLBACK_MODELS;
 };
 
-const SYSTEM_INSTRUCTION = `Bạn là "Teaching Assistant" của LITBRIDGE – trợ lí giúp GIÁO VIÊN Ngữ văn THPT (chuyên Văn) soạn học liệu từ một đoạn trích văn học Anh – Việt do giáo viên cung cấp.
+const SYSTEM_INSTRUCTION = `Bạn là "Trợ lý thực hành" của LITBRIDGE – trợ lí giúp GIÁO VIÊN Ngữ văn THPT (chuyên Văn) soạn học liệu từ một đoạn trích văn học Anh – Việt do giáo viên cung cấp.
 
 Các loại học liệu bạn soạn:
 - Câu hỏi thảo luận: chuỗi câu hỏi mở, đi từ nhận biết → phân tích → đánh giá, liên hệ.

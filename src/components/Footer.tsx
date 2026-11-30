@@ -24,7 +24,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectTab }) => {
               </span>
             </div>
             <p className="font-serif italic text-base text-[#302A25]/80 max-w-md leading-relaxed">
-              "Đọc nguyên tác, đối chiếu bản dịch, khám phá những lớp nghĩa của văn chương."
+              "Đọc nguyên tác, đối chiếu bản dịch, khám phá những tầng nghĩa của văn chương."
             </p>
             <p className="text-xs text-[#302A25]/70 leading-relaxed max-w-lg">
               Sổ tay đọc văn học Anh – Việt đa phương thức được biên soạn chuyên biệt dành cho học sinh THPT Chuyên Văn và độc giả yêu thích thi pháp dịch thuật so sánh.
