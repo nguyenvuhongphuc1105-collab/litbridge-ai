@@ -5,6 +5,7 @@ import {
 } from 'lucide-react';
 import { WorkId } from '../types';
 import { getWork, WORKS } from '../data';
+import { UsageGuide } from './home/UsageGuide';
 
 interface HomeViewProps {
   onStartReading: (workId?: WorkId) => void;
@@ -59,6 +60,12 @@ export const HomeView: React.FC<HomeViewProps> = ({ onStartReading, onSelectTab 
           </div>
         </div>
       </section>
+
+      {/* USAGE GUIDE: three cards that open the Read / Ask AI / Practice guides */}
+      <UsageGuide
+        onStartReading={() => onStartReading('hamlet')}
+        onOpenPracticeAssistant={() => onSelectTab('teaching-assistant')}
+      />
 
       {/* THREE FEATURED WORKS CARDS */}
       <section className="space-y-6">
