@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowRight, BookmarkCheck, GraduationCap, Layers, ExternalLink } from 'lucide-react';
-import type { WorkEntry } from '../data';
+import { getMissingParts, type WorkEntry } from '../data';
 
 interface WorkBriefOverviewProps {
   work: WorkEntry;
@@ -11,6 +11,7 @@ interface WorkBriefOverviewProps {
 export const WorkBriefOverview: React.FC<WorkBriefOverviewProps> = ({ work, onOpen }) => {
   const brief = work.brief;
   const supplementary = work.words.filter((w) => w.isSupplementaryTerm).length;
+  const missing = getMissingParts(work);
   const facts: [string, string | undefined][] = [
     ['Tác phẩm', brief?.title ?? work.title],
     ['Tác giả', brief?.author],
@@ -22,6 +23,8 @@ export const WorkBriefOverview: React.FC<WorkBriefOverviewProps> = ({ work, onOp
     { value: work.groups.length, label: 'nhóm từ' },
     { value: supplementary, label: 'thuật ngữ bổ trợ' },
     ...(work.paragraphs.length > 0 ? [{ value: work.paragraphs.length, label: 'đoạn đối chiếu Anh – Việt' }] : []),
+    ...(work.quiz.length > 0 ? [{ value: work.quiz.length, label: 'câu bài tập' }] : []),
+    ...(work.reflections.length > 0 ? [{ value: work.reflections.length, label: 'đề suy ngẫm' }] : []),
   ];
 
   return (
@@ -45,7 +48,7 @@ export const WorkBriefOverview: React.FC<WorkBriefOverviewProps> = ({ work, onOp
               ))}
           </dl>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
             {stats.map((stat) => (
               <div key={stat.label} className="p-3 rounded-xl bg-[#F7F3EB]/70 border border-[#E8DDCE] text-center">
                 <p className={`font-serif text-2xl font-bold ${work.textClass}`}>{stat.value}</p>
@@ -54,9 +57,11 @@ export const WorkBriefOverview: React.FC<WorkBriefOverviewProps> = ({ work, onOp
             ))}
           </div>
 
-          <p className="text-xs text-[#302A25]/70 italic">
-            Phần giới thiệu tác giả – tác phẩm, quiz và câu hỏi suy ngẫm cho ngữ liệu này đang được bổ sung.
-          </p>
+          {missing.length > 0 && (
+            <p className="text-sm text-[#302A25]/70 italic">
+              {missing.join(', ').replace(/^./, (c) => c.toUpperCase())} cho ngữ liệu này đang được bổ sung.
+            </p>
+          )}
         </div>
 
         {/* 2. Các nhóm từ */}

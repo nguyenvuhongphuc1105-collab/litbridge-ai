@@ -21,10 +21,12 @@ W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
 ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X']
 
 # Obvious scanning errors in the bilingual text, fixed so the text reads correctly and terms can be highlighted.
+# Each one is confirmed by the vocabulary table (e.g. AI-30 'AT là lỗi nhập liệu', AI-50 'bin là lỗi nhập liệu').
+# "dây đợ" is NOT a typo: AI-44 records it as the textbook's wording.
 TEXT_FIXES_EN = [(re.compile(r'\bAl\b'), 'AI'), ("'Narrow AI)", "'Narrow AI')")]
 TEXT_FIXES_VI = [
     ('"AT hẹp"', '"AI hẹp"'), ('dạy Các chuỗi', 'dạy các chuỗi'), ('trí thông mình', 'trí thông minh'),
-    ('các ĩ thuật', 'các kĩ thuật'), ('dây đợ', 'dây nhợ'), ('hóá học', 'hoá học'), ('Hi vong', 'Hi vọng'),
+    ('các ĩ thuật', 'các kĩ thuật'), ('hóá học', 'hoá học'), ('Hi vong', 'Hi vọng'),
     ('rất nhiều bin.', 'rất nhiều pin.'), ('Wikipedia(\')', 'Wikipedia'),
 ]
 

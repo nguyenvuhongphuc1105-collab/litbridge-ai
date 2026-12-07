@@ -7,6 +7,7 @@ import { PI_GROUPS, PI_OVERVIEW, PI_PARAGRAPHS, PI_WORDS, PI_QUIZ, PI_REFLECTION
 import { MUOI_GROUPS, MUOI_PARAGRAPHS, MUOI_SOURCES, MUOI_WORDS } from './muoiData';
 import { TROVE_GROUPS, TROVE_PARAGRAPHS, TROVE_SOURCES, TROVE_WORDS } from './troveData';
 import { AI_GROUPS, AI_PARAGRAPHS, AI_SOURCES, AI_WORDS } from './aiData';
+import { AI_QUIZ, AI_REFLECTIONS, MUOI_QUIZ, MUOI_REFLECTIONS, TROVE_QUIZ, TROVE_REFLECTIONS } from './newWorkActivities';
 
 /** Everything the app needs to know about one work. Add a work by adding an entry to WORKS. */
 export interface WorkEntry {
@@ -104,8 +105,8 @@ export const WORKS: WorkEntry[] = [
     groups: MUOI_GROUPS,
     paragraphs: MUOI_PARAGRAPHS,
     words: MUOI_WORDS,
-    quiz: [],
-    reflections: [],
+    quiz: MUOI_QUIZ,
+    reflections: MUOI_REFLECTIONS,
   },
   {
     id: 'trove',
@@ -127,8 +128,8 @@ export const WORKS: WorkEntry[] = [
     groups: TROVE_GROUPS,
     paragraphs: TROVE_PARAGRAPHS,
     words: TROVE_WORDS,
-    quiz: [],
-    reflections: [],
+    quiz: TROVE_QUIZ,
+    reflections: TROVE_REFLECTIONS,
   },
   {
     id: 'ai',
@@ -151,9 +152,17 @@ export const WORKS: WorkEntry[] = [
     groups: AI_GROUPS,
     paragraphs: AI_PARAGRAPHS,
     words: AI_WORDS,
-    quiz: [],
-    reflections: [],
+    quiz: AI_QUIZ,
+    reflections: AI_REFLECTIONS,
   },
+];
+
+/** Parts a work does not have yet, for "đang được bổ sung" notes. */
+export const getMissingParts = (work: WorkEntry): string[] => [
+  ...(work.overview ? [] : ['phần giới thiệu tác giả – tác phẩm']),
+  ...(work.paragraphs.length > 0 ? [] : ['văn bản đọc song ngữ']),
+  ...(work.quiz.length > 0 ? [] : ['bài tập']),
+  ...(work.reflections.length > 0 ? [] : ['phần gợi mở']),
 ];
 
 const WORKS_BY_ID = new Map(WORKS.map((work) => [work.id, work]));

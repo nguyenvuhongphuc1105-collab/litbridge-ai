@@ -102,8 +102,12 @@ export const ReflectionsView: React.FC<ReflectionsViewProps> = ({
                 </span>
 
                 <div className="p-4 rounded-xl bg-[#FFFCF7] border border-[#E8DDCE] space-y-2 font-serif text-xs sm:text-sm">
-                  <p className="italic text-[#302A25] font-medium">"{prompt.literaryEvidence.en}"</p>
-                  <p className="italic text-[#302A25]/80 border-t border-dashed border-[#E8DDCE] pt-2">"{prompt.literaryEvidence.vi}"</p>
+                  {prompt.literaryEvidence.en && (
+                    <p className="italic text-[#302A25] font-medium">"{prompt.literaryEvidence.en}"</p>
+                  )}
+                  {prompt.literaryEvidence.vi && (
+                    <p className="italic text-[#302A25]/80 border-t border-dashed border-[#E8DDCE] pt-2">"{prompt.literaryEvidence.vi}"</p>
+                  )}
                   <p className="text-[11px] sm:text-xs text-[#69705A] font-sans font-medium mt-2 bg-[#F7F3EB] p-2.5 rounded">
                     💡 <strong>Điểm nút thẩm mỹ:</strong> {prompt.literaryEvidence.analysisNote}
                   </p>

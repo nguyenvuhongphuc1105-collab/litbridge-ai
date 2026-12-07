@@ -194,8 +194,9 @@ export interface ReflectionPrompt {
   question: string;
   guidingHints: string[];
   literaryEvidence: {
-    en: string;
-    vi: string;
+    // Quotes from the text; works without bilingual text yet leave them out and rely on the note
+    en?: string;
+    vi?: string;
     analysisNote: string;
   };
 }

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { WORKS } from '../data';
+import { getMissingParts, WORKS } from '../data';
 import { X, Database, AlertCircle, CheckCircle2, Download, Upload, FileText, ShieldCheck } from 'lucide-react';
 import { useNotebook } from '../context/NotebookContext';
 
@@ -139,7 +139,7 @@ export const DataManagerModal: React.FC<DataManagerModalProps> = ({ isOpen, onCl
                           {WORKS.indexOf(work) + 1}. {work.title}{work.brief?.author ? ` (${work.brief.author})` : ''}
                         </p>
                         <p className="text-xs text-[#302A25]/70">
-                          {work.paragraphs.length > 0 ? 'Văn bản đối chiếu Anh – Việt và bảng' : 'Bảng'} {work.words.length} mục từ chia {work.groups.length} nhóm, nhập từ tài liệu .docx. Phần giới thiệu, quiz và suy ngẫm đang được bổ sung.
+                          {work.paragraphs.length > 0 ? 'Văn bản đối chiếu Anh – Việt và bảng' : 'Bảng'} {work.words.length} mục từ chia {work.groups.length} nhóm, nhập từ tài liệu .docx; {work.quiz.length} câu bài tập, {work.reflections.length} đề suy ngẫm.{getMissingParts(work).length > 0 ? ` Còn thiếu: ${getMissingParts(work).join(', ')}.` : ''}
                         </p>
                       </div>
                       <span className="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold shrink-0">
