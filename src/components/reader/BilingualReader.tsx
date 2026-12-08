@@ -73,10 +73,16 @@ export const BilingualReader: React.FC<BilingualReaderProps> = ({
     setActiveNoteParaId(null);
   };
 
+  // Original and translation share one size; notes are one step smaller
   const fontSizeClass = {
-    sm: 'text-[11px] sm:text-sm md:text-base leading-relaxed',
-    base: 'text-xs sm:text-base md:text-lg leading-relaxed',
-    lg: 'text-sm sm:text-lg md:text-xl leading-relaxed'
+    sm: 'text-sm sm:text-base md:text-lg leading-relaxed',
+    base: 'text-base sm:text-lg md:text-xl leading-relaxed',
+    lg: 'text-lg sm:text-xl md:text-2xl leading-relaxed'
+  }[fontSize];
+  const noteSizeClass = {
+    sm: 'text-xs sm:text-sm md:text-base',
+    base: 'text-sm sm:text-base md:text-lg',
+    lg: 'text-base sm:text-lg md:text-xl'
   }[fontSize];
 
   // Helper to render text with interactive highlight spans
@@ -294,7 +300,7 @@ export const BilingualReader: React.FC<BilingualReaderProps> = ({
 
       {/* Column Guide Bar when in Bilingual Mode */}
       {viewMode === 'bilingual' && (
-        <div className="grid grid-cols-2 gap-2 sm:gap-6 md:gap-8 px-3 sm:px-6 py-2 bg-[#F7F3EB] rounded-lg border border-[#E8DDCE] text-[11px] sm:text-xs font-bold uppercase tracking-wider">
+        <div className="grid grid-cols-2 gap-2 sm:gap-6 md:gap-8 px-3 sm:px-6 py-2 bg-[#F7F3EB] rounded-lg border border-[#E8DDCE] text-xs sm:text-sm font-bold uppercase tracking-wider">
           <div className="flex items-center space-x-1.5 text-[#69705A] min-w-0">
             <span className="w-2 h-2 rounded-full bg-[#69705A] shrink-0"></span>
             <span className="truncate">Cột 1: Nguyên tác tiếng Anh</span>
@@ -454,7 +460,7 @@ export const BilingualReader: React.FC<BilingualReaderProps> = ({
                   {/* English Column */}
                   {(viewMode === 'bilingual' || viewMode === 'en_only') && (
                     <div className="min-w-0">
-                      <div className="text-[10px] sm:text-[11px] uppercase tracking-wider text-[#69705A] font-bold mb-1.5 flex items-center space-x-1">
+                      <div className="text-[11px] sm:text-xs uppercase tracking-wider text-[#69705A] font-bold mb-1.5 flex items-center space-x-1">
                         <span>Nguyên tác tiếng Anh</span>
                       </div>
                       <div className={`font-serif text-[#302A25] whitespace-pre-line break-words ${fontSizeClass}`}>
@@ -466,7 +472,7 @@ export const BilingualReader: React.FC<BilingualReaderProps> = ({
                   {/* Vietnamese Column */}
                   {(viewMode === 'bilingual' || viewMode === 'vi_only') && (
                     <div className={`min-w-0 ${viewMode === 'bilingual' ? 'border-l border-[#E8DDCE]/80 pl-2.5 sm:pl-6 md:pl-8' : ''}`}>
-                      <div className="text-[10px] sm:text-[11px] uppercase tracking-wider text-[#A66E53] font-bold mb-1.5 flex items-center space-x-1">
+                      <div className="text-[11px] sm:text-xs uppercase tracking-wider text-[#A66E53] font-bold mb-1.5 flex items-center space-x-1">
                         <span>Bản dịch tiếng Việt đối chiếu</span>
                       </div>
                       {para.hasTranslation ? (
@@ -474,7 +480,7 @@ export const BilingualReader: React.FC<BilingualReaderProps> = ({
                           {para.viText}
                         </div>
                       ) : (
-                        <div className="p-2 sm:p-3 rounded-lg bg-[#F7F3EB] border border-dashed border-[#E8DDCE] text-[11px] sm:text-xs text-[#302A25]/70 flex items-start space-x-1.5 sm:space-x-2">
+                        <div className={`p-2 sm:p-3 rounded-lg bg-[#F7F3EB] border border-dashed border-[#E8DDCE] ${noteSizeClass} text-[#302A25]/70 flex items-start space-x-1.5 sm:space-x-2`}>
                           <AlertCircle className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-600 shrink-0 mt-0.5" />
                           <div>
                             <p className="font-semibold text-amber-800">Chưa có bản dịch trong tài liệu cung cấp</p>
@@ -486,7 +492,7 @@ export const BilingualReader: React.FC<BilingualReaderProps> = ({
                       )}
                       
                       {para.translationNote && (
-                        <p className="mt-2 sm:mt-3 text-[10px] sm:text-xs text-[#69705A] italic border-t border-dashed border-[#E8DDCE]/60 pt-1.5 sm:pt-2 break-words">
+                        <p className={`mt-2 sm:mt-3 ${noteSizeClass} text-[#69705A] italic border-t border-dashed border-[#E8DDCE]/60 pt-1.5 sm:pt-2 break-words`}>
                           * {para.translationNote}
                         </p>
                       )}

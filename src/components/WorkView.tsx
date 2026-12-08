@@ -4,11 +4,9 @@ import {
   Feather, ArrowRight, Sparkles, GraduationCap, BookmarkCheck
 } from 'lucide-react';
 import { WorkId, WordItem } from '../types';
-import { 
-  getWorkOverview, getWorkGroups, getWorkParagraphs, 
-  getWorkWords, getWorkQuiz, getWorkReflections 
-} from '../data';
+import { getWork } from '../data';
 import { BilingualReader } from './reader/BilingualReader';
+import { WorkBriefOverview } from './WorkBriefOverview';
 import { VocabTableView } from './vocab/VocabTableView';
 import { QuizView } from './quiz/QuizView';
 import { ReflectionsView } from './reflections/ReflectionsView';
@@ -37,12 +35,37 @@ export const WorkView: React.FC<WorkViewProps> = ({
   const containerRef = useRef<HTMLDivElement>(null);
 
   // Load data for the active work
-  const overview = getWorkOverview(workId);
-  const groups = getWorkGroups(workId);
-  const paragraphs = getWorkParagraphs(workId);
-  const words = getWorkWords(workId);
-  const quiz = getWorkQuiz(workId);
-  const reflections = getWorkReflections(workId);
+  const work = getWork(workId);
+  const { overview, brief, groups, paragraphs, words, quiz, reflections } = work;
+  const hasReader = paragraphs.length > 0;
+  const hasQuiz = quiz.length > 0;
+  const hasReflections = reflections.length > 0;
+  const header = overview
+    ? {
+        location: overview.excerptLocation,
+        title: overview.title,
+        subTitle: overview.subTitle,
+        author: overview.author,
+      }
+    : {
+        location: `${words.length} mục từ vựng`,
+        title: work.title,
+        subTitle: brief?.originalWork,
+        author: brief?.author,
+      };
+
+  // Works imported from a vocabulary file have no reader, quiz or reflections yet: show only the tabs that have content
+  const subTabs = [
+    { id: 'overview' as const, label: 'Tổng quan tác phẩm', icon: Compass },
+    ...(hasReader ? [{ id: 'reader' as const, label: 'Đọc song ngữ', icon: BookOpen }] : []),
+    { id: 'vocab' as const, label: `Bảng từ & Thuật ngữ (${groups.length} nhóm)`, icon: Table },
+    ...(hasQuiz ? [{ id: 'quiz' as const, label: 'Quiz – Thử sức đọc hiểu', icon: HelpCircle }] : []),
+    ...(hasReflections ? [{ id: 'reflections' as const, label: 'Suy ngẫm sau đọc', icon: MessageSquareQuote }] : []),
+  ];
+
+  useEffect(() => {
+    if (!subTabs.some((tab) => tab.id === subTab)) setSubTab('overview');
+  }, [workId]);
 
   // Update when workId or targetParagraphId changes
   useEffect(() => {
@@ -119,31 +142,29 @@ export const WorkView: React.FC<WorkViewProps> = ({
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div className="space-y-1.5">
             <div className="flex items-center space-x-2">
-              <span className={`text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full ${
-                workId === 'hamlet'
-                  ? 'bg-[#69705A]/15 text-[#69705A]'
-                  : workId === 'pi'
-                  ? 'bg-[#3D5A80]/15 text-[#3D5A80]'
-                  : 'bg-[#A66E53]/15 text-[#A66E53]'
-              }`}>
-                {overview.genre}
+              <span className={`text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full ${work.badgeClass}`}>
+                {work.genreLabel}
               </span>
               <span className="text-xs text-[#302A25]/60 font-serif italic">
-                {overview.excerptLocation}
+                {header.location}
               </span>
             </div>
-            
-            <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#302A25] tracking-tight">
-              {overview.title}
-            </h1>
-            
-            <p className="font-serif italic text-base sm:text-lg text-[#69705A]">
-              {overview.subTitle}
-            </p>
 
-            <p className="text-xs sm:text-sm text-[#302A25]/75 font-medium pt-0.5">
-              Tác giả: <strong>{overview.author}</strong>
-            </p>
+            <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#302A25] tracking-tight">
+              {header.title}
+            </h1>
+
+            {header.subTitle && (
+              <p className="font-serif italic text-base sm:text-lg text-[#69705A]">
+                {header.subTitle}
+              </p>
+            )}
+
+            {header.author && (
+              <p className="text-xs sm:text-sm text-[#302A25]/75 font-medium pt-0.5">
+                Tác giả: <strong>{header.author}</strong>
+              </p>
+            )}
           </div>
 
           <div className="flex items-center space-x-2 shrink-0">
@@ -158,107 +179,82 @@ export const WorkView: React.FC<WorkViewProps> = ({
               <Compass className="w-4 h-4" />
               <span>Tổng quan tác phẩm</span>
             </button>
-            <button
-              onClick={() => setSubTab('reader')}
-              className={`px-4 py-2 rounded-xl text-xs font-semibold flex items-center space-x-1.5 transition-all ${
-                subTab === 'reader'
-                  ? 'bg-[#69705A] text-[#FFFCF7] shadow-xs'
-                  : 'bg-[#F7F3EB] text-[#302A25] hover:bg-[#E8DDCE]'
-              }`}
-            >
-              <BookOpen className="w-4 h-4" />
-              <span>Đọc song ngữ</span>
-            </button>
-            <button
-              onClick={() => setSubTab('quiz')}
-              className={`px-4 py-2 rounded-xl text-xs font-semibold flex items-center space-x-1.5 transition-all ${
-                subTab === 'quiz'
-                  ? 'bg-[#A66E53] text-[#FFFCF7] shadow-xs'
-                  : 'bg-[#F7F3EB] text-[#302A25] hover:bg-[#E8DDCE]'
-              }`}
-            >
-              <HelpCircle className="w-4 h-4" />
-              <span>Làm Quiz ({quiz.length} câu)</span>
-            </button>
+            {hasReader ? (
+              <button
+                onClick={() => setSubTab('reader')}
+                className={`px-4 py-2 rounded-xl text-xs font-semibold flex items-center space-x-1.5 transition-all ${
+                  subTab === 'reader'
+                    ? 'bg-[#69705A] text-[#FFFCF7] shadow-xs'
+                    : 'bg-[#F7F3EB] text-[#302A25] hover:bg-[#E8DDCE]'
+                }`}
+              >
+                <BookOpen className="w-4 h-4" />
+                <span>Đọc song ngữ</span>
+              </button>
+            ) : (
+              <button
+                onClick={() => setSubTab('vocab')}
+                className={`px-4 py-2 rounded-xl text-xs font-semibold flex items-center space-x-1.5 transition-all ${
+                  subTab === 'vocab'
+                    ? 'bg-[#69705A] text-[#FFFCF7] shadow-xs'
+                    : 'bg-[#F7F3EB] text-[#302A25] hover:bg-[#E8DDCE]'
+                }`}
+              >
+                <Table className="w-4 h-4" />
+                <span>Bảng từ vựng</span>
+              </button>
+            )}
+            {hasQuiz && (
+              <button
+                onClick={() => setSubTab('quiz')}
+                className={`px-4 py-2 rounded-xl text-xs font-semibold flex items-center space-x-1.5 transition-all ${
+                  subTab === 'quiz'
+                    ? 'bg-[#A66E53] text-[#FFFCF7] shadow-xs'
+                    : 'bg-[#F7F3EB] text-[#302A25] hover:bg-[#E8DDCE]'
+                }`}
+              >
+                <HelpCircle className="w-4 h-4" />
+                <span>Làm Quiz ({quiz.length} câu)</span>
+              </button>
+            )}
           </div>
         </div>
       </div>
 
-      {/* 5 Sub-Tabs Navigation (Mind Map removed as requested) */}
+      {/* Sub-tabs (only the ones this work has content for) */}
       <div className="flex items-center overflow-x-auto scrollbar-none gap-1 sm:gap-2 border-b border-[#E8DDCE] pb-2 text-xs sm:text-sm font-semibold">
-        
-        {/* 1. Tổng quan tác phẩm */}
-        <button
-          onClick={() => setSubTab('overview')}
-          className={`px-3.5 py-2 rounded-xl whitespace-nowrap transition-all flex items-center space-x-1.5 ${
-            subTab === 'overview'
-              ? 'bg-[#69705A] text-[#FFFCF7] shadow-xs'
-              : 'bg-[#FFFCF7] text-[#302A25]/70 hover:bg-[#F7F3EB]'
-          }`}
-        >
-          <Compass className="w-4 h-4" />
-          <span>1. Tổng quan tác phẩm</span>
-        </button>
-
-        {/* 2. Đọc song ngữ */}
-        <button
-          onClick={() => setSubTab('reader')}
-          className={`px-3.5 py-2 rounded-xl whitespace-nowrap transition-all flex items-center space-x-1.5 ${
-            subTab === 'reader'
-              ? 'bg-[#69705A] text-[#FFFCF7] shadow-xs'
-              : 'bg-[#FFFCF7] text-[#302A25]/70 hover:bg-[#F7F3EB]'
-          }`}
-        >
-          <BookOpen className="w-4 h-4" />
-          <span>2. Đọc song ngữ</span>
-        </button>
-
-        {/* 3. Bảng từ và thuật ngữ */}
-        <button
-          onClick={() => setSubTab('vocab')}
-          className={`px-3.5 py-2 rounded-xl whitespace-nowrap transition-all flex items-center space-x-1.5 ${
-            subTab === 'vocab'
-              ? 'bg-[#69705A] text-[#FFFCF7] shadow-xs'
-              : 'bg-[#FFFCF7] text-[#302A25]/70 hover:bg-[#F7F3EB]'
-          }`}
-        >
-          <Table className="w-4 h-4" />
-          <span>3. Bảng từ & Thuật ngữ (7 nhóm)</span>
-        </button>
-
-        {/* 4. Quiz - Thử sức đọc hiểu */}
-        <button
-          onClick={() => setSubTab('quiz')}
-          className={`px-3.5 py-2 rounded-xl whitespace-nowrap transition-all flex items-center space-x-1.5 ${
-            subTab === 'quiz'
-              ? 'bg-[#69705A] text-[#FFFCF7] shadow-xs'
-              : 'bg-[#FFFCF7] text-[#302A25]/70 hover:bg-[#F7F3EB]'
-          }`}
-        >
-          <HelpCircle className="w-4 h-4" />
-          <span>4. Quiz – Thử sức đọc hiểu</span>
-        </button>
-
-        {/* 5. Suy ngẫm sau đọc */}
-        <button
-          onClick={() => setSubTab('reflections')}
-          className={`px-3.5 py-2 rounded-xl whitespace-nowrap transition-all flex items-center space-x-1.5 ${
-            subTab === 'reflections'
-              ? 'bg-[#69705A] text-[#FFFCF7] shadow-xs'
-              : 'bg-[#FFFCF7] text-[#302A25]/70 hover:bg-[#F7F3EB]'
-          }`}
-        >
-          <MessageSquareQuote className="w-4 h-4" />
-          <span>5. Suy ngẫm sau đọc</span>
-        </button>
-
+        {subTabs.map((tab, index) => {
+          const Icon = tab.icon;
+          return (
+            <button
+              key={tab.id}
+              onClick={() => setSubTab(tab.id)}
+              className={`px-3.5 py-2 rounded-xl whitespace-nowrap transition-all flex items-center space-x-1.5 ${
+                subTab === tab.id
+                  ? 'bg-[#69705A] text-[#FFFCF7] shadow-xs'
+                  : 'bg-[#FFFCF7] text-[#302A25]/70 hover:bg-[#F7F3EB]'
+              }`}
+            >
+              <Icon className="w-4 h-4" />
+              <span>{index + 1}. {tab.label}</span>
+            </button>
+          );
+        })}
       </div>
 
       {/* SUB-TAB CONTENT RENDERING */}
       <div className="pt-2">
         
+        {/* TAB 1 (imported works): SHORT INTRODUCTION FROM THE SOURCE DOCUMENT */}
+        {subTab === 'overview' && !overview && (
+          <WorkBriefOverview
+            work={work}
+            onOpen={() => setSubTab(hasReader ? 'reader' : 'vocab')}
+          />
+        )}
+
         {/* TAB 1: OVERVIEW & INTRODUCTIONS */}
-        {subTab === 'overview' && (
+        {subTab === 'overview' && overview && (
           <div className="space-y-6 max-w-4xl mx-auto">
             
             <div className="bg-[#FFFCF7] p-6 sm:p-8 rounded-2xl border border-[#E8DDCE] shadow-xs space-y-8">

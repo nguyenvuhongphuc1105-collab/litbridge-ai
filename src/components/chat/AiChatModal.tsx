@@ -1,7 +1,7 @@
 import React, { useRef, useEffect, useState } from 'react';
 import { Sparkles, X, Send, RotateCcw, AlertCircle, BookOpen, Trash2, ChevronDown, ChevronUp } from 'lucide-react';
 import { useAiChat } from '../../context/AiChatContext';
-import { getWorkTitle } from '../../data';
+import { getWork, getWorkTitle } from '../../data';
 
 export const AiChatModal: React.FC = () => {
   const {
@@ -170,7 +170,7 @@ export const AiChatModal: React.FC = () => {
 
                   {currentContext.workId && !currentContext.paragraphText && (
                     <span className="text-[10px] uppercase font-bold px-1.5 py-0.2 rounded bg-[#69705A]/10 text-[#69705A] shrink-0">
-                      {currentContext.workId === 'hamlet' ? 'Hamlet' : currentContext.workId === 'pi' ? 'Life of Pi' : 'Dream'}
+                      {getWork(currentContext.workId).navLabel}
                     </span>
                   )}
                 </div>

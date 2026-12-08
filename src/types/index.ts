@@ -1,4 +1,22 @@
-export type WorkId = 'hamlet' | 'dream' | 'pi';
+export type WorkId = 'hamlet' | 'dream' | 'pi' | 'muoi' | 'trove' | 'ai';
+
+export interface WorkSource {
+  label: string;
+  url?: string;
+}
+
+/**
+ * Short introduction for works imported from a vocabulary .docx, which has no author biography,
+ * quiz or reflections yet. WorkView shows this instead of the full WorkOverview.
+ */
+export interface WorkBrief {
+  title: string;
+  author?: string;
+  textbook?: string; // e.g. "Ngữ văn 12 · Tập hai · Kết nối tri thức với cuộc sống"
+  originalWork?: string; // e.g. "Salt: A World History"
+  notes: string[]; // conventions stated in the source document
+  sources: WorkSource[];
+}
 
 export type WordGroup = {
   id: number;
@@ -176,8 +194,9 @@ export interface ReflectionPrompt {
   question: string;
   guidingHints: string[];
   literaryEvidence: {
-    en: string;
-    vi: string;
+    // Quotes from the text; works without bilingual text yet leave them out and rely on the note
+    en?: string;
+    vi?: string;
     analysisNote: string;
   };
 }

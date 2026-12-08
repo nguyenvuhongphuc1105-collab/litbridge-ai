@@ -155,7 +155,7 @@ export const TeachingAssistantView: React.FC = () => {
           <GraduationCap className="w-4 h-4" />
           <span>Trợ lí soạn học liệu cho giáo viên</span>
         </div>
-        <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#302A25]">Teaching Assistant</h2>
+        <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#302A25]">Trợ lý thực hành</h2>
         <p className="text-xs sm:text-sm text-[#302A25]/80 max-w-3xl leading-relaxed">
           Chọn hoặc dán một đoạn trích, nêu mục tiêu tiết học; trợ lí sẽ hỏi thêm khi cần rồi gợi ý câu hỏi thảo luận, phiếu học tập hoặc tiêu chí
           đánh giá. Kết quả tải về dưới dạng file Word để bạn rà soát và chỉnh sửa trước khi dùng trên lớp.

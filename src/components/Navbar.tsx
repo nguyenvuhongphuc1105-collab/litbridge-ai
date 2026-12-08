@@ -43,14 +43,9 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <Feather className="w-5 h-5 transform -rotate-12" />
               </div>
               <div className="min-w-0">
-                <div className="flex items-center space-x-2">
-                  <span className="font-display font-bold text-xl sm:text-2xl tracking-wider text-[#302A25]">
-                    LITBRIDGE
-                  </span>
-                  <span className="hidden min-[400px]:inline text-[10px] uppercase font-semibold px-2 py-0.5 rounded-full bg-[#E8DDCE] text-[#302A25]">
-                    Chuyên Văn
-                  </span>
-                </div>
+                <span className="block font-display font-bold text-xl sm:text-2xl tracking-wider text-[#302A25] leading-tight">
+                  LITBRIDGE
+                </span>
                 <p className="text-xs text-[#69705A] hidden sm:block font-serif italic">
                   Sổ tay Đọc Văn học Anh – Việt Đa phương thức
                 </p>

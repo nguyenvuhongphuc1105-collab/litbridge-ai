@@ -5,7 +5,7 @@ import {
 } from 'lucide-react';
 import { useNotebook } from '../../context/NotebookContext';
 import { useAudio } from '../../context/AudioContext';
-import { findWordById, findParagraphById, getWorkTitle } from '../../data';
+import { findWordById, findParagraphById, getWorkTitle, WORKS } from '../../data';
 import { WordItem, WorkId } from '../../types';
 
 interface NotebookViewProps {
@@ -313,9 +313,9 @@ export const NotebookView: React.FC<NotebookViewProps> = ({
                   onChange={(e) => setNewNoteWorkId(e.target.value as WorkId)}
                   className="bg-[#F7F3EB] border border-[#E8DDCE] rounded px-2 py-1 text-xs"
                 >
-                  <option value="hamlet">Hamlet</option>
-                  <option value="dream">I Have a Dream</option>
-                  <option value="pi">Trên xuồng cứu nạn (Cuộc đời của Pi)</option>
+                  {WORKS.map((work) => (
+                    <option key={work.id} value={work.id}>{work.title}</option>
+                  ))}
                 </select>
               </div>
               <textarea

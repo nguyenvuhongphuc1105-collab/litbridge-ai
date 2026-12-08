@@ -124,7 +124,7 @@ const spacer = () => new Paragraph({ spacing: { after: 120 }, children: [] });
 
 export function buildTeachingDocument(doc: TaDocument, intake: TaIntake): Document {
   const body: (Paragraph | Table)[] = [
-    para('LITBRIDGE · Teaching Assistant', { color: MUTED, size: 20 }, { alignment: AlignmentType.CENTER, spacing: { after: 80 } }),
+    para('LITBRIDGE · Trợ lý thực hành', { color: MUTED, size: 20 }, { alignment: AlignmentType.CENTER, spacing: { after: 80 } }),
     new Paragraph({ heading: HeadingLevel.TITLE, alignment: AlignmentType.CENTER, children: runs(doc.title) }),
   ];
   if (doc.materialType) {
@@ -168,7 +168,7 @@ export function buildTeachingDocument(doc: TaDocument, intake: TaIntake): Docume
   }
 
   return new Document({
-    creator: 'LITBRIDGE Teaching Assistant',
+    creator: 'LITBRIDGE · Trợ lý thực hành',
     title: doc.title,
     styles: {
       default: {

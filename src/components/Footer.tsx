@@ -1,6 +1,7 @@
 import React from 'react';
 import { Feather, Heart } from 'lucide-react';
 import { WorkId } from '../types';
+import { WORKS } from '../data';
 
 interface FooterProps {
   onSelectTab: (tab: string, workId?: WorkId) => void;
@@ -23,7 +24,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectTab }) => {
               </span>
             </div>
             <p className="font-serif italic text-base text-[#302A25]/80 max-w-md leading-relaxed">
-              "Đọc nguyên tác, đối chiếu bản dịch, khám phá những lớp nghĩa của văn chương."
+              "Đọc nguyên tác, đối chiếu bản dịch, khám phá những tầng nghĩa của văn chương."
             </p>
             <p className="text-xs text-[#302A25]/70 leading-relaxed max-w-lg">
               Sổ tay đọc văn học Anh – Việt đa phương thức được biên soạn chuyên biệt dành cho học sinh THPT Chuyên Văn và độc giả yêu thích thi pháp dịch thuật so sánh.
@@ -36,30 +37,16 @@ export const Footer: React.FC<FooterProps> = ({ onSelectTab }) => {
               Tác phẩm Trọng tâm
             </h4>
             <ul className="space-y-2 text-sm text-[#302A25]/80">
-              <li>
-                <button 
-                  onClick={() => onSelectTab('work', 'hamlet')}
-                  className="hover:text-[#A66E53] transition-colors text-left"
-                >
-                  William Shakespeare — <em>Hamlet</em> (Hồi 3, Cảnh 1)
-                </button>
-              </li>
-              <li>
-                <button 
-                  onClick={() => onSelectTab('work', 'dream')}
-                  className="hover:text-[#A66E53] transition-colors text-left"
-                >
-                  Martin Luther King Jr. — <em>I Have a Dream</em> (1963)
-                </button>
-              </li>
-              <li>
-                <button 
-                  onClick={() => onSelectTab('work', 'pi')}
-                  className="hover:text-[#A66E53] transition-colors text-left"
-                >
-                  Yann Martel — <em>Trên xuồng cứu nạn</em> (Cuộc đời của Pi)
-                </button>
-              </li>
+              {WORKS.map((work) => (
+                <li key={work.id}>
+                  <button
+                    onClick={() => onSelectTab('work', work.id)}
+                    className="hover:text-[#A66E53] transition-colors text-left"
+                  >
+                    <em>{work.navLabel}</em> — {work.navHint}
+                  </button>
+                </li>
+              ))}
               <li>
                 <button 
                   onClick={() => onSelectTab('about')}

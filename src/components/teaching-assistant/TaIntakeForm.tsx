@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { BookOpen, Plus, Sparkles, Wand2, AlertTriangle, CheckCircle2, Info } from 'lucide-react';
 import { WorkId, TextParagraph } from '../../types';
-import { getWorkParagraphs, getWorkTitle } from '../../data';
+import { getWorkParagraphs, getWorkTitle, WORKS } from '../../data';
 import { TA_LIMITS, TA_MATERIAL_TYPES, TaIntake, TaMaterialTypeId, countWords } from '../../types/teachingAssistant';
 
 interface TaIntakeFormProps {
@@ -10,7 +10,7 @@ interface TaIntakeFormProps {
   onSubmit: () => void;
 }
 
-const WORK_OPTIONS: WorkId[] = ['hamlet', 'dream', 'pi'];
+const WORK_OPTIONS: WorkId[] = WORKS.filter((work) => work.paragraphs.length > 0).map((work) => work.id);
 const fmt = (n: number) => n.toLocaleString('vi-VN');
 
 const composeParagraph = (p: TextParagraph): string => {
