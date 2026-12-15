@@ -8,6 +8,7 @@ import { useAudio } from '../../context/AudioContext';
 import { useNotebook } from '../../context/NotebookContext';
 import { useAiChat } from '../../context/AiChatContext';
 import { WordLookupModal } from './WordLookupModal';
+import { findViSpans } from '../../utils/alignTerms';
 
 interface BilingualReaderProps {
   workId: WorkId;
@@ -164,9 +165,9 @@ export const BilingualReader: React.FC<BilingualReaderProps> = ({
               e.stopPropagation();
               setSelectedWord(matchedWord);
             }}
-            className={`inline text-left font-serif transition-all duration-150 cursor-pointer rounded-sm px-0.5
-              underline decoration-[#A66E53] decoration-1.5 underline-offset-3 hover:bg-[#A66E53]/15 hover:decoration-2
-              ${selectedWord?.id === matchedWord.id ? 'bg-[#A66E53]/25 font-semibold text-[#302A25]' : 'text-[#302A25]'}
+            className={`inline text-left font-serif font-bold transition-all duration-150 cursor-pointer
+              underline decoration-[#A66E53] decoration-1.5 underline-offset-3 hover:decoration-2
+              ${selectedWord?.id === matchedWord.id ? 'decoration-2 text-[#302A25]' : 'text-[#302A25]'}
             `}
             title={`Bấm để tra cứu & nghe đọc IPA: ${matchedWord.term} ${matchedWord.ipa ? `[${matchedWord.ipa}]` : ''} — ${matchedWord.contextMeaning}`}
           >
@@ -188,6 +189,27 @@ export const BilingualReader: React.FC<BilingualReaderProps> = ({
       );
     }
 
+    return <>{parts}</>;
+  };
+
+  // Vietnamese column: the same annotated terms in bold (matched by meaning through the textbook
+  // rendering of each term), no background, nothing else emphasised.
+  const renderViText = (raw: string, paraWordIds: string[]) => {
+    const text = raw.normalize('NFC');
+    if (!showHighlights || !paraWordIds || paraWordIds.length === 0) return text;
+    const paraWords = paraWordIds
+      .map((id) => words.find((w) => w.id === id))
+      .filter((w): w is WordItem => !!w);
+    const spans = findViSpans(text, paraWords);
+    if (spans.length === 0) return text;
+    const parts: React.ReactNode[] = [];
+    let last = 0;
+    spans.forEach((s, i) => {
+      if (s.start > last) parts.push(text.slice(last, s.start));
+      parts.push(<strong key={`vi-${s.wordId}-${i}`} className="font-bold text-[#302A25]">{text.slice(s.start, s.end)}</strong>);
+      last = s.end;
+    });
+    if (last < text.length) parts.push(text.slice(last));
     return <>{parts}</>;
   };
 
@@ -477,7 +499,7 @@ export const BilingualReader: React.FC<BilingualReaderProps> = ({
                       </div>
                       {para.hasTranslation ? (
                         <div className={`font-serif text-[#302A25]/90 whitespace-pre-line break-words ${fontSizeClass}`}>
-                          {para.viText}
+                          {renderViText(para.viText, para.wordIds)}
                         </div>
                       ) : (
                         <div className={`p-2 sm:p-3 rounded-lg bg-[#F7F3EB] border border-dashed border-[#E8DDCE] ${noteSizeClass} text-[#302A25]/70 flex items-start space-x-1.5 sm:space-x-2`}>
