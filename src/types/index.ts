@@ -96,7 +96,7 @@ export interface AuthorIntroduction {
   lifeDetails: string; // Chi tiết về cuộc đời
   careerMilestones: string[]; // Các dấu mốc sự nghiệp
   literaryPosition: string; // Vị trí văn học sử
-  authorQuote: {
+  authorQuote?: {
     quoteVi: string;
     speaker: string;
     speakerRole: string;
@@ -126,7 +126,7 @@ export interface WorkOverview {
   author: string;
   authorBio: string;
   authorDetailedBio: string;
-  authorIntro: AuthorIntroduction; // Phần giới thiệu tác giả gộp chuẩn
+  authorIntro?: AuthorIntroduction; // Phần giới thiệu tác giả gộp chuẩn (bỏ trống khi không rõ tác giả)
   workIntro: WorkIntroduction; // Phần giới thiệu tác phẩm gộp chuẩn
   genre: string;
   excerptLocation: string;

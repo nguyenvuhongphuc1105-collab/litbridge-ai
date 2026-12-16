@@ -334,6 +334,7 @@ export const WorkView: React.FC<WorkViewProps> = ({
               </div>
 
               {/* PHẦN 2: GIỚI THIỆU TÁC GIẢ (Cuộc đời chi tiết, Dấu mốc sự nghiệp, Vị trí văn học và Một câu nhận định) */}
+              {overview.authorIntro && (
               <div className="space-y-5 border-t border-[#E8DDCE] pt-7">
                 <div className="flex items-center space-x-2 border-b border-[#E8DDCE] pb-3">
                   <Feather className="w-5 h-5 text-[#A66E53]" />
@@ -422,13 +423,14 @@ export const WorkView: React.FC<WorkViewProps> = ({
                   </div>
                 )}
               </div>
+              )}
 
               {/* PHẦN 3: HƯỚNG DẪN ĐỌC HIỆU QUẢ */}
               <div className="space-y-4 border-t border-[#E8DDCE] pt-7">
                 <div className="flex items-center space-x-2 border-b border-[#E8DDCE] pb-3">
                   <BookmarkCheck className="w-5 h-5 text-[#69705A]" />
                   <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#302A25]">
-                    3. Hướng dẫn đọc hiệu quả
+                    {overview.authorIntro ? 3 : 2}. Hướng dẫn đọc hiệu quả
                   </h3>
                   <span className="text-xs bg-[#69705A]/15 text-[#69705A] font-bold px-2.5 py-0.5 rounded-full ml-auto">
                     Chiến lược đọc song ngữ
@@ -459,7 +461,7 @@ export const WorkView: React.FC<WorkViewProps> = ({
               {/* PHẦN 4: NGUỒN TÀI LIỆU CHUẨN XÁC */}
               <div className="space-y-2 border-t border-[#E8DDCE] pt-6 bg-[#F7F3EB]/50 p-4 rounded-xl">
                 <h5 className="font-bold text-xs uppercase text-[#69705A] tracking-wider">
-                  4. Nguồn tư liệu & Căn cứ trích dẫn chuẩn xác:
+                  {overview.authorIntro ? 4 : 3}. Nguồn tư liệu & Căn cứ trích dẫn:
                 </h5>
                 <ul className="space-y-1 text-xs text-[#302A25]/80 list-disc pl-4">
                   {overview.sources.map((src, idx) => (

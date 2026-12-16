@@ -7,6 +7,7 @@ import { PI_GROUPS, PI_OVERVIEW, PI_PARAGRAPHS, PI_WORDS, PI_QUIZ, PI_REFLECTION
 import { MUOI_GROUPS, MUOI_PARAGRAPHS, MUOI_SOURCES, MUOI_WORDS } from './muoiData';
 import { TROVE_GROUPS, TROVE_PARAGRAPHS, TROVE_SOURCES, TROVE_WORDS } from './troveData';
 import { AI_GROUPS, AI_PARAGRAPHS, AI_SOURCES, AI_WORDS } from './aiData';
+import { AI_OVERVIEW, MUOI_OVERVIEW, THO28_OVERVIEW, TROVE_OVERVIEW } from './newWorkOverviews';
 import { THO28_GROUPS, THO28_PARAGRAPHS, THO28_WORDS } from './tho28Data';
 import { AI_QUIZ, AI_REFLECTIONS, MUOI_QUIZ, MUOI_REFLECTIONS, TROVE_QUIZ, TROVE_REFLECTIONS } from './newWorkActivities';
 
@@ -95,6 +96,7 @@ export const WORKS: WorkEntry[] = [
     activeClass: 'bg-[#8C7A5B] text-[#FFFCF7] font-semibold',
     badgeClass: 'bg-[#8C7A5B]/15 text-[#8C7A5B]',
     textClass: 'text-[#8C7A5B]',
+    overview: MUOI_OVERVIEW,
     brief: {
       title: 'Đời muối',
       author: 'Mark Kurlansky',
@@ -118,6 +120,7 @@ export const WORKS: WorkEntry[] = [
     activeClass: 'bg-[#2F6F73] text-[#FFFCF7] font-semibold',
     badgeClass: 'bg-[#2F6F73]/15 text-[#2F6F73]',
     textClass: 'text-[#2F6F73]',
+    overview: TROVE_OVERVIEW,
     brief: {
       title: 'Trở về',
       author: 'Ernest Hemingway',
@@ -141,6 +144,7 @@ export const WORKS: WorkEntry[] = [
     activeClass: 'bg-[#5B5F97] text-[#FFFCF7] font-semibold',
     badgeClass: 'bg-[#5B5F97]/15 text-[#5B5F97]',
     textClass: 'text-[#5B5F97]',
+    overview: AI_OVERVIEW,
     brief: {
       title: 'Trí thông minh nhân tạo',
       notes: [
@@ -165,6 +169,7 @@ export const WORKS: WorkEntry[] = [
     activeClass: 'bg-[#8E4A62] text-[#FFFCF7] font-semibold',
     badgeClass: 'bg-[#8E4A62]/15 text-[#8E4A62]',
     textClass: 'text-[#8E4A62]',
+    overview: THO28_OVERVIEW,
     brief: {
       title: 'Bài thơ số 28',
       author: 'Rabindranath Tagore',
