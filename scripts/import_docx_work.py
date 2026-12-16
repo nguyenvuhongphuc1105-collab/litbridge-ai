@@ -83,7 +83,7 @@ def parse_vocab(path, prefix):
                 sources.append({'label': clean(label), **({'url': 'http' + url.strip()} if url else {})})
             continue
         if group_id is None:
-            raise SystemExit(f'{path}: table before any "Nhóm N." heading')
+            continue  # tables before the first group (e.g. the poem itself) are not vocabulary
         header, *rows = item
         layout = len(header)
         if layout not in (5, 7):
@@ -143,16 +143,21 @@ def apply_fixes(text, fixes):
     return text
 
 
-def parse_text(path, prefix, words):
+def parse_text(path, prefix, words, poem=False):
     tables = [item for kind, item in body_items(path) if kind == 'tbl']
-    if len(tables) != 1:
+    if not poem and len(tables) != 1:
         raise SystemExit(f'{path}: expected one bilingual table, found {len(tables)}')
+    # Prose files: rows are [Vietnamese, English]. Poem files: a header row, then [English, Vietnamese],
+    # and the line breaks inside each cell are the poem's lines.
+    rows = tables[0][1:] if poem else tables[0]
     paragraphs = []
-    for n, (vi_lines, en_lines) in enumerate(tables[0], 1):
+    for n, row in enumerate(rows, 1):
+        en_lines, vi_lines = (row[0], row[1]) if poem else (row[1], row[0])
+        join = (lambda ls: '\n'.join(clean(x) for x in ls)) if poem else (lambda ls: clean(' '.join(ls)))
         paragraphs.append({
             'id': f'{prefix}-P{n:02d}',
-            'enText': apply_fixes(clean(' '.join(en_lines)), TEXT_FIXES_EN),
-            'viText': apply_fixes(clean(' '.join(vi_lines)), TEXT_FIXES_VI),
+            'enText': apply_fixes(join(en_lines), [] if poem else TEXT_FIXES_EN),
+            'viText': apply_fixes(join(vi_lines), [] if poem else TEXT_FIXES_VI),
             'hasTranslation': True,
             'wordIds': [],
         })
@@ -175,11 +180,12 @@ def main():
     ap.add_argument('--prefix', required=True, help='id prefix, e.g. AI -> AI-1, AI-P01')
     ap.add_argument('--vocab', required=True)
     ap.add_argument('--text')
+    ap.add_argument('--poem', action='store_true', help='--text is a poem table: header row, then English | Vietnamese')
     ap.add_argument('--out', required=True)
     args = ap.parse_args()
 
     groups, words, sources = parse_vocab(args.vocab, args.prefix)
-    paragraphs = parse_text(args.text, args.prefix, words) if args.text else []
+    paragraphs = parse_text(args.text, args.prefix, words, args.poem) if args.text else []
 
     dump = lambda value: json.dumps(value, ensure_ascii=False, indent=2)
     c = args.const

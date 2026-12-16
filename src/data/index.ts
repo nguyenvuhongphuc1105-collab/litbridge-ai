@@ -7,6 +7,7 @@ import { PI_GROUPS, PI_OVERVIEW, PI_PARAGRAPHS, PI_WORDS, PI_QUIZ, PI_REFLECTION
 import { MUOI_GROUPS, MUOI_PARAGRAPHS, MUOI_SOURCES, MUOI_WORDS } from './muoiData';
 import { TROVE_GROUPS, TROVE_PARAGRAPHS, TROVE_SOURCES, TROVE_WORDS } from './troveData';
 import { AI_GROUPS, AI_PARAGRAPHS, AI_SOURCES, AI_WORDS } from './aiData';
+import { THO28_GROUPS, THO28_PARAGRAPHS, THO28_WORDS } from './tho28Data';
 import { AI_QUIZ, AI_REFLECTIONS, MUOI_QUIZ, MUOI_REFLECTIONS, TROVE_QUIZ, TROVE_REFLECTIONS } from './newWorkActivities';
 
 /** Everything the app needs to know about one work. Add a work by adding an entry to WORKS. */
@@ -154,6 +155,33 @@ export const WORKS: WorkEntry[] = [
     words: AI_WORDS,
     quiz: AI_QUIZ,
     reflections: AI_REFLECTIONS,
+  },
+  {
+    id: 'tho28',
+    title: 'Bài thơ số 28',
+    navLabel: 'Bài thơ số 28',
+    navHint: 'Rabindranath Tagore · The Gardener, 28',
+    genreLabel: 'Thơ',
+    activeClass: 'bg-[#8E4A62] text-[#FFFCF7] font-semibold',
+    badgeClass: 'bg-[#8E4A62]/15 text-[#8E4A62]',
+    textClass: 'text-[#8E4A62]',
+    brief: {
+      title: 'Bài thơ số 28',
+      author: 'Rabindranath Tagore',
+      textbook: 'Ngữ văn 12 · Tập một · Kết nối tri thức với cuộc sống',
+      originalWork: 'The Gardener, 28',
+      notes: [
+        'Ngữ liệu tiếng Anh theo Thi Viện; bản dịch của Đào Xuân Quý theo SGK.',
+        '4 thuật ngữ bổ trợ được ghi riêng; vị trí tính theo 11 đoạn tiếng Anh.',
+        'Cột cách dịch dẫn bản dịch trong SGK; chỗ dịch gộp hoặc lược ý được giải thích ở cột chú giải.',
+      ],
+      sources: [{ label: 'SGK Ngữ văn 12, tập một, Kết nối tri thức với cuộc sống' }, { label: 'Thi Viện (nguyên tác tiếng Anh)' }],
+    },
+    groups: THO28_GROUPS,
+    paragraphs: THO28_PARAGRAPHS,
+    words: THO28_WORDS,
+    quiz: [],
+    reflections: [],
   },
 ];
 

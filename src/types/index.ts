@@ -1,4 +1,4 @@
-export type WorkId = 'hamlet' | 'dream' | 'pi' | 'muoi' | 'trove' | 'ai';
+export type WorkId = 'hamlet' | 'dream' | 'pi' | 'muoi' | 'trove' | 'ai' | 'tho28';
 
 export interface WorkSource {
   label: string;
