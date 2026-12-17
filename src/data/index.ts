@@ -9,7 +9,7 @@ import { TROVE_GROUPS, TROVE_PARAGRAPHS, TROVE_SOURCES, TROVE_WORDS } from './tr
 import { AI_GROUPS, AI_PARAGRAPHS, AI_SOURCES, AI_WORDS } from './aiData';
 import { AI_OVERVIEW, MUOI_OVERVIEW, THO28_OVERVIEW, TROVE_OVERVIEW } from './newWorkOverviews';
 import { THO28_GROUPS, THO28_PARAGRAPHS, THO28_WORDS } from './tho28Data';
-import { AI_QUIZ, AI_REFLECTIONS, MUOI_QUIZ, MUOI_REFLECTIONS, TROVE_QUIZ, TROVE_REFLECTIONS } from './newWorkActivities';
+import { AI_QUIZ, AI_REFLECTIONS, MUOI_QUIZ, MUOI_REFLECTIONS, TROVE_QUIZ, TROVE_REFLECTIONS, THO28_QUIZ, THO28_REFLECTIONS } from './newWorkActivities';
 
 /** Everything the app needs to know about one work. Add a work by adding an entry to WORKS. */
 export interface WorkEntry {
@@ -185,8 +185,8 @@ export const WORKS: WorkEntry[] = [
     groups: THO28_GROUPS,
     paragraphs: THO28_PARAGRAPHS,
     words: THO28_WORDS,
-    quiz: [],
-    reflections: [],
+    quiz: THO28_QUIZ,
+    reflections: THO28_REFLECTIONS,
   },
 ];
 

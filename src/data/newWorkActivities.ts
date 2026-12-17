@@ -329,3 +329,119 @@ export const AI_REFLECTIONS: ReflectionPrompt[] = [
     },
   },
 ];
+
+// ───────────────────────── Bài thơ số 28 (Tagore) ─────────────────────────
+
+export const THO28_QUIZ: QuizQuestion[] = [
+  {
+    id: 'TH-01',
+    workId: 'tho28',
+    ...LITERARY,
+    questionType: 'single_choice',
+    prompt: 'Thuật ngữ bổ trợ "paradox" (nghịch lí) giúp nhận ra điều gì ở đoạn 2 của bài thơ?',
+    options: [
+      'Nhân vật trữ tình giấu kín tâm tư nên người yêu không hiểu.',
+      'Anh càng bộc lộ hết mình, em càng khó hiểu anh trọn vẹn.',
+      'Người yêu cố tình không muốn tìm hiểu nhân vật trữ tình.',
+      'Cuộc đời anh quá đơn giản nên không có gì để hiểu.',
+    ],
+    correctAnswer: 1,
+    rationale: 'Mục 1 (paradox): anh càng bộc lộ hết mình, em càng khó hiểu anh trọn vẹn. Mục 38 (That is why / "Chính vì thế mà"): lời kết đoạn 2 khẳng định một quan hệ nhân quả đầy bất ngờ, biến điều tưởng là lí do để hiểu nhau thành lí do của sự khó hiểu.',
+    relatedWordId: 'T28-1',
+    relatedParagraphId: 'T28-P02',
+  },
+  {
+    id: 'TH-02',
+    workId: 'tho28',
+    ...CONTRAST,
+    questionType: 'single_choice',
+    prompt: 'Câu kết dịch "can never wholly know it" thành "chẳng bao giờ em biết trọn nó đâu". Từ "trọn" (wholly) cho biết lời thơ phủ định điều gì?',
+    options: [
+      'Mọi sự thấu hiểu giữa hai người đều không thể có.',
+      'Chỉ việc hiểu hết, hiểu trọn vẹn trái tim anh; hai người vẫn có thể hiểu nhau từng phần.',
+      'Việc người yêu không muốn biết trái tim anh.',
+      'Việc trái tim anh đã thay đổi theo thời gian.',
+    ],
+    correctAnswer: 1,
+    rationale: 'Mục 105 (wholly – trọn): bỏ chữ "trọn" đi, lời thơ dễ biến thành phủ nhận mọi thấu hiểu; giữ nó lại, câu thơ thừa nhận hai người vẫn có thể hiểu nhau từng phần. Mục 101 (never wholly know it) cũng nói "trọn" là điểm mấu chốt.',
+    relatedWordId: 'T28-105',
+    relatedParagraphId: 'T28-P11',
+  },
+  {
+    id: 'TH-03',
+    workId: 'tho28',
+    ...CONTRAST,
+    questionType: 'tap_to_match',
+    prompt: 'Hãy ghép các cụm từ trong nguyên tác với cách dịch của Đào Xuân Quý trong SGK:',
+    matchingPairs: [
+      { id: 'tm1', left: 'the moon', right: 'trăng kia' },
+      { id: 'tm2', left: 'a gem', right: 'viên ngọc' },
+      { id: 'tm3', left: 'limpid tears', right: 'lệ trong' },
+      { id: 'tm4', left: 'questioning eyes', right: 'Đôi mắt băn khoăn' },
+    ],
+    rationale: 'Căn cứ các mục 5 (the moon – trăng kia), 7 (a gem – viên ngọc), 18 (limpid tears – lệ trong) và 19 (questioning eyes – Đôi mắt băn khoăn) trong bảng 105 mục từ của Bài thơ số 28.',
+    relatedParagraphId: 'T28-P01',
+  },
+  {
+    id: 'TH-04',
+    workId: 'tho28',
+    ...CONTEXT,
+    questionType: 'single_choice',
+    prompt: 'Tiếng gọi "my beloved" ở cuối câu tiếng Anh được bản dịch xử lí như thế nào, và có tác dụng gì?',
+    options: [
+      'Bỏ hẳn vì tiếng Việt không có từ tương đương.',
+      'Giữ nguyên ở cuối câu để nhấn mạnh sự trìu mến.',
+      'Chuyển lên đầu câu thành "Nhưng em ơi", nhịp gọi báo hiệu anh sắp nói điều quan trọng.',
+      'Dịch thành "người yêu dấu của anh" ở giữa câu.',
+    ],
+    correctAnswer: 2,
+    rationale: 'Mục 22 (my beloved – em ơi): cả hai lần, tiếng gọi cuối câu chuyển lên đầu câu tiếng Việt; nhịp "Nhưng em ơi" báo hiệu anh sắp nói điều quan trọng. Mục 46 (But it is – Nhưng em ơi) cho thấy "nhưng" mở cả hai bước chuyển (đoạn 5 và đoạn 9).',
+    relatedWordId: 'T28-22',
+    relatedParagraphId: 'T28-P05',
+  },
+  {
+    id: 'TH-05',
+    workId: 'tho28',
+    ...CONTEXT,
+    questionType: 'fill_blank',
+    prompt: 'Hoàn thành câu dịch "Its pleasure and pain are boundless": "Nỗi vui sướng, khổ đau của nó là ___."',
+    options: ['vô biên', 'trường cửu', 'u ẩn', 'nhẹ nhõm'],
+    correctAnswer: 0,
+    rationale: 'Mục 97 (boundless – vô biên): "vô biên" vọng lại "biên giới" ở đoạn nói về vương quốc, như một lời đáp muộn cho câu hỏi về bến bờ. "Trường cửu" (mục 98, endless) dịch vế sau; "u ẩn" (mục 96) dịch inmost; "nhẹ nhõm" (mục 93) dịch easy.',
+    relatedWordId: 'T28-97',
+    relatedParagraphId: 'T28-P10',
+  },
+];
+
+export const THO28_REFLECTIONS: ReflectionPrompt[] = [
+  {
+    id: 'TR-01',
+    title: 'Bộc lộ hết lòng mình, vì sao vẫn chưa được hiểu hết?',
+    question: 'Nhân vật trữ tình khẳng định đã phơi bày cuộc đời "từ đầu đến cuối", không giấu một điều gì, vậy mà người yêu vẫn "không biết gì tất cả về anh". Theo bạn, điều gì ngăn cách việc nói hết với việc được hiểu hết trong tình yêu?',
+    guidingHints: [
+      'Đối chiếu mục 1 (paradox) và mục 38 (That is why – "Chính vì thế mà"): nguyên văn khẳng định một quan hệ nhân quả đầy bất ngờ.',
+      'Xem mục 32 (bared my life – "để cuộc đời anh trần trụi") và mục 33 (nothing hidden or held back): sự chân thành ở đây gợi cả vẻ đẹp lẫn cảm giác dễ bị tổn thương.',
+      'Liên hệ câu kết (mục 101, 105): bài thơ chỉ phủ định việc hiểu "trọn", chứ không phủ định mọi sự thấu hiểu.',
+    ],
+    literaryEvidence: {
+      en: 'I have bared my life before your eyes from end to end, with nothing hidden or held back. That is why you know me not.',
+      vi: 'Anh đã để cuộc đời anh trần trụi dưới mắt em, Anh không giấu em một điều gì Chính vì thế mà em không biết gì tất cả về anh.',
+      analysisNote: 'Lời thơ đặt sự bộc lộ trọn vẹn cạnh sự không hiểu, tạo nghịch lí mở ra chủ đề của cả bài: lòng người vô biên hơn mọi lời nói.',
+    },
+  },
+  {
+    id: 'TR-02',
+    title: 'Ngọc, hoa và trái tim: vì sao tình yêu không thể trao đi như một món quà?',
+    question: 'Nhân vật trữ tình có thể đập viên ngọc để xâu thành chuỗi, hay hái đoá hoa cài lên tóc em, nhưng trái tim thì "nào ai biết chiều sâu và bến bờ". Sự chuyển từ những vật có thể trao tặng sang một trái tim vô biên cho bạn suy nghĩ gì về tình yêu?',
+    guidingHints: [
+      'So sánh mục 7–9 (a gem, a hundred pieces, a chain) và mục 11–13 (a flower, its stem, your hair): hai cách trao tặng khác nhau (đập – xâu; hái – đặt).',
+      'Xem mục 14–17 (a heart, shores, bottom): hình ảnh biển ở đầu bài trở lại khi nói về trái tim.',
+      'Đọc mục 97–98 (boundless, endless – "vô biên", "trường cửu"): vô biên về không gian, trường cửu về thời gian.',
+    ],
+    literaryEvidence: {
+      en: 'But it is a heart, my beloved. Where are its shores and its bottom?',
+      vi: 'Nhưng em ơi, đời anh là một trái tim Nào ai biết chiều sâu và bến bờ của nó.',
+      analysisNote: 'Hình ảnh biển, bờ và đáy nối đôi mắt "dò biển" ở đầu bài với trái tim ở đoạn 5: điều em muốn thấu hiểu rộng và sâu như đại dương.',
+    },
+  },
+];
