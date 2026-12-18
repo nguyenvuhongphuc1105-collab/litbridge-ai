@@ -12,6 +12,8 @@ export const WorkBriefOverview: React.FC<WorkBriefOverviewProps> = ({ work, onOp
   const brief = work.brief;
   const supplementary = work.words.filter((w) => w.isSupplementaryTerm).length;
   const missing = getMissingParts(work);
+  let section = 0;
+  const nextSection = () => ++section;
   const facts: [string, string | undefined][] = [
     ['Tác phẩm', brief?.title ?? work.title],
     ['Tác giả', brief?.author],
@@ -19,9 +21,13 @@ export const WorkBriefOverview: React.FC<WorkBriefOverviewProps> = ({ work, onOp
     ['Sách giáo khoa', brief?.textbook],
   ];
   const stats = [
-    { value: work.words.length, label: 'mục từ vựng' },
-    { value: work.groups.length, label: 'nhóm từ' },
-    { value: supplementary, label: 'thuật ngữ bổ trợ' },
+    ...(work.words.length > 0
+      ? [
+          { value: work.words.length, label: 'mục từ vựng' },
+          { value: work.groups.length, label: 'nhóm từ' },
+          { value: supplementary, label: 'thuật ngữ bổ trợ' },
+        ]
+      : []),
     ...(work.paragraphs.length > 0 ? [{ value: work.paragraphs.length, label: 'đoạn đối chiếu Anh – Việt' }] : []),
     ...(work.quiz.length > 0 ? [{ value: work.quiz.length, label: 'câu bài tập' }] : []),
     ...(work.reflections.length > 0 ? [{ value: work.reflections.length, label: 'đề suy ngẫm' }] : []),
@@ -34,7 +40,7 @@ export const WorkBriefOverview: React.FC<WorkBriefOverviewProps> = ({ work, onOp
         <div className="space-y-5">
           <div className="flex items-center space-x-2 border-b border-[#E8DDCE] pb-3">
             <GraduationCap className="w-5 h-5 text-[#69705A]" />
-            <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#302A25]">1. Giới thiệu ngữ liệu</h3>
+            <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#302A25]">{nextSection()}. Giới thiệu ngữ liệu</h3>
           </div>
 
           <dl className="p-4 bg-[#F7F3EB] rounded-xl border border-[#E8DDCE] text-xs sm:text-sm space-y-1.5">
@@ -65,10 +71,11 @@ export const WorkBriefOverview: React.FC<WorkBriefOverviewProps> = ({ work, onOp
         </div>
 
         {/* 2. Các nhóm từ */}
+        {work.groups.length > 0 && (
         <div className="space-y-4 border-t border-[#E8DDCE] pt-7">
           <div className="flex items-center space-x-2 border-b border-[#E8DDCE] pb-3">
             <Layers className="w-5 h-5 text-[#A66E53]" />
-            <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#302A25]">2. {work.groups.length} nhóm từ vựng</h3>
+            <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#302A25]">{nextSection()}. {work.groups.length} nhóm từ vựng</h3>
           </div>
           <ul className="space-y-2">
             {work.groups.map((group) => (
@@ -81,13 +88,14 @@ export const WorkBriefOverview: React.FC<WorkBriefOverviewProps> = ({ work, onOp
             ))}
           </ul>
         </div>
+        )}
 
         {/* 3. Quy ước của bảng từ */}
         {brief && brief.notes.length > 0 && (
           <div className="space-y-4 border-t border-[#E8DDCE] pt-7">
             <div className="flex items-center space-x-2 border-b border-[#E8DDCE] pb-3">
               <BookmarkCheck className="w-5 h-5 text-[#69705A]" />
-              <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#302A25]">3. Quy ước của bảng từ</h3>
+              <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#302A25]">{nextSection()}. Quy ước của bảng từ</h3>
             </div>
             <ul className="space-y-1.5 text-xs sm:text-sm text-[#302A25]/85 list-disc pl-5">
               {brief.notes.map((note) => (
@@ -100,7 +108,7 @@ export const WorkBriefOverview: React.FC<WorkBriefOverviewProps> = ({ work, onOp
         {/* 4. Nguồn tư liệu */}
         {brief && brief.sources.length > 0 && (
           <div className="space-y-2 border-t border-[#E8DDCE] pt-6 bg-[#F7F3EB]/50 p-4 rounded-xl">
-            <h5 className="font-bold text-xs uppercase text-[#69705A] tracking-wider">4. Văn bản đối chiếu</h5>
+            <h5 className="font-bold text-xs uppercase text-[#69705A] tracking-wider">{nextSection()}. Văn bản đối chiếu</h5>
             <ul className="space-y-1 text-xs text-[#302A25]/80 list-disc pl-4">
               {brief.sources.map((source) => (
                 <li key={source.label} className="italic">

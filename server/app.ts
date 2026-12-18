@@ -15,6 +15,7 @@ const WORK_LABELS: Record<string, string> = {
   muoi: 'Đời muối (Mark Kurlansky - Salt: A World History)',
   trove: 'Trở về (Ernest Hemingway - The Old Man and the Sea)',
   ai: 'Trí thông minh nhân tạo (văn bản đối chiếu Anh - Việt)',
+  cdcn: 'Cộng đồng và cá thể (Albert Einstein - trích Thế giới như tôi thấy)',
   tho28: 'Bài thơ số 28 (Rabindranath Tagore - The Gardener, 28; bản dịch Đào Xuân Quý)',
 };
 

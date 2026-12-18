@@ -283,7 +283,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onStartReading, onSelectTab 
                 <p className="text-sm text-[#302A25]/70 font-medium">{work.navHint}</p>
                 <p className="text-xs text-[#302A25]/60 italic font-serif flex items-center justify-between pt-1">
                   <span>
-                    {work.paragraphs.length > 0 ? `${work.paragraphs.length} đoạn đối chiếu • ` : ''}{work.words.length} mục từ vựng
+                    {[work.paragraphs.length > 0 ? `${work.paragraphs.length} đoạn đối chiếu` : '', work.words.length > 0 ? `${work.words.length} mục từ vựng` : ''].filter(Boolean).join(' • ')}
                   </span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                 </p>

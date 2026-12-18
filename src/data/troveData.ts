@@ -39,7 +39,225 @@ export const TROVE_GROUPS: WordGroup[] = [
   }
 ];
 
-export const TROVE_PARAGRAPHS: TextParagraph[] = [];
+export const TROVE_PARAGRAPHS: TextParagraph[] = [
+  {
+    "id": "TROVE-P01",
+    "enText": "“Nothing,” he said aloud. “I went out too far.”",
+    "viText": "“Chẳng còn gì”, lão nói lớn. “Ta đã đi quá xa”.",
+    "hasTranslation": true,
+    "wordIds": []
+  },
+  {
+    "id": "TROVE-P02",
+    "enText": "When he sailed into the little harbour the lights of the Terrace were out and he knew everyone was in bed. The breeze had risen steadily and was blowing strongly now. It was quiet in the harbour though and he sailed up onto the little patch of shingle below the rocks. There was no one to help him so he pulled the boat up as far as he could. Then he stepped out and made her fast to a rock.",
+    "viText": "Khi lão dong chiếc thuyền cập vào bến nhỏ thì đèn đóm ở Thê-rếch-xơ (Terrace) đã tắt và lão biết mọi người đã đi ngủ. Gió càng ngày càng to và bây giờ đang thổi mạnh. Dù vậy bến cảng rất yên tĩnh và lão đưa thuyền lên trên một bãi cuội nhỏ bên dưới ghềnh đá. Không có ai giúp cả nên lão đã kéo thuyền lên đến mức xa nhất có thể. Rồi lão bước ra và buộc thuyền vào một tảng đá.",
+    "hasTranslation": true,
+    "wordIds": [
+      "TROVE-8"
+    ]
+  },
+  {
+    "id": "TROVE-P03",
+    "enText": "He unstepped the mast and furled the sail and tied it. Then he shouldered the mast and started to climb. It was then he knew the depth of his tiredness. He stopped for a moment and looked back and saw in the reflection from the street light the great tail of the fish standing up well behind the skiff’s stern. He saw the white naked line of his backbone and the dark mass of the head with the projecting bill and all the nakedness between.",
+    "viText": "Lão tháo cột buồm, cuộn và buộc cánh buồm lại. Rồi lão vác cột buồm lên vai và bắt đầu trèo lên. Đó là lúc lão biết mình đã mệt đến chừng nào. Lão dừng lại một chốc và ngoảnh lại và nhìn thấy cái đuôi khổng lồ của con cá đang dựng thẳng sau đuôi tàu trong ánh sáng phản chiếu từ đèn đường. Lão nhìn thấy đường nét trần trụi màu trắng của xương sống và khối sẫm màu của cái đầu với lưỡi kiếm nhô ra cùng tất cả sự trống rỗng ở khoảng giữa.",
+    "hasTranslation": true,
+    "wordIds": [
+      "TROVE-9",
+      "TROVE-10",
+      "TROVE-11",
+      "TROVE-13",
+      "TROVE-14",
+      "TROVE-29",
+      "TROVE-69",
+      "TROVE-71"
+    ]
+  },
+  {
+    "id": "TROVE-P04",
+    "enText": "He started to climb again and at the top he fell and lay for some time with the mast across his shoulder. He tried to get up. But it was too difficult and he sat there with the mast on his shoulder and looked at the road. A cat passed on the far side going about its business and the old man watched it. Then he just watched the road.",
+    "viText": "Lão lại bắt đầu leo lên dốc rồi trên đỉnh dốc lão ngã xuống và nằm một lát với cột buồm vắt qua vai. Lão cố ngồi dậy. Nhưng điều đó là quá khó và lão ngồi đó với cột buồm trên vai và nhìn ra đường. Một con mèo đi ngang qua đường phía xa để làm cái gì đó và lão già ngắm nhìn nó. Rồi lão chỉ ngắm nhìn con đường mà thôi.",
+    "hasTranslation": true,
+    "wordIds": [
+      "TROVE-10",
+      "TROVE-31"
+    ]
+  },
+  {
+    "id": "TROVE-P05",
+    "enText": "Finally he put the mast down and stood up. He picked the mast up and put it on his shoulder and started up the road. He had to sit down five times before he reached his shack.",
+    "viText": "Cuối cùng lão đặt cột buồm xuống và đứng dậy. Lão nhấc cột buồm đặt lên vai và bắt đầu bước đi. Lão đã phải ngồi xuống nghỉ năm lần trước khi đến được lán của mình.",
+    "hasTranslation": true,
+    "wordIds": [
+      "TROVE-10",
+      "TROVE-15",
+      "TROVE-31"
+    ]
+  },
+  {
+    "id": "TROVE-P06",
+    "enText": "Inside the shack he leaned the mast against the wall. In the dark he found a water bottle and took a drink. Then he lay down on the bed. He pulled the blanket over his shoulders and then over his back and legs and he slept face down on the newspapers with his arms out straight and the palms of his hands up.",
+    "viText": "Vào trong lán, lão dựa cột buồm vào tường. Trong bóng tối lão tìm thấy một chai nước và uống một ngụm. Rồi lão nằm xuống giường. Lão kéo chăn trùm lên đôi vai rồi phủ lên lưng, chân và lão nằm sấp mặt lên đống báo mà ngủ với hai cánh tay duỗi thẳng và lòng bàn tay ngửa lên.",
+    "hasTranslation": true,
+    "wordIds": [
+      "TROVE-10",
+      "TROVE-15"
+    ]
+  },
+  {
+    "id": "TROVE-P07",
+    "enText": "He was asleep when the boy looked in the door in the morning. It was blowing so hard that the drifting-boats would not be going out and the boy had slept late and then come to the old man’s shack as he had come each morning. The boy saw that the old man was breathing and then he saw the old man’s hands and he started to cry. He went out very quietly to go to bring some coffee and all the way down the road he was crying.",
+    "viText": "Lão vẫn đang ngủ khi thằng bé ngó qua cửa vào buổi sáng. Gió thổi mạnh đến nỗi những chiếc thuyền trôi nổi không ra khơi được và thằng bé đã ngủ dậy muộn và đi đến lán của lão như nó vẫn đến mỗi sáng. Thằng bé nhìn thấy ông lão đang thở và rồi nó nhìn thấy hai bàn tay của lão và nó bắt đầu khóc. Nó lặng lẽ đi ra ngoài để lấy chút cà phê và nó cứ khóc suốt cả dọc đường.",
+    "hasTranslation": true,
+    "wordIds": [
+      "TROVE-15",
+      "TROVE-34",
+      "TROVE-42"
+    ]
+  },
+  {
+    "id": "TROVE-P08",
+    "enText": "Many fishermen were around the skiff looking at what was lashed beside it and one was in the water, his trousers rolled up, measuring the skeleton with a length of line.",
+    "viText": "Nhiều ngư dân vây quanh chiếc thuyền để xem thứ đang buộc vào mạn thuyền và một ngư dân lội xuống nước, ống quần xắn lên, dùng một sợi dây đo chiều dài bộ xương.",
+    "hasTranslation": true,
+    "wordIds": [
+      "TROVE-9",
+      "TROVE-22",
+      "TROVE-30",
+      "TROVE-71"
+    ]
+  },
+  {
+    "id": "TROVE-P09",
+    "enText": "The boy did not go down. He had been there before and one of the fishermen was looking after the skiff for him. “How is he?” one of the fishermen shouted.\n“Sleeping,” the boy called. He did not care that they saw him crying. “Let no one disturb him.”\n“He was eighteen feet from nose to tail,” the fisherman who was measuring him called.\n“I believe it,” the boy said.",
+    "viText": "Thằng bé không đi xuống đó. Nó đã đến đó rồi và một trong những ngư dân đang trông chiếc thuyền cho nó. “Ông lão thế nào rồi?”, một người hét lên.\n“Đang ngủ”, thằng bé đáp. Nó không để tâm đến chuyện họ nhìn thấy nó khóc. “Đừng để ai làm phiền ông ấy.”\n“Nó dài mười tám feet từ mũi đến đuôi”, người đang đo bộ xương kêu lên.\n“Cháu tin là thế”, thằng bé nói.",
+    "hasTranslation": true,
+    "wordIds": [
+      "TROVE-9",
+      "TROVE-29",
+      "TROVE-40",
+      "TROVE-49"
+    ]
+  },
+  {
+    "id": "TROVE-P10",
+    "enText": "He went into the Terrace and asked for a can of coffee.\n“Hot and with plenty of milk and sugar in it.”\n“Anything more?”\n“No. Afterwards I will see what he can eat.”\n“What a fish it was,” the proprietor said. “There has never been such a fish. Those were two fine fish you took yesterday too.”\n“Damn my fish,” the boy said and he started to cry again.\n“Do you want a drink of any kind?” the proprietor asked.\n“No,” the boy said. “Tell them not to bother Santiago. I’ll be back.”\n“Tell him how sorry I am.”\n“Thanks,” the boy said.",
+    "viText": "Nó đi đến Thê-rếch-xơ và hỏi mua một lon cà phê.\n“Nóng với nhiều đường và sữa.”\n“Còn gì nữa không?”\n“Không ạ. Rồi cháu sẽ xem ông ấy có ăn được gì không.”\n“Quả là một con cá ra trò”, chủ khách sạn nói. “Chưa từng có con cá nào như vậy. Hai con cá cháu bắt được hôm qua cũng rất được đấy.”\n“Chết tiệt mấy con cá của cháu”, thằng bé nói và nó lại bắt đầu khóc.\n“Cháu có muốn lấy đồ uống gì không?”, chủ khách sạn hỏi.\n“Không ạ”, thằng bé nói. “Bảo với họ đừng quấy rầy Xan-ti-a-gô (Santiago), cháu sẽ quay lại.”\n“Bảo ông ấy là bác rất tiếc nhé.”\n“Cảm ơn bác”, thằng bé nói.",
+    "hasTranslation": true,
+    "wordIds": [
+      "TROVE-34",
+      "TROVE-39",
+      "TROVE-41",
+      "TROVE-47",
+      "TROVE-72",
+      "TROVE-81",
+      "TROVE-83"
+    ]
+  },
+  {
+    "id": "TROVE-P11",
+    "enText": "The boy carried the hot can of coffee up to the old man’s shack and sat by him until he woke. Once it looked as though he were waking. But he had gone back into heavy sleep and the boy had gone across the road to borrow some wood to heat the coffee.",
+    "viText": "Thằng bé mang lon cà phê nóng lên lán của ông lão và ngồi kế bên cho đến khi lão tỉnh dậy. Có một lúc hình như lão sắp thức giấc. Nhưng rồi lão lại chìm vào giấc ngủ say và thằng bé băng qua đường để xin một ít củi hâm nóng cà phê.",
+    "hasTranslation": true,
+    "wordIds": [
+      "TROVE-15",
+      "TROVE-61",
+      "TROVE-72",
+      "TROVE-73",
+      "TROVE-75"
+    ]
+  },
+  {
+    "id": "TROVE-P12",
+    "enText": "Finally the old man woke.\n“Don’t sit up,” the boy said. “Drink this.”",
+    "viText": "Cuối cùng ông lão đã tỉnh dậy.\n“Đừng ngồi dậy”, thằng bé nói. “Uống cái này đi.”",
+    "hasTranslation": true,
+    "wordIds": [
+      "TROVE-56"
+    ]
+  },
+  {
+    "id": "TROVE-P13",
+    "enText": "He poured some of the coffee in a glass.",
+    "viText": "Cậu rót một ít cà phê vào cốc.",
+    "hasTranslation": true,
+    "wordIds": [
+      "TROVE-74"
+    ]
+  },
+  {
+    "id": "TROVE-P14",
+    "enText": "The old man took it and drank it.\n“They beat me, Manolin,” he said. “They truly beat me.”\n“He didn’t beat you. Not the fish.”\n“No. Truly. It was afterwards.”\n“Pedrico is looking after the skiff and the gear. What do you want done with the head?”\n“Let Pedrico chop it up to use in fish traps.”\n“And the spear?”\n“You keep it if you want it.”\n“I want it,” the boy said. “Now we must make our plans about the other things.”\n“Did they search for me?”\n“Of course. With coast guard and with planes.”\n“The ocean is very big and a skiff is small and hard to see,” the old man said. He noticed how pleasant it was to have someone to talk to instead of speaking only to himself and to the sea. “I missed you,” he said. “What did you catch?”\n“One the first day. One the second and two the third.”\n“Very good.”\n“Now we fish together again.”\n“No. I am not lucky. I am not lucky anymore.”\n“The hell with luck,” the boy said. “I’ll bring the luck with me.”\n“What will your family say?”\n“I do not care. I caught two yesterday. But we will fish together now for I still have much to learn.”\n“We must get a good killing lance and always have it on board. You can make the blade from a spring leaf from an old Ford. We can grind it in Guanabacoa. It should be sharp and not tempered so it will break. My knife broke.”\n“I’ll get another knife and have the spring ground.”\n“How many days of heavy brisa have we?”\n“Maybe three. Maybe more.”\n“I will have everything in order,” the boy said. “You get your hands well old man.”\n“I know how to care for them. In the night I spat something strange and felt something in my chest was broken.”\n“Get that well too,” the boy said. “Lie down, old man, and I will bring you your clean shirt. And something to eat.”\n“Bring any of the papers of the time that I was gone,” the old man said.\n“You must get well fast for there is much that I can learn and you can teach me everything. How much did you suffer?”\n“Plenty,” the old man said.\n“I’ll bring the food and the papers,” the boy said. “Rest well, old man. I will bring stuff from the drugstore for your hands.”\n“Don’t forget to tell Pedrico the head is his.”\n“No. I will remember.”",
+    "viText": "Ông lão cầm lấy và uống hết.\n“Chúng đã đánh bại ông, Ma-nô-lin (Manolin) ạ”, lão nói. “Chúng thật sự đánh bại ông.”\n“Nó không đánh bại được ông. Không phải là con cá ấy.”\n“Không. Thật đấy. Là lúc sau đó ấy.”\n“Pê-đri-cô (Pedrico) đang trông coi thuyền và các thứ. Ông muốn làm gì với cái đầu ạ?”\n“Để Pê-đri-cô băm nó ra làm mồi bẫy cá.”\n“Còn lưỡi kiếm?”\n“Nếu cháu muốn thì cứ giữ lấy nó.”\n“Cháu muốn”, thằng bé nói. “Bây giờ chúng ta phải lên kế hoạch cho những việc khác.”\n“Họ có tìm ông không?”\n“Tất nhiên rồi. Cùng với đội bảo vệ bờ biển và máy bay nữa.”\n“Đại dương thì rất rộng lớn và chiếc thuyền thì nhỏ và khó nhìn ra được”, ông lão nói. Lão nhận ra thật dễ chịu khi có ai đó để nói chuyện cùng thay vì chỉ nói với chính mình và với biển cả. “Ông nhớ cháu”, lão nói. “Cháu đã bắt được gì thế?”\n“Một con vào ngày đầu tiên. Một con vào ngày thứ hai và hai con vào ngày thứ ba.”\n“Giỏi đấy.”\n“Bây giờ chúng ta lại đi câu cùng nhau.”\n“Không. Ông không may mắn. Ông không còn vận may nữa.”\n“Chết tiệt với cái vận may”, thằng bé nói. “Cháu sẽ mang vận may của cháu theo.”\n“Mọi người ở nhà cháu sẽ nói sao?”\n“Cháu không quan tâm. Hôm qua cháu đã bắt được hai con. Nhưng giờ thì chúng ta sẽ đi câu cùng nhau vì cháu còn phải học nhiều thứ lắm.”\n“Chúng ta phải tìm một cây lao độ thật sắc bén và phải luôn luôn giữ nó trên thuyền. Cháu có thể làm lưỡi đao từ một cái nhíp của xe Ford cũ. Chúng ta có thể đem nó đến Goa-na-ba-cô-a (Guanabacoa) để mài. Nó phải thật sắc bén và không luyện quá lửa để khỏi bị gãy. Dao của ông gãy rồi.”\n“Cháu sẽ tìm một con dao khác và sẽ mang mài cái nhíp.”\n“Biển động mất mấy ngày nhỉ?”\n“Có thể là ba ngày. Có thể hơn.”\n“Cháu sẽ thu xếp mọi thứ”, thằng bé nói. “Ông cứ chữa cho tay lành lại đã.”\n“Ông biết cách chăm sóc chúng mà. Vào ban đêm ông khạc ra thứ lạ lùng gì đó và cảm thấy như có cái gì trong lồng ngực vỡ ra.”\n“Chữa cả cái đó nữa”, thằng bé nói. “Nằm xuống đi, ông ơi, và cháu sẽ mang cho ông cái áo sạch. Và thứ gì đó để ăn.”\n“Mang cho ông bất kì tờ báo nào trong lúc ông đi vắng nhé”, lão nói.\n“Ông phải bình phục thật nhanh vì có nhiều thứ cháu phải học và ông có thể dạy cháu mọi thứ. Ông có đau nhiều không?”\n“Nhiều lắm”, lão nói.\n“Cháu sẽ mang thức ăn và báo đến”, thằng bé nói. “Nghỉ ngơi đi ông ạ. Cháu sẽ đi ra hiệu thuốc mua thuốc chữa tay của ông nữa.”\n“Nhớ bảo Pê-đri-cô rằng cái đầu là của anh ấy.”\n“Vâng. Cháu nhớ rồi.”",
+    "hasTranslation": true,
+    "wordIds": [
+      "TROVE-9",
+      "TROVE-16",
+      "TROVE-17",
+      "TROVE-24",
+      "TROVE-25",
+      "TROVE-32",
+      "TROVE-35",
+      "TROVE-37",
+      "TROVE-38",
+      "TROVE-43",
+      "TROVE-46",
+      "TROVE-50",
+      "TROVE-52",
+      "TROVE-53",
+      "TROVE-58",
+      "TROVE-59",
+      "TROVE-60",
+      "TROVE-62",
+      "TROVE-63",
+      "TROVE-64",
+      "TROVE-65",
+      "TROVE-72",
+      "TROVE-73",
+      "TROVE-76",
+      "TROVE-77",
+      "TROVE-81",
+      "TROVE-83"
+    ]
+  },
+  {
+    "id": "TROVE-P15",
+    "enText": "As the boy went out the door and down the worn coral rock road he was crying again.",
+    "viText": "Khi thằng bé ra khỏi cửa và đi xuống con đường mòn rải đá san hô nó lại tiếp tục khóc.",
+    "hasTranslation": true,
+    "wordIds": [
+      "TROVE-27"
+    ]
+  },
+  {
+    "id": "TROVE-P16",
+    "enText": "That afternoon there was a party of tourists at the Terrace and looking down in the water among the empty beer cans and dead barracudas a woman saw a great long white spine with a huge tail at the end that lifted and swung with the tide while the east wind blew a heavy steady sea outside the entrance to the harbour.\n“What’s that?” she asked a waiter and pointed to the long backbone of the great fish that was now just garbage waiting to go out with the tide.\n“Tiburon,” the waiter said. “Shark.” He was meaning to explain what had happened.\n“I didn’t know sharks had such handsome, beautifully formed tails.”\n“I didn’t either,” her male companion said.",
+    "viText": "Chiều hôm đó có một bữa tiệc của nhóm khách du lịch ở Thê-rếch-xơ và khi nhìn xuống làn nước giữa những lon bia rỗng và những xác cá, một người phụ nữ trông thấy bộ xương sống to lớn màu trắng với một cái đuôi khổng lồ ở phần cuối cứ nổi lên và đung đưa theo thuỷ triều khi gió đông thổi qua vùng biển cuộn sóng bên ngoài lối vào bến cảng.\n“Cái gì thế kia?”, cô hỏi người bồi bàn và chỉ vào bộ xương sống dài của con cá khổng lồ giờ chỉ còn là rác rưởi chờ thuỷ triều cuốn đi.\n“Ti-bu-ron (Tiburon)”, người bồi bàn nói. “Cá mập.” Anh ta định giải thích về chuyện đã xảy ra.\n“Tôi không biết là cá mập lại có bộ đuôi phom dáng đẹp đẽ như vậy.”\n“Anh cũng thế”, người đàn ông đi cùng cô ta nói.",
+    "hasTranslation": true,
+    "wordIds": [
+      "TROVE-8",
+      "TROVE-14",
+      "TROVE-20",
+      "TROVE-21",
+      "TROVE-28",
+      "TROVE-29",
+      "TROVE-33",
+      "TROVE-45",
+      "TROVE-68",
+      "TROVE-70",
+      "TROVE-73",
+      "TROVE-78"
+    ]
+  },
+  {
+    "id": "TROVE-P17",
+    "enText": "Up the road, in his shack, the old man was sleeping again. He was still sleeping on his face and the boy was sitting by him watching him. The old man was dreaming about the lions.",
+    "viText": "Phía ngoài đường, trong cái lán của mình, ông lão lại đang ngủ tiếp. Lão vẫn ngủ trong tư thế úp mặt xuống, và thằng bé ngồi bên cạnh nhìn lão ngủ. Lão đang mơ về những con sư tử.",
+    "hasTranslation": true,
+    "wordIds": [
+      "TROVE-15"
+    ]
+  }
+];
 
 export const TROVE_SOURCES: WorkSource[] = [
   {
@@ -146,7 +364,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Nơi chiếc thuyền trở về trong đêm khi mọi người đã ngủ.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P02"
   },
   {
     "id": "TROVE-9",
@@ -157,7 +376,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Chỉ chiếc thuyền đánh cá nhỏ của ông lão.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P03"
   },
   {
     "id": "TROVE-10",
@@ -168,7 +388,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Ông tháo cột, đặt lên vai và mang về lán.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P03"
   },
   {
     "id": "TROVE-11",
@@ -179,7 +400,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Phần vải được cuộn và buộc lại sau khi thuyền cập bến.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P03"
   },
   {
     "id": "TROVE-12",
@@ -201,7 +423,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Phần cuối thuyền dùng làm mốc khi ông ngoái nhìn đuôi cá.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P03"
   },
   {
     "id": "TROVE-14",
@@ -212,7 +435,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Phần xương còn lại làm hiện rõ chiều dài thật của con cá.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P03"
   },
   {
     "id": "TROVE-15",
@@ -223,7 +447,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Chỗ ông lão nằm nghỉ và cậu bé tới chăm sóc.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P05"
   },
   {
     "id": "TROVE-16",
@@ -234,7 +459,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Dụng cụ hai ông cháu dự định chuẩn bị cho chuyến sau.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-17",
@@ -245,7 +471,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Phần sắc của dụng cụ mà hai ông cháu định làm.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-18",
@@ -278,7 +505,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Nước lên xuống làm phần đuôi cá chuyển động ở bến.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P16"
   },
   {
     "id": "TROVE-21",
@@ -289,7 +517,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Dải xương trắng có đuôi lớn thu hút mắt người du khách.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P16"
   },
   {
     "id": "TROVE-22",
@@ -300,7 +529,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Phần còn lại được ngư dân đo để xác định kích thước con cá.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P08"
   },
   {
     "id": "TROVE-23",
@@ -322,7 +552,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Chỉ bộ đồ nghề đi biển mà Pedrico trông nom.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-25",
@@ -333,7 +564,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Trong câu cậu bé hỏi về con cá, đây là phần mũi dài như lưỡi kiếm.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-26",
@@ -355,7 +587,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Chất liệu đá của con đường cậu bé đi qua khi rời lán.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P15"
   },
   {
     "id": "TROVE-28",
@@ -366,7 +599,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Ranh giới giữa bến cảng và vùng biển có sóng ngoài cửa cảng.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P16"
   },
   {
     "id": "TROVE-29",
@@ -377,7 +611,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Phần đuôi còn nguyên giúp ngư dân hình dung kích thước con cá.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P03"
   },
   {
     "id": "TROVE-30",
@@ -388,7 +623,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Người xuống nước đo cá phải xắn ống quần lên.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P08"
   },
   {
     "id": "TROVE-31",
@@ -399,7 +635,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Nơi dồn sức nặng của cột buồm khi ông đi từ thuyền về nhà.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P04"
   },
   {
     "id": "TROVE-32",
@@ -410,7 +647,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Vị trí ông cảm thấy có điều bất thường sau chuyến đi.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-33",
@@ -421,7 +659,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Lời giải thích về cá mập ở đoạn kết khiến khách du lịch hiểu lầm bộ xương.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "TROVE-P16"
   },
   {
     "id": "TROVE-34",
@@ -432,7 +671,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Nước mắt cậu bé biểu lộ tình thương khi chứng kiến tình trạng của ông.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 4
+    "groupId": 4,
+    "paragraphId": "TROVE-P07"
   },
   {
     "id": "TROVE-35",
@@ -443,7 +683,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Cậu hỏi ông đã phải chịu đựng đến mức nào ngoài biển.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 4
+    "groupId": 4,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-36",
@@ -465,7 +706,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Ông cho rằng mình đã hết may; cậu bé muốn đi cùng và đem may mắn đến.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 4
+    "groupId": 4,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-38",
@@ -476,7 +718,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Ông thấy nhẹ nhõm khi lại có người trò chuyện sau những ngày ngoài khơi.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 4
+    "groupId": 4,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-39",
@@ -487,7 +730,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Lời người chủ quán nhắn gửi thể hiện sự cảm thông với ông.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 4
+    "groupId": 4,
+    "paragraphId": "TROVE-P10"
   },
   {
     "id": "TROVE-40",
@@ -498,7 +742,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Manolin muốn mọi người để ông yên giấc.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 4
+    "groupId": 4,
+    "paragraphId": "TROVE-P09"
   },
   {
     "id": "TROVE-41",
@@ -509,7 +754,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Lời nhắn ở quán cho thấy cậu chủ động bảo vệ thời gian nghỉ của ông.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 4
+    "groupId": 4,
+    "paragraphId": "TROVE-P10"
   },
   {
     "id": "TROVE-42",
@@ -520,7 +766,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Cách cậu rời lán để đi lấy cà phê cho thấy cậu sợ làm ông thức.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 4
+    "groupId": 4,
+    "paragraphId": "TROVE-P07"
   },
   {
     "id": "TROVE-43",
@@ -531,7 +778,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Lực lượng tham gia tìm kiếm người đánh cá mất tích.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 5
+    "groupId": 5,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-44",
@@ -553,7 +801,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Người cố giải thích chuyện cá mập cho khách ở quán.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 5
+    "groupId": 5,
+    "paragraphId": "TROVE-P16"
   },
   {
     "id": "TROVE-46",
@@ -564,7 +813,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Cậu định mua đồ chăm sóc đôi tay bị thương của ông.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 5
+    "groupId": 5,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-47",
@@ -575,7 +825,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Ở đoạn trò chuyện với cậu bé, đây là người chủ quán.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 5
+    "groupId": 5,
+    "paragraphId": "TROVE-P10"
   },
   {
     "id": "TROVE-48",
@@ -597,7 +848,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Người đánh cá ở làng nhận ra kích thước khác thường của bộ xương.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 5
+    "groupId": 5,
+    "paragraphId": "TROVE-P09"
   },
   {
     "id": "TROVE-50",
@@ -608,7 +860,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Ông muốn luôn có sẵn cây lao trên thuyền.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 6
+    "groupId": 6,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-51",
@@ -630,7 +883,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Cậu bé giục ông nằm nghỉ trong lúc mình đi lấy đồ.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 6
+    "groupId": 6,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-53",
@@ -641,7 +895,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Lời cậu nhắn ông phải chóng khỏe để còn đi câu và dạy cậu.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 6
+    "groupId": 6,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-54",
@@ -674,7 +929,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Cậu ngăn ông gượng ngồi dậy khi đưa ông uống cà phê.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 6
+    "groupId": 6,
+    "paragraphId": "TROVE-P12"
   },
   {
     "id": "TROVE-57",
@@ -696,7 +952,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Ông nói về việc tự chăm đôi tay bị thương.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 6
+    "groupId": 6,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-59",
@@ -707,7 +964,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Cậu nhận thu xếp những việc cần cho chuyến đi tiếp theo.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 6
+    "groupId": 6,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-60",
@@ -718,7 +976,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Làm nổi bật sự khác nhau giữa nói với Manolin và độc thoại giữa biển.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 6
+    "groupId": 6,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-61",
@@ -729,7 +988,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Cậu tưởng ông sắp tỉnh, nhưng ông lại ngủ sâu.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 6
+    "groupId": 6,
+    "paragraphId": "TROVE-P11"
   },
   {
     "id": "TROVE-62",
@@ -740,7 +1000,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Cách nói mạnh của cậu để gạt chuyện vận may sang một bên.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 6
+    "groupId": 6,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-63",
@@ -751,7 +1012,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Ông thừa nhận mình đã thua; Manolin phân biệt con cá với điều xảy ra sau đó.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 7
+    "groupId": 7,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-64",
@@ -762,7 +1024,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Trong chi tiết về xe Ford, đây là nhíp xe dùng làm vật liệu.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 7
+    "groupId": 7,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-65",
@@ -773,7 +1036,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Việc gia công miếng nhíp để tạo lưỡi sắc.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 7
+    "groupId": 7,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-66",
@@ -806,7 +1070,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Chỉ đoàn khách đang ở quán ven biển.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 7
+    "groupId": 7,
+    "paragraphId": "TROVE-P16"
   },
   {
     "id": "TROVE-69",
@@ -817,7 +1082,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Ánh đèn đường giúp ông thấy phần đuôi cá phía sau thuyền.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 7
+    "groupId": 7,
+    "paragraphId": "TROVE-P03"
   },
   {
     "id": "TROVE-70",
@@ -828,7 +1094,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Bộ xương bị nhìn như đồ bỏ đi, gợi khoảng cách giữa giá trị và vẻ ngoài.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 7
+    "groupId": 7,
+    "paragraphId": "TROVE-P16"
   },
   {
     "id": "TROVE-71",
@@ -839,7 +1106,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Trong cảnh đo cá, một đoạn dây được dùng thay thước.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 7
+    "groupId": 7,
+    "paragraphId": "TROVE-P03"
   },
   {
     "id": "TROVE-72",
@@ -850,7 +1118,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Cậu mang cà phê nóng bằng lon; ở cảnh khách du lịch, lon bia nằm trong nước.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 7
+    "groupId": 7,
+    "paragraphId": "TROVE-P10"
   },
   {
     "id": "TROVE-73",
@@ -861,7 +1130,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Đi với sleep để chỉ giấc ngủ rất sâu sau khi ông kiệt sức.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 7
+    "groupId": 7,
+    "paragraphId": "TROVE-P11"
   },
   {
     "id": "TROVE-74",
@@ -872,7 +1142,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Chỉ vật đựng cà phê mà cậu rót cho ông.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 7
+    "groupId": 7,
+    "paragraphId": "TROVE-P13"
   },
   {
     "id": "TROVE-75",
@@ -883,7 +1154,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Cậu đi xin nhiên liệu để hâm lại cà phê.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 7
+    "groupId": 7,
+    "paragraphId": "TROVE-P11"
   },
   {
     "id": "TROVE-76",
@@ -894,7 +1166,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Yêu cầu đối với phần lưỡi của cây lao định mang lên thuyền.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 7
+    "groupId": 7,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-77",
@@ -905,7 +1178,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Cách gọi chung những thứ cậu sẽ mua ở hiệu thuốc để chăm tay ông.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 7
+    "groupId": 7,
+    "paragraphId": "TROVE-P14"
   },
   {
     "id": "TROVE-78",
@@ -916,7 +1190,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Miêu tả trạng thái biển ngoài cửa cảng dưới gió đông.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 7
+    "groupId": 7,
+    "paragraphId": "TROVE-P16"
   },
   {
     "id": "TROVE-79",
@@ -949,7 +1224,8 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Trong lời ông, từ này chuyển sự chú ý từ con cá sang điều xảy ra sau khi bắt cá.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 7
+    "groupId": 7,
+    "paragraphId": "TROVE-P10"
   },
   {
     "id": "TROVE-82",
@@ -971,6 +1247,7 @@ export const TROVE_WORDS: WordItem[] = [
     "contextMeaning": "Câu trả lời chỉ một từ của ông gói lại mức độ đau đớn sau chuyến đi.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 7
+    "groupId": 7,
+    "paragraphId": "TROVE-P10"
   }
 ];

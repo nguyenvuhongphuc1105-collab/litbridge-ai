@@ -8,6 +8,8 @@ import { MUOI_GROUPS, MUOI_PARAGRAPHS, MUOI_SOURCES, MUOI_WORDS } from './muoiDa
 import { TROVE_GROUPS, TROVE_PARAGRAPHS, TROVE_SOURCES, TROVE_WORDS } from './troveData';
 import { AI_GROUPS, AI_PARAGRAPHS, AI_SOURCES, AI_WORDS } from './aiData';
 import { AI_OVERVIEW, MUOI_OVERVIEW, THO28_OVERVIEW, TROVE_OVERVIEW } from './newWorkOverviews';
+import { CDCN_PARAGRAPHS } from './cdcnData';
+import { AI_NOTES, MUOI_NOTES, withNotes } from './paragraphNotes';
 import { THO28_GROUPS, THO28_PARAGRAPHS, THO28_WORDS } from './tho28Data';
 import { AI_QUIZ, AI_REFLECTIONS, MUOI_QUIZ, MUOI_REFLECTIONS, TROVE_QUIZ, TROVE_REFLECTIONS, THO28_QUIZ, THO28_REFLECTIONS } from './newWorkActivities';
 
@@ -17,6 +19,8 @@ export interface WorkEntry {
   title: string; // full title used in headings, notes and AI prompts
   navLabel: string; // short label in the sidebar and footer
   navHint: string; // second line in the sidebar
+  enLabel?: string; // heading of the English column when it is not simply "Nguyên tác tiếng Anh"
+  viLabel?: string; // heading of the Vietnamese column when it is not the plain translation
   genreLabel: string; // genre pill on the home cards and the work page
   // Literal Tailwind classes (kept as full strings so Tailwind generates them)
   activeClass: string; // sidebar item when selected
@@ -106,7 +110,9 @@ export const WORKS: WorkEntry[] = [
       sources: MUOI_SOURCES,
     },
     groups: MUOI_GROUPS,
-    paragraphs: MUOI_PARAGRAPHS,
+    enLabel: 'English – diễn giải (không phải nguyên văn)',
+    viLabel: 'Tiếng Việt – diễn giải đối chiếu',
+    paragraphs: withNotes(MUOI_PARAGRAPHS, MUOI_NOTES),
     words: MUOI_WORDS,
     quiz: MUOI_QUIZ,
     reflections: MUOI_REFLECTIONS,
@@ -155,7 +161,7 @@ export const WORKS: WorkEntry[] = [
       sources: AI_SOURCES,
     },
     groups: AI_GROUPS,
-    paragraphs: AI_PARAGRAPHS,
+    paragraphs: withNotes(AI_PARAGRAPHS, AI_NOTES),
     words: AI_WORDS,
     quiz: AI_QUIZ,
     reflections: AI_REFLECTIONS,
@@ -183,10 +189,36 @@ export const WORKS: WorkEntry[] = [
       sources: [{ label: 'SGK Ngữ văn 12, tập một, Kết nối tri thức với cuộc sống' }, { label: 'Thi Viện (nguyên tác tiếng Anh)' }],
     },
     groups: THO28_GROUPS,
+    enLabel: 'Bản tiếng Anh do Tagore tự dịch từ tiếng Bengal',
     paragraphs: THO28_PARAGRAPHS,
     words: THO28_WORDS,
     quiz: THO28_QUIZ,
     reflections: THO28_REFLECTIONS,
+  },
+  {
+    id: 'cdcn',
+    title: 'Cộng đồng và cá thể',
+    navLabel: 'Cộng đồng và cá thể',
+    navHint: 'Albert Einstein · Thế giới như tôi thấy',
+    genreLabel: 'Văn bản nghị luận',
+    activeClass: 'bg-[#4A7C59] text-[#FFFCF7] font-semibold',
+    badgeClass: 'bg-[#4A7C59]/15 text-[#4A7C59]',
+    textClass: 'text-[#4A7C59]',
+    brief: {
+      title: 'Cộng đồng và cá thể',
+      author: 'Albert Einstein (An-be Anh-xtanh)',
+      originalWork: 'Thế giới như tôi thấy (The World As I See It)',
+      notes: [
+        'Ngữ liệu bổ sung: 8 cặp đoạn Anh – Việt; chưa có bảng từ vựng.',
+        'Đã sửa các lỗi chép theo phản hồi của giáo viên (grow → grown, wuuld → would, spent → spirit, billed → killed, không hắn → không hẳn, thỏả → thoả, Tùỳ → Tuỳ). Văn bản vẫn cần được đối chiếu với bản in; các chỗ SGK lược bỏ bằng dấu […] cần đồng bộ.',
+      ],
+      sources: [{ label: 'SGK Ngữ văn (trích Thế giới như tôi thấy)' }],
+    },
+    groups: [],
+    paragraphs: CDCN_PARAGRAPHS,
+    words: [],
+    quiz: [],
+    reflections: [],
   },
 ];
 

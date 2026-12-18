@@ -137,27 +137,58 @@ def parse_vocab(path, prefix):
     return word_groups, words, sources
 
 
+# Einstein, "Cộng đồng và cá thể": copy errors listed in the teachers' review (LitBridge_Phan_hoi_ra_soat_va_bo_sung).
+# "Tùỳ" is the same kind of slip and is fixed too. The text still has to be checked against the printed book.
+TEXT_FIXES_CDCN_EN = [('others have grow,', 'others have grown,'), ('wuuld', 'would'), ('independence of spent', 'independence of spirit'), ('and be billed', 'and be killed')]
+TEXT_FIXES_CDCN_VI = [('không hắn', 'không hẳn'), ('thỏả', 'thoả'), ('Tùỳ', 'Tuỳ')]
+
+
 def apply_fixes(text, fixes):
     for old, new in fixes:
         text = old.sub(new, text) if hasattr(old, 'sub') else text.replace(old, new)
     return text
 
 
-def parse_text(path, prefix, words, poem=False):
+def is_header(row):
+    first = clean(' '.join(row[0])).lower()
+    return first.startswith(('english', 'tiếng anh', 'tiếng việt', 'tiếng việt'))
+
+
+def parse_text(path, prefix, words, poem=False, order=None, merge_dialogue=False):
     tables = [item for kind, item in body_items(path) if kind == 'tbl']
-    if not poem and len(tables) != 1:
-        raise SystemExit(f'{path}: expected one bilingual table, found {len(tables)}')
-    # Prose files: rows are [Vietnamese, English]. Poem files: a header row, then [English, Vietnamese],
-    # and the line breaks inside each cell are the poem's lines.
-    rows = tables[0][1:] if poem else tables[0]
+    if not tables:
+        raise SystemExit(f'{path}: no table found')
+    if poem:
+        tables = tables[:1]  # the poem is the first table; the rest are vocabulary
+    order = order or ('en-vi' if poem else 'vi-en')
+    rows = [r for t in tables for r in t if len(r) >= 2 and not is_header(r)]
+    en_fix, vi_fix = [], []
+    if prefix == 'AI':
+        en_fix, vi_fix = TEXT_FIXES_EN, TEXT_FIXES_VI
+    elif prefix == 'CDCN':
+        en_fix, vi_fix = TEXT_FIXES_CDCN_EN, TEXT_FIXES_CDCN_VI
+    pairs = []
+    for row in rows:
+        en_lines, vi_lines = (row[0], row[1]) if order == 'en-vi' else (row[1], row[0])
+        if poem:
+            join = lambda ls: '\n'.join(clean(x) for x in ls)
+        else:
+            join = lambda ls: clean(' '.join(ls))
+        pairs.append((join(en_lines), join(vi_lines)))
+    if merge_dialogue:
+        grouped = []
+        for en, vi in pairs:
+            if grouped and en[:1] in '“"':
+                grouped[-1] = (grouped[-1][0] + '\n' + en, grouped[-1][1] + '\n' + vi)
+            else:
+                grouped.append((en, vi))
+        pairs = grouped
     paragraphs = []
-    for n, row in enumerate(rows, 1):
-        en_lines, vi_lines = (row[0], row[1]) if poem else (row[1], row[0])
-        join = (lambda ls: '\n'.join(clean(x) for x in ls)) if poem else (lambda ls: clean(' '.join(ls)))
+    for n, (en, vi) in enumerate(pairs, 1):
         paragraphs.append({
             'id': f'{prefix}-P{n:02d}',
-            'enText': apply_fixes(join(en_lines), [] if poem else TEXT_FIXES_EN),
-            'viText': apply_fixes(join(vi_lines), [] if poem else TEXT_FIXES_VI),
+            'enText': apply_fixes(en, [] if poem else en_fix),
+            'viText': apply_fixes(vi, [] if poem else vi_fix),
             'hasTranslation': True,
             'wordIds': [],
         })
@@ -178,14 +209,16 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--const', required=True, help='constant prefix, e.g. AI -> AI_WORDS')
     ap.add_argument('--prefix', required=True, help='id prefix, e.g. AI -> AI-1, AI-P01')
-    ap.add_argument('--vocab', required=True)
+    ap.add_argument('--vocab')
+    ap.add_argument('--text-order', choices=['en-vi', 'vi-en'])
+    ap.add_argument('--merge-dialogue', action='store_true', help='fold quoted dialogue rows into the paragraph before them')
     ap.add_argument('--text')
     ap.add_argument('--poem', action='store_true', help='--text is a poem table: header row, then English | Vietnamese')
     ap.add_argument('--out', required=True)
     args = ap.parse_args()
 
-    groups, words, sources = parse_vocab(args.vocab, args.prefix)
-    paragraphs = parse_text(args.text, args.prefix, words, args.poem) if args.text else []
+    groups, words, sources = parse_vocab(args.vocab, args.prefix) if args.vocab else ([], [], [])
+    paragraphs = parse_text(args.text, args.prefix, words, args.poem, args.text_order, args.merge_dialogue) if args.text else []
 
     dump = lambda value: json.dumps(value, ensure_ascii=False, indent=2)
     c = args.const

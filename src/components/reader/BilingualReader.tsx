@@ -9,6 +9,7 @@ import { useNotebook } from '../../context/NotebookContext';
 import { useAiChat } from '../../context/AiChatContext';
 import { WordLookupModal } from './WordLookupModal';
 import { findViSpans } from '../../utils/alignTerms';
+import { getWork } from '../../data';
 
 interface BilingualReaderProps {
   workId: WorkId;
@@ -73,6 +74,10 @@ export const BilingualReader: React.FC<BilingualReaderProps> = ({
     setNoteContent('');
     setActiveNoteParaId(null);
   };
+
+  const entry = getWork(workId);
+  const colEn = entry.enLabel ?? 'Nguyên tác tiếng Anh';
+  const colVi = entry.viLabel ?? 'Bản dịch tiếng Việt đối chiếu';
 
   // Original and translation share one size; notes are one step smaller
   const fontSizeClass = {
@@ -325,11 +330,11 @@ export const BilingualReader: React.FC<BilingualReaderProps> = ({
         <div className="grid grid-cols-2 gap-2 sm:gap-6 md:gap-8 px-3 sm:px-6 py-2 bg-[#F7F3EB] rounded-lg border border-[#E8DDCE] text-xs sm:text-sm font-bold uppercase tracking-wider">
           <div className="flex items-center space-x-1.5 text-[#69705A] min-w-0">
             <span className="w-2 h-2 rounded-full bg-[#69705A] shrink-0"></span>
-            <span className="truncate">Cột 1: Nguyên tác tiếng Anh</span>
+            <span className="truncate">Cột 1: {colEn}</span>
           </div>
           <div className="flex items-center space-x-1.5 text-[#A66E53] border-l border-[#E8DDCE] pl-2 sm:pl-6 md:pl-8 min-w-0">
             <span className="w-2 h-2 rounded-full bg-[#A66E53] shrink-0"></span>
-            <span className="truncate">Cột 2: Bản dịch tiếng Việt</span>
+            <span className="truncate">Cột 2: {colVi}</span>
           </div>
         </div>
       )}
@@ -483,7 +488,7 @@ export const BilingualReader: React.FC<BilingualReaderProps> = ({
                   {(viewMode === 'bilingual' || viewMode === 'en_only') && (
                     <div className="min-w-0">
                       <div className="text-[11px] sm:text-xs uppercase tracking-wider text-[#69705A] font-bold mb-1.5 flex items-center space-x-1">
-                        <span>Nguyên tác tiếng Anh</span>
+                        <span>{colEn}</span>
                       </div>
                       <div className={`font-serif text-[#302A25] whitespace-pre-line break-words ${fontSizeClass}`}>
                         {renderInteractiveText(para.enText, para.wordIds)}
@@ -495,7 +500,7 @@ export const BilingualReader: React.FC<BilingualReaderProps> = ({
                   {(viewMode === 'bilingual' || viewMode === 'vi_only') && (
                     <div className={`min-w-0 ${viewMode === 'bilingual' ? 'border-l border-[#E8DDCE]/80 pl-2.5 sm:pl-6 md:pl-8' : ''}`}>
                       <div className="text-[11px] sm:text-xs uppercase tracking-wider text-[#A66E53] font-bold mb-1.5 flex items-center space-x-1">
-                        <span>Bản dịch tiếng Việt đối chiếu</span>
+                        <span>{colVi}</span>
                       </div>
                       {para.hasTranslation ? (
                         <div className={`font-serif text-[#302A25]/90 whitespace-pre-line break-words ${fontSizeClass}`}>

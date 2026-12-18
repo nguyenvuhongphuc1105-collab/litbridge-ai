@@ -39,7 +39,104 @@ export const MUOI_GROUPS: WordGroup[] = [
   }
 ];
 
-export const MUOI_PARAGRAPHS: TextParagraph[] = [];
+export const MUOI_PARAGRAPHS: TextParagraph[] = [
+  {
+    "id": "MUOI-P01",
+    "enText": "Around 11,000 BCE, the end of the Ice Age caused ice covering extensive regions, including the sites of modern Paris and New York, to recede. At roughly the same time, humans gained control over the Asiatic wolf, an aggressive predator, by raising and training its young. In this way the dog developed from an enemy into a loyal assistant.",
+    "viText": "Khoảng năm 11.000 TCN, Kỉ Băng Hà kết thúc, khiến những vùng băng rộng lớn, gồm cả nơi có thành phố Paris và New York ngày nay, thu hẹp. Cũng trong giai đoạn ấy, con người kiểm soát được sói châu Á, loài săn mồi hung dữ, nhờ nuôi và huấn luyện con non. Từ một đối thủ, chó trở thành trợ thủ trung thành.",
+    "hasTranslation": true,
+    "wordIds": [
+      "MUOI-8",
+      "MUOI-40"
+    ]
+  },
+  {
+    "id": "MUOI-P02",
+    "enText": "Melting glaciers exposed expanses of wild grain, which fed both humans and wild sheep and goats. People initially saw the animals as competitors for food, then learned that controlling them would provide a more dependable food supply. Dogs assisted in this process. Sheep had been domesticated in Iraq by approximately 8900 BCE, possibly earlier elsewhere.",
+    "viText": "Các sông băng tan để lộ những vùng ngũ cốc hoang dã rộng lớn, cung cấp thức ăn cho người, cừu và dê hoang. Ban đầu con người coi các loài vật ấy là đối thủ tranh giành thức ăn, sau đó nhận ra việc quản lí chúng có thể bảo đảm nguồn thực phẩm ổn định hơn. Chó hỗ trợ quá trình này. Cừu đã được thuần hoá tại Iraq khoảng năm 8900 TCN, có thể còn sớm hơn ở nơi khác.",
+    "hasTranslation": true,
+    "wordIds": [
+      "MUOI-10"
+    ]
+  },
+  {
+    "id": "MUOI-P03",
+    "enText": "By about 8000 BCE, women in the Near East were sowing wild cereal seeds on land they had cleared, a conventional milestone in the emergence of agriculture. However, a University of Hawaii expedition reported in 1970 that remains of apparently cultivated peas, water chestnuts and cucumbers at Spirit Cave in Myanmar dated to approximately 9750 BCE.",
+    "viText": "Khoảng năm 8000 TCN, phụ nữ vùng Cận Đông gieo hạt ngũ cốc hoang trên đất đã khai khẩn, một mốc thường được xem là sự ra đời của nông nghiệp. Tuy nhiên, năm 1970, đoàn thám hiểm Đại học Hawaii báo cáo rằng dấu tích đậu, củ mã thầy và dưa chuột có vẻ đã được trồng tại Hang Thần ở Myanmar có niên đại khoảng 9750 TCN.",
+    "hasTranslation": true,
+    "wordIds": [
+      "MUOI-13",
+      "MUOI-42",
+      "MUOI-43"
+    ]
+  },
+  {
+    "id": "MUOI-P04",
+    "enText": "Pig keeping developed about 7000 BCE, later than sheep keeping, since pigs required collected food rather than grass alone. About 6000 BCE, people in Turkey or the Balkans succeeded in domesticating the powerful, agile aurochs by managing feeding and reproduction and confining the animals. Domestic cattle supplied food but required considerable grain and salt. Wild aurochs disappeared through hunting by the middle of the seventeenth century.",
+    "viText": "Việc nuôi lợn xuất hiện khoảng năm 7000 TCN, muộn hơn nuôi cừu, vì phải kiếm thức ăn cho lợn chứ không chỉ cho chúng ăn cỏ. Khoảng năm 6000 TCN, cư dân Thổ Nhĩ Kỳ hoặc Balkan thuần hoá thành công bò rừng châu Âu khỏe mạnh, nhanh nhẹn nhờ quản lí thức ăn, sinh sản và nuôi nhốt. Gia súc cung cấp thực phẩm nhưng cần nhiều ngũ cốc và muối. Bò rừng bị săn đến tuyệt chủng vào giữa thế kỉ XVII.",
+    "hasTranslation": true,
+    "wordIds": [
+      "MUOI-10",
+      "MUOI-18",
+      "MUOI-19"
+    ]
+  },
+  {
+    "id": "MUOI-P05",
+    "enText": "As diets came to rely on cereals, vegetables and meat from domesticated animals, obtaining salt became indispensable. Salt acquired considerable symbolic significance and economic value. It was among the earliest goods traded across borders, and salt production was an early industry and government monopoly.",
+    "viText": "Khi chế độ ăn dựa chủ yếu vào ngũ cốc, rau củ và thịt vật nuôi, việc có được muối trở nên thiết yếu. Muối mang ý nghĩa biểu tượng và giá trị kinh tế lớn. Đây là một trong những mặt hàng được buôn bán quốc tế sớm nhất; sản xuất muối cũng thuộc những ngành công nghiệp và lĩnh vực độc quyền nhà nước đầu tiên.",
+    "hasTranslation": true,
+    "wordIds": [
+      "MUOI-45"
+    ]
+  },
+  {
+    "id": "MUOI-P06",
+    "enText": "The effort to locate salt prompted centuries of engineering innovation, producing unusual and inventive machinery. The need to transport salt inspired major public works, and salt research advanced chemistry and geology. Trade networks, alliances, empires and revolutions were shaped by the pursuit of a mineral widely present in oceans, springs, lake beds and rock near the surface.",
+    "viText": "Việc tìm muối thúc đẩy nhiều thế kỉ sáng tạo kĩ thuật, tạo ra những máy móc khác thường và tinh xảo. Nhu cầu vận chuyển muối thúc đẩy những công trình công cộng lớn, còn nghiên cứu về muối góp phần phát triển hoá học và địa chất học. Mạng lưới thương mại, liên minh, đế chế và các cuộc cách mạng chịu ảnh hưởng của việc theo đuổi một khoáng chất vốn hiện diện rộng khắp trong đại dương, suối, đáy hồ và đá gần bề mặt.",
+    "hasTranslation": true,
+    "wordIds": [
+      "MUOI-27",
+      "MUOI-28",
+      "MUOI-46"
+    ]
+  },
+  {
+    "id": "MUOI-P07",
+    "enText": "Salt exists almost everywhere, although its widespread presence was not understood before modern geology. Until the twentieth century it was actively sought, exchanged and contested. It represented wealth: Caribbean merchants stored it in their homes, many governments levied salt taxes to finance wars, and soldiers and labourers could receive salt as wages. Salt could itself function as money.",
+    "viText": "Muối có ở gần như mọi nơi, nhưng trước địa chất học hiện đại, con người chưa nhận thức được sự phổ biến ấy. Cho tới thế kỉ XX, muối vẫn được tìm kiếm, trao đổi và tranh giành. Nó tượng trưng cho sự giàu có: thương nhân Caribe tích trữ muối trong nhà; nhiều chính quyền đánh thuế muối để tài trợ chiến tranh; binh lính và người lao động có thể được trả công bằng muối. Muối còn có chức năng như tiền tệ.",
+    "hasTranslation": true,
+    "wordIds": [
+      "MUOI-27"
+    ]
+  },
+  {
+    "id": "MUOI-P08",
+    "enText": "In his 1776 study of capitalism, The Wealth of Nations, Adam Smith explained that valuable commodities such as tobacco, sugar, dried cod and cattle might serve as currency. He also referred to salt as a medium of trade in Abyssinia. He favoured metal currency for its physical durability, though its purchasing value could change as readily as that of other goods.",
+    "viText": "Trong công trình bàn về chủ nghĩa tư bản năm 1776, Của cải của các dân tộc, Adam Smith giải thích rằng những hàng hoá có giá trị như thuốc lá, đường, cá tuyết khô và gia súc có thể được dùng làm tiền. Ông cũng đề cập muối như phương tiện giao dịch ở Abyssinia. Ông ưu tiên tiền kim loại vì độ bền vật lí, dù giá trị trao đổi của nó có thể biến động như các hàng hoá khác.",
+    "hasTranslation": true,
+    "wordIds": [
+      "MUOI-19",
+      "MUOI-54",
+      "MUOI-55",
+      "MUOI-57"
+    ]
+  },
+  {
+    "id": "MUOI-P09",
+    "enText": "From a modern perspective, the long struggle to acquire, store and tax salt can seem quaint and irrational. The alarm of seventeenth-century British leaders over reliance on French salt appears more amusing than contemporary concerns over foreign oil. People in each period tend to regard the resources they prize as the only ones possessing real value.",
+    "viText": "Nhìn từ hiện tại, lịch sử lâu dài của việc tìm kiếm, tích trữ và đánh thuế muối có thể trở nên xa lạ, thiếu hợp lí. Nỗi lo của giới lãnh đạo Anh thế kỉ XVII về sự phụ thuộc vào muối Pháp có vẻ buồn cười hơn nỗi lo đương thời về dầu mỏ nước ngoài. Ở mỗi thời đại, người ta thường cho rằng những tài nguyên được mình coi trọng mới thực sự có giá trị.",
+    "hasTranslation": true,
+    "wordIds": []
+  },
+  {
+    "id": "MUOI-P10",
+    "enText": "Love and the pursuit of wealth are enduring subjects of storytelling. Yet a story about love retains its appeal over time, whereas the pursuit of material riches eventually looks like a futile chase after an illusion.",
+    "viText": "Tình yêu và sự tìm kiếm của cải là những đề tài kể chuyện lâu bền. Tuy vậy, câu chuyện tình yêu vẫn giữ sức hấp dẫn qua thời gian, còn việc theo đuổi của cải vật chất cuối cùng có thể hiện ra như cuộc chạy theo một ảo ảnh vô ích.",
+    "hasTranslation": true,
+    "wordIds": []
+  }
+];
 
 export const MUOI_SOURCES: WorkSource[] = [
   {
@@ -145,7 +242,8 @@ export const MUOI_WORDS: WordItem[] = [
     "contextMeaning": "Chỉ sói châu Á trước khi con người nuôi và huấn luyện nó.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "MUOI-P01"
   },
   {
     "id": "MUOI-9",
@@ -167,7 +265,8 @@ export const MUOI_WORDS: WordItem[] = [
     "contextMeaning": "Các loài cây hạt hoang cung cấp thức ăn cho người và thú.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "MUOI-P02"
   },
   {
     "id": "MUOI-11",
@@ -200,7 +299,8 @@ export const MUOI_WORDS: WordItem[] = [
     "contextMeaning": "Dấu vết rau do người trồng là bằng chứng về nông nghiệp sớm.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "MUOI-P03"
   },
   {
     "id": "MUOI-14",
@@ -255,7 +355,8 @@ export const MUOI_WORDS: WordItem[] = [
     "contextMeaning": "Loài bò hoang tổ tiên của bò nhà, về sau bị săn đến tuyệt chủng.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "MUOI-P04"
   },
   {
     "id": "MUOI-19",
@@ -266,7 +367,8 @@ export const MUOI_WORDS: WordItem[] = [
     "contextMeaning": "Bản Việt dùng từ rộng hơn; đối tượng cụ thể là đàn bò đã thuần hóa.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "MUOI-P04"
   },
   {
     "id": "MUOI-20",
@@ -354,7 +456,8 @@ export const MUOI_WORDS: WordItem[] = [
     "contextMeaning": "Ngành khoa học giúp con người nhận ra muối phân bố rộng đến mức nào.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "MUOI-P06"
   },
   {
     "id": "MUOI-28",
@@ -365,7 +468,8 @@ export const MUOI_WORDS: WordItem[] = [
     "contextMeaning": "Nhu cầu tìm và khai thác muối thúc đẩy sự phát triển của ngành này.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 3
+    "groupId": 3,
+    "paragraphId": "MUOI-P06"
   },
   {
     "id": "MUOI-29",
@@ -497,7 +601,8 @@ export const MUOI_WORDS: WordItem[] = [
     "contextMeaning": "Mốc địa chất mở đầu câu chuyện về con người và vật nuôi.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 5
+    "groupId": 5,
+    "paragraphId": "MUOI-P01"
   },
   {
     "id": "MUOI-41",
@@ -519,7 +624,8 @@ export const MUOI_WORDS: WordItem[] = [
     "contextMeaning": "Tác giả đặt lại vấn đề về thời điểm con người bắt đầu trồng trọt.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 5
+    "groupId": 5,
+    "paragraphId": "MUOI-P03"
   },
   {
     "id": "MUOI-43",
@@ -530,7 +636,8 @@ export const MUOI_WORDS: WordItem[] = [
     "contextMeaning": "Đoàn khảo sát của Đại học Hawaii cung cấp bằng chứng khảo cổ.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 5
+    "groupId": 5,
+    "paragraphId": "MUOI-P03"
   },
   {
     "id": "MUOI-44",
@@ -552,7 +659,8 @@ export const MUOI_WORDS: WordItem[] = [
     "contextMeaning": "Quyền kiểm soát của nhà nước đối với ngành muối.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 5
+    "groupId": 5,
+    "paragraphId": "MUOI-P05"
   },
   {
     "id": "MUOI-46",
@@ -563,7 +671,8 @@ export const MUOI_WORDS: WordItem[] = [
     "contextMeaning": "Nhu cầu vận chuyển muối thúc đẩy việc xây dựng hạ tầng.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 5
+    "groupId": 5,
+    "paragraphId": "MUOI-P06"
   },
   {
     "id": "MUOI-47",
@@ -651,7 +760,8 @@ export const MUOI_WORDS: WordItem[] = [
     "contextMeaning": "Chủ đề của công trình kinh tế được nhắc đến khi bàn về tiền tệ.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 5
+    "groupId": 5,
+    "paragraphId": "MUOI-P08"
   },
   {
     "id": "MUOI-55",
@@ -662,7 +772,8 @@ export const MUOI_WORDS: WordItem[] = [
     "contextMeaning": "Adam Smith xét đặc tính khiến một vật liệu phù hợp để làm tiền.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 5
+    "groupId": 5,
+    "paragraphId": "MUOI-P08"
   },
   {
     "id": "MUOI-56",
@@ -684,7 +795,8 @@ export const MUOI_WORDS: WordItem[] = [
     "contextMeaning": "Cá khô là một ví dụ về hàng hóa từng làm phương tiện trao đổi.",
     "sgkTranslation": "—",
     "literaryAnalysis": "",
-    "groupId": 5
+    "groupId": 5,
+    "paragraphId": "MUOI-P08"
   },
   {
     "id": "MUOI-58",

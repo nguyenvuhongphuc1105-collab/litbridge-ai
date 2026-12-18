@@ -48,7 +48,7 @@ export const WorkView: React.FC<WorkViewProps> = ({
         author: overview.author,
       }
     : {
-        location: `${words.length} mục từ vựng`,
+        location: words.length > 0 ? `${words.length} mục từ vựng` : `${paragraphs.length} đoạn đối chiếu`,
         title: work.title,
         subTitle: brief?.originalWork,
         author: brief?.author,
@@ -58,7 +58,7 @@ export const WorkView: React.FC<WorkViewProps> = ({
   const subTabs = [
     { id: 'overview' as const, label: 'Tổng quan tác phẩm', icon: Compass },
     ...(hasReader ? [{ id: 'reader' as const, label: 'Đọc song ngữ', icon: BookOpen }] : []),
-    { id: 'vocab' as const, label: `Bảng từ & Thuật ngữ (${groups.length} nhóm)`, icon: Table },
+    ...(words.length > 0 ? [{ id: 'vocab' as const, label: `Bảng từ & Thuật ngữ (${groups.length} nhóm)`, icon: Table }] : []),
     ...(hasQuiz ? [{ id: 'quiz' as const, label: 'Quiz – Thử sức đọc hiểu', icon: HelpCircle }] : []),
     ...(hasReflections ? [{ id: 'reflections' as const, label: 'Suy ngẫm sau đọc', icon: MessageSquareQuote }] : []),
   ];
